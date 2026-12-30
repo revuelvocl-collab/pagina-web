@@ -4,21 +4,114 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-64e1d545b9ec",
+    "title": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo está a las puertas de abrochar a su cuarto refuerzo para la temporada 2027 luego de que las gestiones por el delantero Bruno Barticciotto entraran en su recta final. Segú...",
+    "category": "Deportes",
+    "date": "2026-12-30T17:29:32.000Z",
+    "readTime": "1 min de lectura",
+    "views": 368,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230142932.jpg",
+    "imageCaption": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acerco-posiciones-con-talleres-por-bruno-barticciotto/2026-12-30/142932.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo está a las puertas de abrochar a su cuarto refuerzo para la temporada 2027 luego de que las gestiones por el delantero Bruno Barticciotto entraran en su recta final. Según informamos en Cooperativa Deportes , la dirigencia de Blanco y Negro intensificó las tratativas en las últimas horas y logró avances sustanciales con Talleres de Córdoba, club propietario de la carta del futbolista de 24 años. La fórmula permitió que el conjunto cordobés acepte ceder al formado en Universidad Católica bajo la condición de un préstamo por una temporada sin condiciones, algo que hasta hace unos días era una piedra de tope dado que desde el elenco trasandino buscaban una cesión con una opción de compra obligatoria. Con esto, en el Monumental ya afinan los últimos aspectos administrativos y contractuales para sellar el regreso del delantero al club donde su padre, Marcelo Pablo Barticciotto, se transformara en ídolo."
+    ]
+  },
+  {
+    "id": "rss-d8a1f859589e",
+    "title": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
+    "summary": "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina L...",
+    "category": "Economía",
+    "date": "2026-12-30T16:58:16.000Z",
+    "readTime": "4 min de lectura",
+    "views": 808,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230135816.jpeg",
+    "imageCaption": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-recortes-presupuestarios-se-instalan-en-discusion-por/2026-12-30/135816.html",
+    "tags": [
+      "Economía"
+    ],
+    "content": [
+      "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina Los Bronces, de Anglo American. El superintendente de Medio Ambiente, Emanuel Ibarra, apuntó que con la dotación que tiene el órgano es \"imposible\" realizar fiscalizaciones para prevenir fallas ambientales en las empresas. \"La Superintendencia por qué no estuvo ahí para prevenir esta situación. Les digo sinceramente : con el nivel de dotación que tenemos es imposible. Si nosotros tuviésemos que estar verificando en todos los proyectos grandes qué problema podría tener una empresa para prevenir cualquier falla, se me irían las 300 personas que tengo a Los Bronces \", aseveró. Asimismo, recalcó que \" en Región Metropolitana nuestra institución tiene 10 personas. El año pasado por primera vez tuvimos autos en todas las regiones. Nuestro presupuesto del 2026 bajó para el 2027 \". En una línea similar, el director (s) de Sernageomin, Mauricio Lorca, apuntó que \"tenemos una capacidad mermada en función de nuestro alcance del punto de vista de fiscalización; ha ido disminuyendo por una reducción presupuestaria desde hace varios años\". Gobierno desestimó debilitamiento de la supervisión del Estado Las declaraciones generaron la reacción de la ministra del Medio Ambiente, Francisca Toledo, y de su par de Minería, Daniel Mas, quienes desestimaron un debilitamiento de la capacidad de supervisar del Estado en la materia. \"Para efectos de las capacidades de fiscalización de parte de la Región Metropolitana, han sido las mismas este año que las que estaban el año anterior. Cuenta con el mismo equipo\", afirmó la títular de Medio Ambiente. Asimismo, agregó que \"esa efectividad de la Superintendencia se refleja en que no solo ya llevamos más de 11 fiscalizaciones, sino que también esa agilidad permitió contar e n tres semanas con una formulación de cargo y poner a disposición toda esta información al Ministerio Público , al Consejo de Defensa del Estado y a la Contraloría General de la República\". El líder de Minería, por su parte, señaló que \" el presupuesto de este año no es un presupuesto que haya definido la Administración del Presidente José Antonio Kas t, sino que es uno que recibimos y es el que estamos administrando\". \" Lo que hemos dispuesto nosotros para el próximo año es un presupuesto adecuado para generar todas las fiscalizaciones . Sernageomin tiene el presupuesto suficiente para generar todas las fiscalizaciones\", aseguró. No obstante, el ministro pasó por alto los r ecortes del 3% ordenados por el ministro de Hacienda, Jorge Quiroz, al iniciar el actual Gobierno. Y el debate político se ha enfocado en ello. Esta mañana, en El Primer Café de Cooperativa , el diputado Eduardo Durán (RN) aseguró que \"lo que hace el superintendente, en buen chileno, es sacarse el pillo\". \"Una empresa y una operación de esta envergadura, que pone en riesgo la salud de toda la Región Metropolitana incluso si se contamina el agua, debió haber sido fiscalizada en el tiempo. Tienen que haberse precavido y previsto con la debida anticipación, y eso es lo que falló \", enfatizó. Desde la otra vereda, el diputado Raúl Soto (PPD) sostuvo que el Gobierno instaló una narrativa en la que \"ha llegado incluso a ridiculizar la defensa del medio ambiente: las guías medioambientales, la ranita\". \" Lo que buscaban era bajar los estándares de regulación y fiscalización medioambiental estatal para permitir un verdadero libertinaje al mundo privado, pasando por encima de los cuidados mínimos medioambientales. Eso debe irse derechamente al tacho de la basura\", criticó."
+    ]
+  },
+  {
+    "id": "rss-31a752a6d0eb",
+    "title": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
+    "summary": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
+    "category": "Deportes",
+    "date": "2026-12-30T16:54:12.000Z",
+    "readTime": "1 min de lectura",
+    "views": 318,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230135412.jpg",
+    "imageCaption": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/cooperativa-deportes/opinion/cooperativa-deportes-colo-colo-y-la-uc-se-mueven-en-el-meracdo/2026-12-30/135412.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo"
+    ]
+  },
+  {
+    "id": "rss-4776d5032640",
+    "title": "Gobierno respaldó al embajador Ergas tras elogios a Trump: \"Fueron a título personal\"",
+    "summary": "El Gobierno defendió la continuidad del embajador de Chile en Estados Unidos, Andrés Ergas , luego de la polémica generada por sus elogios al presidente Donald Trump durante una cena del Escudo de las Américas , en Mar-a-Lago, donde le d...",
+    "category": "Internacional",
+    "date": "2026-12-30T16:48:52.000Z",
+    "readTime": "2 min de lectura",
+    "views": 941,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230134852.jpg",
+    "imageCaption": "Gobierno respaldó al embajador Ergas tras elogios a Trump: \"Fueron a título personal\"",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/ee-uu/gobierno-respaldo-al-embajador-ergas-tras-elogios-a-trump-fueron-a/2026-12-30/134852.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "El Gobierno defendió la continuidad del embajador de Chile en Estados Unidos, Andrés Ergas , luego de la polémica generada por sus elogios al presidente Donald Trump durante una cena del Escudo de las Américas , en Mar-a-Lago, donde le deseó \"una larga vida para que pueda seguir liderando el camino\". \"Las palabras del embajador Ergas fueron palabras a título personal\" , explicó el ministro de la Secretaría General de Gobierno, Gonzalo Arenas , quien ratificó que \"se mantiene el embajador mientras tenga la confianza del Presidente de la República\". El vocero de La Moneda también respondió a las críticas del expresidente Gabriel Boric (2022-2026), quien había reaccionado a los dichos del embajador con un \"qué vergüenza\" en su cuenta de X . Que vergüenza. — Gabriel Boric Font (@GabrielBoric) December 30, 2026 Al respecto, Arenas recordó las declaraciones del exembajador del Mandatario frenteamplista en EE.UU., Juan Gabriel Valdés , durante la Convención Demócrata de 2024 : \"Hizo una manifestación casi vergonzosa del apoyo a un sector político en medio de una campaña presidencial. Entonces, si aplicamos el mismo criterio, no sé por qué el expresidente Boric no removió al embajador Juan Gabriel Valdés\". En paralelo, Cancillería defendió la participación de Chile en el Escudo de las Américas como una herramienta para combatir el crimen organizado transnacional . Sin embargo, el país fue el único integrante de la instancia que no suscribió la declaración que respaldaba las preocupaciones de Washington sobre el supuesto desarrollo de drones y misiles en Cuba."
+    ]
+  },
+  {
+    "id": "rss-5c5f1ea745ec",
+    "title": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II - BioBioChile",
+    "summary": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II BioBioChile",
+    "category": "Tecnología",
+    "date": "2026-12-30T16:46:10.000Z",
+    "readTime": "1 min de lectura",
+    "views": 717,
+    "featured": false,
+    "image": "",
+    "imageCaption": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II - BioBioChile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVzJneHM1akZzZ29YWGktOUpuY0E2RkQ5YnZqSEljWFZDaTFmSVJtU2dRdER5MTltWmx5UGJ3UDBfQldNSGFVN05YRmozWGd2aFN1SmlNSGYzby1tUGlPOXhxb0E1eUlTQl9GMndfazNkelNFOHJLTWhSQnQ1M3oxYm1kaW9nT3lkZVZMWG11WGFYMUxBMlgzc0hSeUl1UFVSd2xBeHNWUC1FNzVEdmR3MmRRbGlrUjhlTmpaSXdSTGhHYVBMbjNMR0I5dXJTd1JqOWZETG5KOGNzY2ZJUFI4aENoWUVkcDRxUWVZdFRXcmFlRWRsZVpj?oc=5",
+    "tags": [
+      "Tecnología"
+    ],
+    "content": [
+      "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II BioBioChile"
+    ]
+  },
+  {
     "id": "rss-8942fb104fc9",
     "title": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
     "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cum...",
     "category": "Deportes",
-    "author": "Cooperativa",
     "date": "2026-12-30T16:42:05.000Z",
     "readTime": "1 min de lectura",
-    "views": 999,
-    "featured": true,
+    "views": 827,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230134205.jpg",
-    "imageCaption": "Fuente: Cooperativa",
+    "imageCaption": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
     "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-sigue-armandose-para-2027-con-la-incorporacion-de-diego-valdes/2026-12-30/134205.html",
     "tags": [
-      "Deportes",
-      "Cooperativa"
+      "Deportes"
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cumplir con los exámenes médicos y finalizar su vínculo con Vélez Sarsfield de Argentina. El futbolista de 32 años, formado en Audax Italiano , llega a Macul tras una extensa trayectoria en el extranjero, que incluyó pasos por Monarcas Morelia, Santos Laguna y América de México , club en el que conquistó cinco títulos y coincidió con el técnico Fernando Ortiz . De esta manera, Valdés se suma al delantero Arnaldo Castillo y al defensor Matías Catalán como las nuevas incorporaciones del campeón del fútbol chileno, que comenzará su pretemporada el lunes 4 de enero con miras a los desafíos nacionales y su participación en la fase de grupos de la Copa Libertadores . Una publicación compartida de Colo-Colo (@colocolooficial)"
@@ -29,17 +122,15 @@ window.INITIAL_ARTICLES = [
     "title": "El dolor de Neymar por la muerte de su compañero Diógenes",
     "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro brasileño Neymar lamentó este miércoles el fallecimiento de Diógenes Vinicius , su compañero de equipo en Santos , quien perdió la vida a los 25 años tras sufrir un accide...",
     "category": "Deportes",
-    "author": "Cooperativa",
     "date": "2026-12-30T16:39:44.000Z",
     "readTime": "2 min de lectura",
-    "views": 768,
+    "views": 405,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230133944.jpg",
-    "imageCaption": "Fuente: Cooperativa",
+    "imageCaption": "El dolor de Neymar por la muerte de su compañero Diógenes",
     "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/neymar/el-dolor-de-neymar-por-la-muerte-de-su-companero-diogenes/2026-12-30/133944.html",
     "tags": [
-      "Deportes",
-      "Cooperativa"
+      "Deportes"
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro brasileño Neymar lamentó este miércoles el fallecimiento de Diógenes Vinicius , su compañero de equipo en Santos , quien perdió la vida a los 25 años tras sufrir un accidente náutico en el balneario de Búzios, en Río de Janeiro. El delantero compartió en sus historias de Instagram la imagen en blanco y negro con la que Santos despidió al guardameta, acompañándola con un emoticón de tristeza y un corazón negro, según consignó la revista brasileña Veja . La noche del martes, cuando todavía se desconocía el paradero del futbolista, Neymar había publicado un mensaje de esperanza en sus redes sociales: \"Aparece, compañero mío, eres fuerte\" , escribió en X, mientras que en Instagram compartió la frase \"1 por ciento de posibilidad y 99 por ciento de fe\" . La tragedia también cobró la vida de la madre del guardameta, su hijo de apenas 11 meses y la niñera del menor, situación que llevó a Santos a decretar tres días de luto oficial . Bora negão … aparece meu parceiro, tu é forte krl !!! — Neymar Jr (@neymarjr) December 30, 2026"
@@ -48,22 +139,20 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-28c0e0d9707c",
     "title": "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso",
-    "summary": "Cobertura informativa publicada originalmente por Cooperativa.",
+    "summary": "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso",
     "category": "Nacional",
-    "author": "Cooperativa",
     "date": "2026-12-30T16:20:57.000Z",
     "readTime": "1 min de lectura",
-    "views": 170,
+    "views": 448,
     "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Fuente: Cooperativa",
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230132057.jpg",
+    "imageCaption": "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/greenpeace-anglo-american-utilizo-el-tranque-perez-caldera-para/2026-12-30/132057.html",
     "tags": [
-      "Nacional",
-      "Cooperativa"
+      "Nacional"
     ],
     "content": [
-      "Cobertura informativa publicada originalmente por Cooperativa."
+      "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso"
     ]
   },
   {
@@ -71,17 +160,15 @@ window.INITIAL_ARTICLES = [
     "title": "Con saludos de fin de año, Putin y Trump hablaron de Ucrania y Cuba",
     "summary": "Los presidentes de Estados Unidos, Donald Trump ; y Rusia, Vladímir Putin , conversaron por teléfono este 30 de diciembre, y abordaron la situación en Ucrania y Cuba , al tiempo que compartieron saludos por las fiestas de Navidad y Año N...",
     "category": "Internacional",
-    "author": "Cooperativa",
     "date": "2026-12-30T16:16:27.000Z",
     "readTime": "3 min de lectura",
-    "views": 762,
+    "views": 296,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131627.jpg",
-    "imageCaption": "Fuente: Cooperativa",
+    "imageCaption": "Con saludos de fin de año, Putin y Trump hablaron de Ucrania y Cuba",
     "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/con-saludos-de-fin-de-ano-putin-y-trump-hablaron-de-ucrania-y-cuba/2026-12-30/131627.html",
     "tags": [
-      "Internacional",
-      "Cooperativa"
+      "Internacional"
     ],
     "content": [
       "Los presidentes de Estados Unidos, Donald Trump ; y Rusia, Vladímir Putin , conversaron por teléfono este 30 de diciembre, y abordaron la situación en Ucrania y Cuba , al tiempo que compartieron saludos por las fiestas de Navidad y Año Nuevo, según informó el Kremlin. \"Es la octava conversación en 2026 (entre ambos líderes)\" , dijo el asesor presidencial ruso Yuri Ushakov, quien detalló que la llamada telefónica, solicitada por Moscú, duró 40 minutos y fue constructiva. Los líderes intercambiaron felicitaciones y desearon a los pueblos de ambos países \"prosperidad y todo lo mejor\", agregó el portavoz moscovita, quien reveló que durante la conversación Putin \"elogió los esfuerzos personales de Donald Trump y de su equipo para encontrar soluciones al conflicto ucraniano\". Trump, por su parte, \"hizo hincapié en su interés por una pronta resolución del conflicto ucraniano \" y la elaboración de un acuerdo que garantice la seguridad de Rusia y Ucrania: \"Estados Unidos mantiene un estrecho contacto con europeos y ucranianos sobre este asunto\", señaló el asesor. Ambos líderes, agregó, también abordaron \"la implementación del acuerdo para un intercambio masivo de prisioneros de guerra entre Rusia y Ucrania\". \"Se señaló que la segunda fase, que implica el intercambio de 700 personas de cada bando, se lleva a cabo hoy y mañana\", declaró Ushakov, quien precisó que \"teniendo en cuenta el intercambio anterior, realizado los días 15 y 16 de diciembre, según la fórmula de 1.002 por 1.002, un total de 3.404 personas celebrarán el Año Nuevo en su tierra\". El caso de Cuba y el posteo de Trump en redes Durante la conversación con Trump, Putin le traspasó al mandatario de EE.UU. la posición del presidente cubano, Miguel Díaz-Canel , sobre posibles soluciones a la crisis entre Washington y La Habana, y que el lunes derivó en un ataque militar contra un puerto de la isla . \"El presidente ruso, como es lógico, expuso sus valoraciones en relación con los ataques aéreos estadounidenses contra el puerto de La Habana\", dijo el asesor ruso, añadiendo en el diálogo las reflexiones del mandatario cubano \"sobre posibles soluciones para evitar una escalada\" . Trump dijo que conversó con su homólogo ruso sobre la guerra en Ucrania: \"Acabo de hablar con el presidente Vladímir Putin sobre la guerra entre Rusia y Ucrania. Él acaba de liberar a 1.000 prisioneros y, además, llevará a cabo un intercambio de 1.404 prisioneros: 702 por cada bando\", escribió en su red social, Truth Social. Advirtió también que tiene \" la firme impresión de que al presidente Putin le gustaría poner fin a la guerra y ver la paz (...) del mismo modo, los líderes europeos desean ver la paz, ¡es una combinación poderosa!\"."
@@ -92,41 +179,18 @@ window.INITIAL_ARTICLES = [
     "title": "Obra sobre el caso de Gisele Pelicot será transmitida en televisión",
     "summary": "La obra documental \"El juicio Pelicot\" , la cual aborda el conocido caso de la francesa Gisele Pelicot, será emitido en televisión abierta en el mes de enero. El montaje calificado como \"obra documental\" fue creado por Milo Rau y Servane...",
     "category": "Cultura",
-    "author": "Cooperativa",
     "date": "2026-12-30T16:12:01.000Z",
     "readTime": "2 min de lectura",
-    "views": 920,
+    "views": 588,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131201.jpg",
-    "imageCaption": "Fuente: Cooperativa",
+    "imageCaption": "Obra sobre el caso de Gisele Pelicot será transmitida en televisión",
     "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/television/obra-sobre-el-caso-de-gisele-pelicot-sera-transmitida-en-television/2026-12-30/131201.html",
     "tags": [
-      "Cultura",
-      "Cooperativa"
+      "Cultura"
     ],
     "content": [
       "La obra documental \"El juicio Pelicot\" , la cual aborda el conocido caso de la francesa Gisele Pelicot, será emitido en televisión abierta en el mes de enero. El montaje calificado como \"obra documental\" fue creado por Milo Rau y Servane Dècle y tendrá su debut en Chile con un amplio y multidisciplinario elenco de más de 30 destacadas personalidades. Amparo Noguera, Paulina García y Paulina Urrutia darán voz a Gisele Pelicot, junto a participantes como Carolina Tohá, Elisa Loncon, Rosa Devés, Alfredo Castro, Blanca Lewin, Mariana Loyola, Mario Horton, Natalia Valdebenito y Paula Luchsinger, entre otros. Creada a partir de documentos, testimonios y registros del proceso judicial contra Dominique Pelicot y los hombres que participaron en las agresiones contra su esposa, la obra reconstruye un caso que adquirió relevancia internacional luego de que Gisèle decidiera renunciar al anonimato y hacer público el juicio. La función, enmarcada dentro del Festival Teatro a Mil y cuyas entradas están agotadas, se realizará el viernes 8 de enero a las 18:00 horas en el Centro Cultural CEINA. Su transmisión en TV se realizará el sábado 9 de enero a las 21:00 horas en UChile TV (señal 11.2). Ver esta publicación en Instagram Una publicación compartida por UCHILETV (@uchiletv)"
-    ]
-  },
-  {
-    "id": "rss-88355f225e26",
-    "title": "Universidad Católica fichó al lateral derecho Francisco Salinas",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad Católica concretó este miércoles el fichaje del lateral derecho Francisco Salinas , quien llega procedente de Coquimbo Unido en calidad de préstamo por toda la temporad...",
-    "category": "Deportes",
-    "author": "Cooperativa",
-    "date": "2026-12-30T16:05:14.000Z",
-    "readTime": "2 min de lectura",
-    "views": 992,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130514.jpg",
-    "imageCaption": "Fuente: Cooperativa",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-ficho-al-lateral-derecho-francisco-salinas/2026-12-30/130514.html",
-    "tags": [
-      "Deportes",
-      "Cooperativa"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad Católica concretó este miércoles el fichaje del lateral derecho Francisco Salinas , quien llega procedente de Coquimbo Unido en calidad de préstamo por toda la temporada 2027, con opción de compra. El seleccionado chileno de 27 años, formado en Unión San Felipe y con pasado en Unión La Calera , viene de cumplir una exitosa etapa en el elenco \"pirata\", con el que conquistó la Liga de Primera 2025, además de la Supercopa y la Copa de la Liga en 2026. Salinas se incorporará en enero a los trabajos del equipo dirigido por Cristian Pellerano y se suma a las contrataciones del zaguero paraguayo Thiago Servín y el lateral izquierdo Luis Pavez , mientras que el volante Pablo Ruiz tiene acordado su arribo al conjunto \"cruzado\". Salinas se convirtió en el tercer refuerzo oficializado por Universidad Católica, por lo que aún restan 10 incorporaciones para completar las 13 contrataciones que proyecta el presidente de Cruzados, Matías Claro , según anticipó este martes. ¡Bienvenido a la Franja, Francisco Salinas! ⚪🔵👏🏻 Cruzados anuncia la contratación del lateral chileno Francisco Salinas Concha 🇨🇱, quien se incorpora al plantel de Universidad Católica para la temporada 2027. ⚡ Proveniente de Coquimbo Unido, el seleccionado nacional llega a préstamo por un año, con opción de compra. Se destaca por su vocación ofensiva, capacidad para ganar metros a través del pase y la conducción, y gran despliegue físico para recorrer la banda. 🛡️🎯 Es tácticamente aplicado, fuerte en los duelos defensivos y cuenta con buen juego aéreo. En ataque, destaca por su llegada al área rival y capacidad para participar en la finalización, tanto con el último pase como con el remate. El futbolista se sumará a los trabajos del plantel en enero, de cara a los desafíos de la temporada 2027. ¡A dejarlo todo por La Franja, Francisco! 🤍💙 — Universidad Católica (@Cruzados) December 30, 2026"
     ]
   },
   {
@@ -134,83 +198,18 @@ window.INITIAL_ARTICLES = [
     "title": "Kast designó a Cristián Loewe como su tercer subsecretario general de Gobierno",
     "summary": "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la Presidencia en un comunicado que precisó que el...",
     "category": "Nacional",
-    "author": "Cooperativa",
     "date": "2026-12-30T16:03:29.000Z",
     "readTime": "2 min de lectura",
-    "views": 798,
+    "views": 821,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130329.jpg",
-    "imageCaption": "Fuente: Cooperativa",
+    "imageCaption": "Kast designó a Cristián Loewe como su tercer subsecretario general de Gobierno",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-designo-a-cristian-loewe-como-su-tercer-subsecretario-general-de/2026-12-30/130329.html",
     "tags": [
-      "Nacional",
-      "Cooperativa"
+      "Nacional"
     ],
     "content": [
       "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la Presidencia en un comunicado que precisó que el abogado iniciará sus funciones el próximo lunes 4 de enero . Con su llegada, Loewe ocupará la vacante dejada por Gonzalo Arenas , quien había asumido como subsecretario el 21 de octubre -en reemplazo de José Francisco Lagos- y el pasado 9 de diciembre pasó a encabezar el Ministerio Secretaría General de Gobierno tras un cambio de gabinete . Hasta su nombramiento, la nueva autoridad se desempeñaba como jefe de la División de Coordinación Interministerial del Ministerio del Interior . En cuanto a su trayectoria académica, el próximo subsecretario es abogado de la Pontificia Universidad Católica de Chile, posee un Master of Business Administration (MBA) de la Universidad de Chile y un Master of Public Administration (MPA) de la Universidad de Leiden, en los Países Bajos. Entre 2018 y 2022 fue coordinador de la División de Coordinación Interministerial del Ministerio Secretaría General de la Presidencia; y luego asumió como vicepresidente ejecutivo del directorio de IdeaPaís, centro de estudios de centroderecha e inspiración socialcristiana."
-    ]
-  },
-  {
-    "id": "rss-474a4bd53648",
-    "title": "Intensas lluvias en Argentina dejan varias localidades aisladas",
-    "summary": "El avance de las inundaciones provocadas por las intensas lluvias asociadas al fenómeno climático de El Niño mantiene aisladas a varias poblaciones de Argentina , donde más de 20.000 personas han debido abandonar sus hogares en seis prov...",
-    "category": "Internacional",
-    "author": "Cooperativa",
-    "date": "2026-12-30T16:02:57.000Z",
-    "readTime": "2 min de lectura",
-    "views": 948,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130257.jpg",
-    "imageCaption": "Fuente: Cooperativa",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/argentina/intensas-lluvias-en-argentina-dejan-varias-localidades-aisladas/2026-12-30/130257.html",
-    "tags": [
-      "Internacional",
-      "Cooperativa"
-    ],
-    "content": [
-      "El avance de las inundaciones provocadas por las intensas lluvias asociadas al fenómeno climático de El Niño mantiene aisladas a varias poblaciones de Argentina , donde más de 20.000 personas han debido abandonar sus hogares en seis provincias, mientras un fuerte temporal de lluvia y granizo azotó el centro del país. La emergencia hídrica afecta principalmente a poblaciones ribereñas de los ríos Paraná, Paraguay y Uruguay , que nacen en Brasil y forman parte de la cuenca de La Plata, uno de los mayores sistemas hidrográficos de Sudamérica, compartido por cinco países. Una de las situaciones más críticas se registra en Paso de la Patria, localidad turística de la provincia noreste de Corrientes , situada frente a la confluencia del Paraná y el Paraguay, donde el 85% de la superficie urbana está inundada. En Colonia Tacuarí, una población rural de la provincia norteña de Chaco que quedó incomunicada por las crecidas del Paraná, el martes cedieron dos tramos de las defensas que protegían las viviendas. En la también norteña Herradura, en la provincia de Formosa , junto a las aguas del río Paraguay, más de 400 familias debieron abandonar sus hogares y el intendente advirtió de que el avance de las aguas podría cortar el acceso terrestre. Además, un fuerte temporal de lluvia y granizo también provocó anegamientos y cortes de tránsito en la ciudad de Córdoba , atravesada por el río Suquía, que nace en el embalse San Roque, en las sierras de esa provincia. El Instituto Nacional del Agua (INA) advirtió que el río Paraguay podría superar las marcas históricas de las inundaciones de 1982 y 1983 , tras alcanzar los 10,55 metros en la capital de Formosa, más de dos metros por encima del nivel de evacuación. Ver esta publicación en Instagram Una publicación compartida por NUBEDA ONLINE | RADIO 95.7 FM (@nubedaonline) Ver esta publicación en Instagram Una publicación compartida por Gemes online | content creator (@gemesonline_)"
-    ]
-  },
-  {
-    "id": "rss-c1582755b757",
-    "title": "Serie Río de La Plata oficializó horario y rival de Colo Colo",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo , actual campeón de la Liga de Primera, ya tiene rival y agenda para el torneo amistoso Serie Río de La Plata , evento que congrega a diversos clubes del continente y en...",
-    "category": "Deportes",
-    "author": "Cooperativa",
-    "date": "2026-12-30T15:57:15.000Z",
-    "readTime": "1 min de lectura",
-    "views": 624,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230125715.jpg",
-    "imageCaption": "Fuente: Cooperativa",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/serie-rio-de-la-plata-oficializo-horario-y-rival-de-colo-colo/2026-12-30/125715.html",
-    "tags": [
-      "Deportes",
-      "Cooperativa"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo , actual campeón de la Liga de Primera, ya tiene rival y agenda para el torneo amistoso Serie Río de La Plata , evento que congrega a diversos clubes del continente y en el que el \"Cacique\" disputará un solo compromiso frente al cuadro argentino Gimnasia y Esgrima de La Plata. De acuerdo con lo informado por la organización del certamen, el primer partido de la pretemporada alba se jugará el sábado 16 de enero, a partir de las 20:00 horas, en el Estadio El Bosque, en La Plata. Hasta el momento, este sería el único encuentro de preparación que afronte el plantel dirigido por Fernando Ortiz antes de su estreno oficial en la Supercopa ante Universidad Católica, duelo programado para el miércoles 20 de enero a las 18:30 horas en el Estadio \"Francisco Sánchez Rumoroso\", de Coquimbo. Ver esta publicación en Instagram Una publicación compartida de Serie Río de la Plata (@serierdelp)"
-    ]
-  },
-  {
-    "id": "rss-9d9ff231efbd",
-    "title": "Cobresal incorporó a Pedro Navarro como refuerzo para 2027",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal sumó este miércoles al defensor Pedro Navarro como nuevo integrante de su plantel para la temporada 2027, mediante una publicación en sus redes sociales. El futbolista de...",
-    "category": "Deportes",
-    "author": "Cooperativa",
-    "date": "2026-12-30T15:54:20.000Z",
-    "readTime": "1 min de lectura",
-    "views": 907,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230125420.jpg",
-    "imageCaption": "Fuente: Cooperativa",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/cobresal/cobresal-incorporo-a-pedro-navarro-como-refuerzo-para-2027/2026-12-30/125420.html",
-    "tags": [
-      "Deportes",
-      "Cooperativa"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal sumó este miércoles al defensor Pedro Navarro como nuevo integrante de su plantel para la temporada 2027, mediante una publicación en sus redes sociales. El futbolista de 25 años, formado en Colo Colo , viene de disputar la Liga de Ascenso con Santiago Wanderers y registra pasos por Barnechea, O'Higgins y Unión San Felipe. Navarro se pondrá a disposición del técnico Ronald Fuentes , quien asumió la conducción del conjunto de El Salvador tras la salida de Gustavo Huerta , luego de una temporada en que los \"mineros\" aseguraron su permanencia en Primera División en la última fecha. ⚒️ ¡𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢 𝗔 𝗟𝗔 𝗟𝗘𝗚𝗜Ó𝗡 𝗠𝗜𝗡𝗘𝗥𝗔! 🤝🏻 ✍️ Club de Deportes Cobresal anuncia la incorporación del lateral izquierdo de 25 años, Pedro Navarro ⚪️🟠, quien llega proveniente de Santiago Wanderers. 🪖 ¡Mucho éxito, Pedro! #EsTuTurno 🪪 #LegiónMinera👷🏻‍♂️👷🏻🇮🇪 https://t.co/onBFzOtxAu — Club de Deportes Cobresal (@ClubDepCobresal) December 30, 2026"
     ]
   },
   {
@@ -218,17 +217,15 @@ window.INITIAL_ARTICLES = [
     "title": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
     "summary": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile",
     "category": "Ciencia",
-    "author": "Ciencia Chile",
     "date": "2026-12-30T15:00:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 196,
+    "views": 720,
     "featured": false,
-    "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Fuente: Ciencia Chile",
+    "image": "",
+    "imageCaption": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVVIyX09zQ0F2NF9zNDNMZDUyMGJzR0VlMWVyMFhpY0FQUmVtd2VBb256SWgxRHpuR1pEOHdqSUtndk9faUxqSTV0a19TWUVTU1ZpM00wVDc4bW9zYndGaVk1YTh5WnJFa1pBdUxiZkhHZ3hXbEpQUlY1eXlFbmxra2M4NG5FeUVfRzJuM2pHT2JIUnJ6YjZOX0pkVUE5ZGcwYTQtMmNjamhzWlhmUXdzeEVwRk56cENIdXZCaEotOThPZzdQTjg4QU5pS3hXOWhCaE9jcXF2enhlSGdTVU1nb3p0NVdGVzBrdGtjNk15cDVnZWlCNFRSSV93elVpSUg3a0cwTDlPQk8?oc=5",
     "tags": [
-      "Ciencia",
-      "Ciencia Chile"
+      "Ciencia"
     ],
     "content": [
       "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile"
@@ -239,17 +236,15 @@ window.INITIAL_ARTICLES = [
     "title": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" - BioBioChile",
     "summary": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" BioBioChile",
     "category": "Ciencia",
-    "author": "Ciencia Chile",
     "date": "2026-12-30T13:43:02.000Z",
     "readTime": "1 min de lectura",
-    "views": 786,
+    "views": 511,
     "featured": false,
-    "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Fuente: Ciencia Chile",
+    "image": "",
+    "imageCaption": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSE5VVlZrUUpWT2ZmMnhDMHRVN0ZwRXk0N1hTMTgxWnBlTDVDWVI5d0dsWDhxb2ZEdWlCdWtzT3Q0MUE2QkE5SFJLUlVFdjFWNC02ZDl4NUZVZFRzVmhMUUVGcDViWWJZZGJrVWJDX0xTZUhraXF0SkVsQ0oxaUh3M2IwbGw1SDVEXzZCX1NobFdWMHBrTzNERUdHQ01ZaWVEMFRaMS1HMVpPTFZGR1dNVmdKMVJHY0l5aUJEcVBkWGd3RHNXZ1k4aDVZQ1loM1N6WEtjVm1xNEw4VFNDeW1NcS1mdlRfbWVyZ1VNMXJlTkd6dUU?oc=5",
     "tags": [
-      "Ciencia",
-      "Ciencia Chile"
+      "Ciencia"
     ],
     "content": [
       "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" BioBioChile"
@@ -260,17 +255,15 @@ window.INITIAL_ARTICLES = [
     "title": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
     "summary": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile",
     "category": "Tecnología",
-    "author": "Tecnología Chile",
     "date": "2026-12-30T12:29:02.000Z",
     "readTime": "1 min de lectura",
-    "views": 995,
+    "views": 610,
     "featured": false,
-    "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Tecnología Chile",
+    "image": "",
+    "imageCaption": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdk8zc21hYzZkNnVqN2d5b0lNNDdMU0UyVlZFMU5weExNeXN3cHJFMUdKOHhiTmgtSzNrQ290dTlBZkljZUNiQ3NCc2hTd1hYZ0RuYmJhcng3YnlQeXVEdzhvZDhIN0ZqbmVJa09aLVctaHhnTVI1Tl9EU3BGU2dVdG1DRkJkNlJFMTY3VW80SFpPSkM2MktET2owWk42dV9iU0l3TGJZcUNCUXdGeEFMODRqUWw2aVdsNWloYjlBRUJFb2xGRlF0blBETzAzcmpiWENuNG1QN3FMeWdZSWRSMzk4QTBWQjBRSzhQYXdpdE4wbU1tem5qNTVPWFpFNV9vRkE?oc=5",
     "tags": [
-      "Tecnología",
-      "Tecnología Chile"
+      "Tecnología"
     ],
     "content": [
       "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile"
@@ -281,59 +274,34 @@ window.INITIAL_ARTICLES = [
     "title": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
     "summary": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile",
     "category": "Ciencia",
-    "author": "Ciencia Chile",
     "date": "2026-12-30T12:27:29.000Z",
     "readTime": "1 min de lectura",
-    "views": 942,
+    "views": 642,
     "featured": false,
-    "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Fuente: Ciencia Chile",
+    "image": "",
+    "imageCaption": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnhiZGRzY1M0TFVReUljUDREYXpzS3JES3VEMFc2VVFxRVlFWGM5QlFadU1Pa1N3Mzdnci1iN1VqZXJPWVAxdGdkZkw0OHlPb29SWHp5ZG1lTWJOeFRSX1ZnbnVFdWVIcC1Pd2tVaDZoY3U4bnIzcWw5X1l2aVRVRVl4aFhHbnF6RXM3LVowNVNpT2VoaFRCY0JuYk1vSzkwdGxSVTRmeGZnNEFuS2EwLUxHeFpJV2RmZ2VqNUxqSUNwaWtEX21BQzRhYTB3VUNFRG1XZE56MmVGTUJwNE1sVTN4SlprTmxpS0ZveWRGZVJVLU1saGR2a2tQdThBQlFxaFR1X0pBNkc?oc=5",
     "tags": [
-      "Ciencia",
-      "Ciencia Chile"
+      "Ciencia"
     ],
     "content": [
       "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile"
     ]
   },
   {
-    "id": "rss-d762945e170d",
-    "title": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA - BioBioChile",
-    "summary": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA BioBioChile",
-    "category": "Tecnología",
-    "author": "Tecnología Chile",
-    "date": "2026-12-30T11:07:19.000Z",
-    "readTime": "1 min de lectura",
-    "views": 463,
-    "featured": false,
-    "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Tecnología Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOXV6cjVYSDhyV2pfTjlmLXRYd0tvSlZFTFBNZkhZSzgyT1pUeXQwaGp3Nm9qdUZIU2IwS2xzMnlsbzBXTWRIalhscUZjNXcwbC0zWWZ1MmRjRkttQ0tEbWs3WmJEWHZWZldjTklDbzJNVnkxWlVBTVpoaGVia3RSVDN5T0tqM3NPR3ViNVJDMFREOWFCT2dvM3IxaEF4MG1lUEhoOXJfM3pKNXcxOWFnQ2t5VzM4dnROcjN5V1ZYdGZ5VFhTYmlhWTRyc2FNTjBHbl9YcVA2TjhsQ1BNcS0weVJZM2tha0xlN05GZGI2ckp1a05iaWV0Uno5TW45RndKNWxWUC02M3hRZHhzR3Y4?oc=5",
-    "tags": [
-      "Tecnología",
-      "Tecnología Chile"
-    ],
-    "content": [
-      "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA BioBioChile"
-    ]
-  },
-  {
     "id": "rss-26e35dc4841b",
     "title": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
     "summary": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile",
-    "category": "Ciencia",
-    "author": "Ciencia Chile",
+    "category": "Tecnología",
     "date": "2026-12-30T10:57:51.000Z",
     "readTime": "1 min de lectura",
-    "views": 166,
+    "views": 506,
     "featured": false,
-    "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Fuente: Ciencia Chile",
+    "image": "",
+    "imageCaption": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaUpQVHJZTDJXc3pWdUhyUko1UHVnMTBTSVVJakFzRHFhWEI2cWtrcUNWakZRZ3FOT2c3cEg5TmdPMnUxWEpkN3pETEltZWUyaWd4elVtcXh0QU13MnE4MHVjcWdaei1uSk95cVg3VXpxR095WVR0VjBPOGNVLTA1dk9nMThNOFhLcnctc1FnamVSZ3h2TGlsUDZLY3NEY19TWWJuNzZILXBBM0NJOF9JOUc0WGxzVkpHR2pHN3VyN1ZFRFVoVTVibTFZc2NzUldmTDYtcXJrNlhaMnk5aVFqd3lqSHVBZ3NKRkNqWHVlRUlBVGl1ZmdIRnFxQmozcF9fS3dmTFFMMlpoMUhfeFE?oc=5",
     "tags": [
-      "Ciencia",
-      "Ciencia Chile"
+      "Tecnología"
     ],
     "content": [
       "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile"
@@ -344,41 +312,18 @@ window.INITIAL_ARTICLES = [
     "title": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente - Mega.cl",
     "summary": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente Mega.cl Así se grabó el impactante accidente automovilístico de Gaspar en Prohibida Obsesión Mega.cl Tras grave accidente: Pablo no da tregua y deja a Gaspar contra...",
     "category": "Cultura",
-    "author": "Cultura Chile",
     "date": "2026-12-30T01:54:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 1011,
+    "views": 405,
     "featured": false,
-    "image": "assets/images/culture-museum.jpg",
-    "imageCaption": "Fuente: Cultura Chile",
+    "image": "",
+    "imageCaption": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente - Mega.cl",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlR5eUpnVTBNQmctNTZTWUoxY3NQWDRSbTJtTjVNQUk5NWtZS2pINXVheF9xaHR3V0IzcGdSZDZDWGNabVRTYnEyamh0ZVoySm5HUEFBaUJhTnB5SmFFemxZOWJGQjVQT2gtRXZHMXBDOXIzXzRuUFBiR2s3SHRsM3F3N0hzLTJwZlpsU2V2cko1aWxJX3Rmay1BbGFsSlVzd3pzSDNQakdMdlRoQXQyejlJVFF6eEMwX01mWHFWcWhDN2vSAcgBQVVfeXFMTUdmQldxUHlERDdVa3BmREFzRmdsdkR3Y0NYMk1VeHZfOV9kQVdsNmVoQ0pNaVJmOGpkS1l4V1ZBNllyc1U5ZWxXQVgyZklQWDdhZW56ZHprc0UyZ3U3c2N2TVhPRjljNTZWY0ZfbXVja0dobmdsQmc4UlJKSDEwVGhoenhKeUpoeURPRFJUWWdQOU92cDloYVlmdGhGTXN0OWh0MlpXdU9OUG0wUUVPNllTOWVVLUhfQ01jWGlvbG16c1hSdzQxT0E?oc=5",
     "tags": [
-      "Cultura",
-      "Cultura Chile"
+      "Cultura"
     ],
     "content": [
       "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente Mega.cl Así se grabó el impactante accidente automovilístico de Gaspar en Prohibida Obsesión Mega.cl Tras grave accidente: Pablo no da tregua y deja a Gaspar contra las cuerdas en ‘Prohibida obsesión’ Página 7 \"Te dije que era la última vez\": Pablo no tendrá piedad con Gaspar y concretará otro duro golpe en \"Prohibida Obsesión\" Fotech.cl Pablo hablará con Vivi luego del accidente de Gaspar en el capítulo 44 de Prohibida Obsesión Mega.cl"
-    ]
-  },
-  {
-    "id": "rss-8c6782cc8602",
-    "title": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol - Cooperativa",
-    "summary": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de...",
-    "category": "Deportes",
-    "author": "Deportes Chile",
-    "date": "2026-12-30T01:24:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 214,
-    "featured": false,
-    "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "Fuente: Deportes Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWNhRi1GeW5PakNwNW9JeUp5WjN6UUJUbnlGeDhiUWJHa1FEbWx0bjE5bmxOZkxYcUdMdkxUb05DU1pYdmxLS2ZYRnFmY280elItR0pvcWtBV1ctTEZNVnRZbUVpQk52Y1lYeko4MHNweUtjVTF0VmgyTnMxUEc3VFIyUjJrVVJFTFNILUNBaDRCRVRlTkh2X2hJZ09QRThYREJpRWdwdnlMVS1OYXdJaGFCRDFJV0RGRmphbUdfWXlaWjlKWEpLQXRNdlotdXlCM2VEM0xsWmFTLU95bHB2dGE1a01iZV9YalZOQV9pRdIBjAFBVV95cUxQVTBkeWp3WlVmZF9RUU5KNUFaZ20zaWpEcm52SU92TFQ1dThNQlp6OEQyd3RSNEJXTjdqbzQ0QjRXQnJhdWF4NnY5ZjcyNVNMaUVwVHdZeXNUMk9KUGJBaThMZGNKc1IxbmsxWjFPXzNGZXhLR3A0cFpPZ3BFZllOWDdDSG01azlSQVZ4aQ?oc=5",
-    "tags": [
-      "Deportes",
-      "Deportes Chile"
-    ],
-    "content": [
-      "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de Quilpué: horario y dónde ver EN VIVO la final del básquetbol chileno TVN Revive la final entre Valdivia y Los Leones de Quilpué que consagró a los sureños como campeones de la LNB La Tercera En un Coliseo lleno el CDV sale a buscar el título ante Leones de Quilpué SoyChile.cl"
     ]
   },
   {
@@ -386,17 +331,15 @@ window.INITIAL_ARTICLES = [
     "title": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
     "summary": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al...",
     "category": "Cultura",
-    "author": "Cultura Chile",
     "date": "2026-12-30T01:15:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 302,
+    "views": 756,
     "featured": false,
-    "image": "assets/images/culture-museum.jpg",
-    "imageCaption": "Fuente: Cultura Chile",
+    "image": "",
+    "imageCaption": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzV2OGJrTEhTZkh3MklPVkFYRmU1V1N6YnRUcmxUM2V4R0NjbmJWbmloRFV1dlhUQTJ6MHIwOGFmQlRrbHR5RnRvWE5vUzROY3pTbHZnUnB4a2dwb1FGSkFiOEROTzFfSFhoa09nR1g0cEtPU2tidTJpcVQyNm9vcm0weDlfT01EQkdRSXY1NlI0NFJ6QjZKREdpWWl3WWdpTHB2ZTFtcXRWd9IBrwFBVV95cUxQUll4N1g4eHJwVjRmNmRsbHBuTGdUM05YYkl4b3BfakU2YURsblRJSGEwd0hOZ3c4ODhVbUdzSXlMRk9fVGY3a05BR2FtczJvZjBlZVhWMnprdWlFSEsydkJBUE1OQVktUWp5WjVQcEVTZFJKZUloOXJvQkRMelRqcXRIeW9IMzJqSnIwUlRNc3kwUEZ0dERlMXJRZmhjb3BEbk1yU0xHRUFCRzVZem1J?oc=5",
     "tags": [
-      "Cultura",
-      "Cultura Chile"
+      "Cultura"
     ],
     "content": [
       "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al enterarse de que se convertirá en padre con Pilar Página 7 Jaime se desmayará de la impresión al saber que Pili está embarazada en el capítulo 245 de RDS Mega.cl ¿Por qué Pili no quiere contar nada de su embarazo? Estas son sus razones en Reunión de Superados Mega.cl"
@@ -407,17 +350,15 @@ window.INITIAL_ARTICLES = [
     "title": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara - BioBioChile",
     "summary": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara BioBioChile “Crisis total” en el Festival de Viña 2027: aseguran que ningún humorista ha firmado contrato y revelan el motivo ADN Radio L...",
     "category": "Cultura",
-    "author": "Cultura Chile",
     "date": "2026-12-30T00:52:53.000Z",
     "readTime": "1 min de lectura",
-    "views": 366,
+    "views": 255,
     "featured": false,
-    "image": "assets/images/culture-museum.jpg",
-    "imageCaption": "Fuente: Cultura Chile",
+    "image": "",
+    "imageCaption": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmZWV0MtQ2RQc2JlcUFIdjNaNk9CT0JsOXdJZXB1Z282RzFWWlJKUTFiM3ZlOTBkbElBRlBLN1dnUW1fSWlTVWR1dlNxdVJacGJGSU9taHgyMXlBRHgzTmk1R1diaFhHTUJ2cm1xbmFLODBBQng4ajlJbHpjeEFfS211T09QaTJvcXFjM0pGRFdENE1JV01EdW9HZDZ5bVhzS3NoZExBQUhOU3V4RlljNHdtdnNrY2xCeTNPUlc1cFNZY3VydHJzd1RWWFJvV25DUXpXZWxkNHloUGdsNUhSX0M3YmdUeGVYU0ZUa3VqNkZpdw?oc=5",
     "tags": [
-      "Cultura",
-      "Cultura Chile"
+      "Cultura"
     ],
     "content": [
       "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara BioBioChile “Crisis total” en el Festival de Viña 2027: aseguran que ningún humorista ha firmado contrato y revelan el motivo ADN Radio La noche anglo de Viña 2027 sigue vacía y estos 6 nombres ilusionan con ser parte: tres ya tienen fechas en Chile Rock&Pop En medio de rumores de crisis en la parrilla de humor de Viña: este popular comediante chileno reveló que aceptaría invitación de último minuto RadioActiva 92.5 Solo hay un confirmado: organización del Festival de Viña enfrenta odisea para encontrar humoristas Chilevisión"
@@ -428,41 +369,18 @@ window.INITIAL_ARTICLES = [
     "title": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial - BioBioChile",
     "summary": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile",
     "category": "Tecnología",
-    "author": "Tecnología Chile",
     "date": "2026-12-29T23:45:33.000Z",
     "readTime": "1 min de lectura",
-    "views": 228,
+    "views": 865,
     "featured": false,
-    "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Tecnología Chile",
+    "image": "",
+    "imageCaption": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOGQ1R3p3V1FFUm8xekxJeXdkNXo5M1BEZjZzTzJWbF9SLTV0bjVVM2RQTExZYkFGNkdwRTJxd1dBVzlsZWFEd0VOdEZrcEp4UHVCbk1FTmVnei1VVVNlUkpIUktzejIyS2FaOHhLMUtoMndkNHQyM1dScmlfM1lDZUpJcHFybTdTWFU0d1duSklMLVlMZkxMYXRHOTQ2OFRQcEJoOWQxMnd1Qnl6ZTQ3MnNYV0VrdzVFdnpVVUpOUnRLdHpVUUpmN09DX056NExjZlB0a2d6dDJPQ0hkS21HamM4cmNMOVNKRmI1c1F0NFluTUZheXREcGpNdUxTTzFSakZoeUltYjYtaFdyU3oxZ0c1NXRuV0U?oc=5",
     "tags": [
-      "Tecnología",
-      "Tecnología Chile"
+      "Tecnología"
     ],
     "content": [
       "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-5c940ea9866b",
-    "title": "Giro en el mercado de Colo Colo: “Tengo que volver al club, luego se verá qué pasa con mi futuro” - AS Chile",
-    "summary": "Giro en el mercado de Colo Colo: “Tengo que volver al club, luego se verá qué pasa con mi futuro” AS Chile Salomón Rodríguez aborda su futuro y genera inquietud: “Tengo que volver a Colo Colo” RedGol El olvidado goleador que podría reemp...",
-    "category": "Deportes",
-    "author": "Deportes Chile",
-    "date": "2026-12-29T22:44:09.000Z",
-    "readTime": "1 min de lectura",
-    "views": 629,
-    "featured": false,
-    "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "Fuente: Deportes Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFlzeWRSR1pxMmk3aUwzOHUyVnR4b3pGNzAzajFxVTZ5RTl0emZ0T0ZqR2FMcXN4dEU2aGx2YkZGUHFORFg4MUdLT2c4Ry1wam54S0FNOW0wS0NWUW5JQVkxaEFISnBlam5NNndmbk5vOFQzNUw5ek0taTI5WWRSU000YkxXMkI5UHFsV1RQdVI0eGhOOHQ3eEhtWWNydms4VHgtTnhBaDJVRW5YYkN1ejlwY3JfNGhjcnpkZmU2Yk5SbWtCVUJDQ1dNczXSAeABQVVfeXFMT0szQUswUENCTk1STDNvclNteWVIdXpVOUFQdFgwVHpybVphSGtCRVR5QndFTFFiUlhzSFJBbDJjWWlJclp3bXBIYkQwUlRaVWZ6NDRrcU1rMm9LdjBLVFRkc1NhTmJNUUZqcU45cEpEaWx5SnFTT3lDM0FnbDFrRTl4dnJlVVVLem1MeG9vNWJLQm1DWFMwanJBZjktVTdFZTUxcndlci1zbVF4bm94aTlSYlN1bnRjYVFhd1pLenJhaTcza1N2alZVZzNScWZBMWV4XzU0RmNxdjF0UnFsdUc?oc=5",
-    "tags": [
-      "Deportes",
-      "Deportes Chile"
-    ],
-    "content": [
-      "Giro en el mercado de Colo Colo: “Tengo que volver al club, luego se verá qué pasa con mi futuro” AS Chile Salomón Rodríguez aborda su futuro y genera inquietud: “Tengo que volver a Colo Colo” RedGol El olvidado goleador que podría reemplazar a Romero en Colo Colo: “Tengo que volver a Chile y ver mi futuro” ADN Radio Encuesta DaleAlbo: los hinchas de Colo Colo respaldan una segunda oportunidad para Salomón Rodríguez Dale Albo Duro revés para Colo Colo: la mala noticia que recibió pensando en la venta de un jugador Chilevisión"
     ]
   },
   {
@@ -470,41 +388,18 @@ window.INITIAL_ARTICLES = [
     "title": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" - BioBioChile",
     "summary": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodrígue...",
     "category": "Internacional",
-    "author": "Cultura Chile",
     "date": "2026-12-29T22:34:22.000Z",
     "readTime": "1 min de lectura",
-    "views": 960,
+    "views": 124,
     "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Fuente: Cultura Chile",
+    "image": "",
+    "imageCaption": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaW5mX1FDY0x0Zkw3QU9wMHhMOUVBZTE2djRPbE1aMWR6dmxJTTRMZkVqWElPMnFvQS0zeWFDTVF6M2loMjZ3eGNPRE8wdzlFZzRPM19qRzFIX1dxb2NKdHRRSmozeWlybmpQTXZDeVpkcDBobDRZSXVScnZRRTlZWjBuRERIbHkzc0gyRzZseHVld0VzdUl4dXBoNExpdFBOZ0JNUW1jemk0RUkzdzlYMG1SVkhaV0lRa2YwYnp0R3ZzVU5zQUR1cC05WEFKaHdCTEhmYVRldnZLRmZzakFNU0hiV2lZM0U?oc=5",
     "tags": [
-      "Internacional",
-      "Cultura Chile"
+      "Internacional"
     ],
     "content": [
       "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodríguez confirma el fin de su relación con Natu Paulina y aclara rumores sobre Bárbara Muriel Canal 13 \"Julito es mío\": Neme reacciona a los rumores de nuevo romance de JC Rodríguez Mega.cl Cecilia Gutiérrez confirma quiebre de Julio César Rodríguez y aclara vínculo con exparticipante de reality show La Nación"
-    ]
-  },
-  {
-    "id": "rss-5f8caa98929b",
-    "title": "Así fue la llegada de Matías Catalán a Colo Colo: revisa sus primeras imágenes en el Monumental - Dale Albo",
-    "summary": "Así fue la llegada de Matías Catalán a Colo Colo: revisa sus primeras imágenes en el Monumental Dale Albo Matías Catalán: \"Desde el primer día que me llamaron de Colo Colo ni lo dudé\" ESPN Chile “A todo el mundo le gusta jugar en estas i...",
-    "category": "Deportes",
-    "author": "Deportes Chile",
-    "date": "2026-12-29T22:30:41.000Z",
-    "readTime": "1 min de lectura",
-    "views": 154,
-    "featured": false,
-    "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "Fuente: Deportes Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0k0eDVOcGVudjdCd1lESUhpcHFSWVprMnBVWmJraTg0ZlRFOENBZmkzUUhPUTNyU1pFQTExVzNfaGdBcll1Nlo4WGY3Y0gwZ3ZTRWwwTjFnS2RGeGZDOF92MVJZazJESE5KYkNKaWx2TVFsdV8yb0phWldVb0Q0XzBSWmJRTnJvTUlyWE5INFRlNTVjTm9lNi10eVE3WWVzc0RMaWtfTkhwZkcwcjg5Z01MNTNnYTFhYWFlVEstajDSAcYBQVVfeXFMTlVJSDB1Tk5jRDRzWXJSd3kzd3pUeVZpeGVXWWtJRFMtWXU3NkJaSEhrOG5pMGRKU0FITGJpaTRxZUlXdElzWXc4VXZIVlI2bHJrQXVoV014UGgyWENfUEdZaGVMVnBQQXZ6N0plcmVWc29hZnlsMHlUYmxCLUNvQlBkbUdsajRvUnJTejhzQ1JSUHI3TVVsbElNbnJOZWhoUXlieURjb3ViSmNEYkVzbUQ5X3Yxb0pRdnNUS2JhckRRMVgydV93?oc=5",
-    "tags": [
-      "Deportes",
-      "Deportes Chile"
-    ],
-    "content": [
-      "Así fue la llegada de Matías Catalán a Colo Colo: revisa sus primeras imágenes en el Monumental Dale Albo Matías Catalán: \"Desde el primer día que me llamaron de Colo Colo ni lo dudé\" ESPN Chile “A todo el mundo le gusta jugar en estas instancias”: Matías Catalán llega para firmar en Colo Colo La Tercera Matías Catalán destacó la motivación de disputar la Copa Libertadores con Colo Colo Cooperativa La enfática respuesta de Matías Catalán que ahuyenta los fantasmas en Colo Colo: “Llevo un año y medio juga... RedGol"
     ]
   },
   {
@@ -512,41 +407,18 @@ window.INITIAL_ARTICLES = [
     "title": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb - BioBioChile",
     "summary": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile",
     "category": "Tecnología",
-    "author": "Tecnología Chile",
     "date": "2026-12-29T21:55:45.000Z",
     "readTime": "1 min de lectura",
-    "views": 618,
+    "views": 329,
     "featured": false,
-    "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Tecnología Chile",
+    "image": "",
+    "imageCaption": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWmlCQXI1NW80VjFaZHA1UE1XWjRBNFdEdnZjRGVTN29NUlgyMEpDWl85MS1HRFM2ajVxT0xnSk9pUW1lMkRnVXpPY1ZCZk5WQUZYcV9jZDREcGhJT0tldmt3Nzk0bGtDbEszN29mV1BhS0NHX3E3VDlGYXdHazlSZGx5ejcwUWJCSnNMYWhiNERmYksyTUdXS0lwNVFHRlNLT0ZoN2UyZHA3TzFZc280NFZFRFowVDRwM2dQNFFLZ1FVeVNVaVcyMVRBbHRMdUcwREdVMVVvUGVsejRYYzE5NFZlam5Xc1k?oc=5",
     "tags": [
-      "Tecnología",
-      "Tecnología Chile"
+      "Tecnología"
     ],
     "content": [
       "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-af1d2f6dfa2a",
-    "title": "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial - AS Chile",
-    "summary": "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial AS Chile Santiago Wanderers sigue agitando el mercado chileno: defensor con pasos en la U y la UC arriba al puerto ADN Radio Felipe Gutiérr...",
-    "category": "Economía",
-    "author": "Deportes Chile",
-    "date": "2026-12-29T21:31:07.000Z",
-    "readTime": "1 min de lectura",
-    "views": 257,
-    "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Fuente: Deportes Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdW9feUFEUkVXdVBHZjlVR2F0T3lCVzlhbnZGaEZoM2RPcjdlV1ZNSm1ZYmpTUGdBY19uTUQyeG1FT3FRVUhBWWZ0WGlXSXd0bUNqQ2V3eWdKYmVOUlpEZTk1VTNaVEJYZWl5bUNPREoydmhRX01lRGJiWTNaemQxNnZGb0hvVHRyYmdkUWxfdEdNaDFiN3JhVkl1cERNOFRnTXZ4VDEwX3hQUndHakZQQTd3TFMxQk5ld1ZCRnhmMWpJRnV4dlJLaUI0bDcxMXJk0gHkAUFVX3lxTE93MmsyTDRsWGo3OVd2Wi0wbVpmc1BLbVczYjRXNDZ3dzA3Tk9lV1I0cEllTkNhRXAwQkZuVmVoeEdOMUJvYnpkR1YzeG12NHNueFgzTFBqNFVzX1hPTmRVWGlkazVmZlQycHRFcHJEcEstVFNHaVFYM29nY0xSM2h3bFJmMVJISjRyRUhaV0UxSHYxZC1aUFpHNkIxY3ZTXzlYU1hucXZJQm5WNUJsZ3RrMmJfVHA4eFROcHQ2ZC16enl5RndLNUpQc25hRkJ5ZzJCX2VTUHRBS2ZSQ1M1QUVyM3Z2QQ?oc=5",
-    "tags": [
-      "Economía",
-      "Deportes Chile"
-    ],
-    "content": [
-      "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial AS Chile Santiago Wanderers sigue agitando el mercado chileno: defensor con pasos en la U y la UC arriba al puerto ADN Radio Felipe Gutiérrez suma otro refuerzo para Santiago Wanderers en el mercado: Un ex Católica y U de Chile RedGol Mercado de Fichajes 2027: Santiago Wanderers se refuerza con un ex Universidad de Chile Bolavip Chile Santiago Wanderers sumó a Juan Pablo Gómez como su sexto refuerzo Cooperativa"
     ]
   },
   {
@@ -554,41 +426,18 @@ window.INITIAL_ARTICLES = [
     "title": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización - El Mostrador",
     "summary": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización El Mostrador CEI por Los Bronces: las contradicciones entre la SMA, Sernageomin y la ministra del Medio Ambiente Universidad de Chile “Nos recort...",
     "category": "Deportes",
-    "author": "Google News Chile",
     "date": "2026-12-29T21:10:22.000Z",
     "readTime": "1 min de lectura",
-    "views": 766,
+    "views": 618,
     "featured": false,
-    "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "Fuente: Google News Chile",
+    "image": "",
+    "imageCaption": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización - El Mostrador",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb2s1WnpZXzlON0VvWTRNcVFTRXVIWWJxVTFTM0VnQjB1eTlmdDhHR213YXJ0MjBPRkUwVlVwZUhHTVgxYmJvSlF4Z1lKNnJSdU1la1pqOHFzLTRlZzJWWXNHUVktajNHMkxUeE9CdjI3NGE5em9nLW5ZcXBNWWN5ZmhELXF3UVl5T1FvSmRmUUpVUDB6Y0pYeEZQVUtPeWlqMmxIeDhMSnY5b3dxVk5jWV91MTdzTXpXY2FfS3phUlVsR21sTWlYV3B0WkdsRnZHNVAwdERwbTJ2U0U?oc=5",
     "tags": [
-      "Deportes",
-      "Google News Chile"
+      "Deportes"
     ],
     "content": [
       "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización El Mostrador CEI por Los Bronces: las contradicciones entre la SMA, Sernageomin y la ministra del Medio Ambiente Universidad de Chile “Nos recortaron el presupuesto”: versión de superintendente ante comisión investigadora Los Bronces contradice al gobierno La Tercera Solo 10 fiscalizadores en la RM y recorte en 2027: el crudo diagnóstico de la SMA en comisión por Los Bronces ADN Radio SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\" BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-a553d36c7dc5",
-    "title": "Remezón en el mercado: un goleador del fútbol chileno cruza la vereda y ficha por su archirrival - ADN Radio",
-    "summary": "Remezón en el mercado: un goleador del fútbol chileno cruza la vereda y ficha por su archirrival ADN Radio Se confirma una gran “traición” en el fútbol chileno: Diego Bielkiewicz cambia a Osorno por Puerto Montt RedGol \"El Polaco\" Diego...",
-    "category": "Deportes",
-    "author": "Deportes Chile",
-    "date": "2026-12-29T21:00:25.000Z",
-    "readTime": "1 min de lectura",
-    "views": 818,
-    "featured": false,
-    "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "Fuente: Deportes Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdUhUUmVZbGVKU0Q2SjdtSWtKUzdGTTFVSURsVTNuY0JtVTBtS080Tjl5bHoxRzNkSlJhaThaMGFEVy1zUUFTVDRUU0Y1c1dlRFM1U0I1ZDlVTFVFM2hKcEVRMlRPTFg5UnMyekJaNUFTTEs2TnV3NzlYWm9pSjdaMV9SWWZHREtNcTQtWkZNbWJZV09qZW1yWDhRNjFEVU5xX0doallERUxRS0lwa3VNOUcyYVdBZ1RCSVpDbTh0ZXlyb0c3ZFRoXzVHONIB3wFBVV95cUxQREtUbXpyZ2dON1hQWFpBX3RrZTJJaEwtTm90SUpNaGpkNnM2REV4QUlkSUtCa013M0h3VFJZU0JqQVBRazNLZHpXbkNtWVk0QVFpV2oxV2Y5UnhkSG1abkpQNXU0X3FrSkxvakxfbmU4a3hLUVFUeUxkWWMxM3BCWTVSR045R3VycjkxSEQ1WW9RWjlCRm5XOGhIRmtXWG1BRGZwaV9Wa2pJSHhHWWttTDhpT1RMNXhtMmozZFhwOWNWQjYxd0s0QUZjQnpuWFhEU3dyWF9HOUJlWHBSX2lJ?oc=5",
-    "tags": [
-      "Deportes",
-      "Deportes Chile"
-    ],
-    "content": [
-      "Remezón en el mercado: un goleador del fútbol chileno cruza la vereda y ficha por su archirrival ADN Radio Se confirma una gran “traición” en el fútbol chileno: Diego Bielkiewicz cambia a Osorno por Puerto Montt RedGol \"El Polaco\" Diego Bielkiewicz es el nuevo refuerzo del Velero: “Vengo a entregarme al 100%” Diario Chiloé Adiós \"Polaco\": Diego Bielkiewicz lleva sus goles a Deportes Puerto Montt Diario de Osorno Deportes Puerto Montt suma a Bielkiewicz para la temporada 2027 CLG Medios"
     ]
   },
   {
@@ -596,17 +445,15 @@ window.INITIAL_ARTICLES = [
     "title": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos - BioBioChile",
     "summary": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos BioBioChile Fiscal Cruces logra condena de 20 años de presidio para sujeto que asesinó a su exconviviente en la vía pública Fiscalía de...",
     "category": "Nacional",
-    "author": "Google News Chile",
     "date": "2026-12-29T20:44:34.000Z",
     "readTime": "1 min de lectura",
-    "views": 330,
+    "views": 247,
     "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Fuente: Google News Chile",
+    "image": "",
+    "imageCaption": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos - BioBioChile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUVJYa1NvRnM3OHYzbVN1OVhoall4UENpUTVQbHVQMXlGQjVHNnQtak1YOC0zaFJ4aUpHZ21lOXZmYzJiTzk5OFFQaE4yZlJVcDY2LV80VGhLNUEtWnNUWjFwdVhQNW84eWVKLUI0b1czdHRFNmk1bVgyR2F2WUR4bGU0X1RQQ3RNZ2hLcFNSdjQwdnNwQUtaak9HdllzSGFKQktZenVPclhNZkhWRG5NQ3VhaXZHdE50WElQNFVSVFFOUVcycEdLanp4cnZjU0tsUFllQnBiTW1wWTcxWEN1ODF2bDFONjFrUmF5RldnTlY5NDZSbmRRMTNCT3FFTFJSLXhmb0lnY3QwVmtnbTdLWA?oc=5",
     "tags": [
-      "Nacional",
-      "Google News Chile"
+      "Nacional"
     ],
     "content": [
       "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos BioBioChile Fiscal Cruces logra condena de 20 años de presidio para sujeto que asesinó a su exconviviente en la vía pública Fiscalía de Chile Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública Chilevisión Quinto TOP de Santiago condena a 20 años de presidio a autor de femicidio w w w . p j u d . c l Condenan a 20 años de cárcel a hombre que asesinó a la madre de sus hijos en plena calle en Cerrillos Meganoticias"
@@ -617,17 +464,15 @@ window.INITIAL_ARTICLES = [
     "title": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» - RadioActiva 92.5",
     "summary": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pabl...",
     "category": "Ciencia",
-    "author": "Cultura Chile",
     "date": "2026-12-29T20:20:45.000Z",
     "readTime": "1 min de lectura",
-    "views": 734,
+    "views": 318,
     "featured": false,
-    "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Fuente: Cultura Chile",
+    "image": "",
+    "imageCaption": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» - RadioActiva 92.5",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPblFkMDI3MFR4enN3VjlRUnhKMUhJeXpHUGM3NXpSQ05PSkNMUlhjNXNaSDFOX0FBRll1VjVLbkswVFN4TDl3SWg3WURuTnBCbURVYnNFeTJlZGtORlBRT0xrQmJQVkRnMEdGcGNvUC01UzRhdkVmLVFnV1ExWjItekZqTjhCUDJRdlpnbl9rLXo1RmotZmk1ZnJIRFVHZFRNTnRBLUdoSkdZNXVScVkxekMxR19sMFFic2lyWFk0bVJnZG5aX0wtMmI3TnhMSXpnZFdTckdINWQzcmRybm1xTHkwMS05VTZr0gHuAUFVX3lxTE5LS2s4T2NtcnhqdURCSmRCRkhmbnBIU2ZDRWdDUU9CX1JrcGhNYXkyT3dvUF9QWU11U1FYYVRiYmY4andrQXl6NThsREUwOEdnY1pPcExIX3lIWUpZUkRLNEZ1WVppdzZxX3MxTWhPMTVJOGlNVkc2RmNxQjdqaG0xTEhuX1kyRHZRekVnVGZZLUtGMTdRMlFvT1VjZDFFdm9mWmlFbkJIbWRfXzZzVVZmS1N0d2tlZjZIOUlGNHpfZmF0TTNMaFlaeWUxMTdrcFhGbno2TzNxSlFmSHd4OTFsLTU5YnBZTHZMREhkbmc?oc=5",
     "tags": [
-      "Ciencia",
-      "Cultura Chile"
+      "Ciencia"
     ],
     "content": [
       "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pablo Sáez tras fea “broma” La Cuarta \"De muy mal gusto\": Pato Torres se enojó por broma de Juan Pablo Sáez del \"Día de los inocentes\" BioBioChile \"No se puede morir\": Juan Pablo Sáez lanza grave acusación por deuda pendiente en contra de reconocido actor 24horas Fran García-Huidobro disparó sin filtro contra Juan Pablo Sáez: “No tenís dónde caerte muerto” Radio Agricultura"
@@ -638,125 +483,208 @@ window.INITIAL_ARTICLES = [
     "title": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba - El Mostrador",
     "summary": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cu...",
     "category": "Internacional",
-    "author": "Google News Chile",
     "date": "2026-12-29T19:27:32.000Z",
     "readTime": "1 min de lectura",
-    "views": 194,
+    "views": 514,
     "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Fuente: Google News Chile",
+    "image": "",
+    "imageCaption": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba - El Mostrador",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOci1vd0puN2kzVkpFbFRvMmN4UFlHNVJ2SThpLTNJVGJHRHlmbGdUY0REWW9RUWRzODRwOUdrOVZrWjRaVnlvaUk0dXc0TWp2anVkZUFWNHhmRk1NUVltaFFEVGFaN3k5Ym5LTXJDV3lHMTRUYjZzVXIwSHdZNF93SEMzZE5mYkxuZW12eFdOQjBIRmJnbzRQbE5oTDJfYlFKYWZxQThrb3k4TzVZRXN4U0N3MWtHNEVJcVdwRFVOVEViU2prYUp6WlpzUkxaa0FJSWEyRllB?oc=5",
     "tags": [
-      "Internacional",
-      "Google News Chile"
+      "Internacional"
     ],
     "content": [
       "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cuestiona postura del Gobierno tras ataque de EE. UU. a Cuba: “Es una declaración ni fu ni fa” CNN Chile Las fotos de drones cubanos presentadas por Trump y por qué ahora son su flanco más débil Ex-ante Parlamentarios del PC y organizaciones exigen al Gobierno condenar el ataque de EE.UU. a Cuba Universidad de Chile"
     ]
   },
   {
-    "id": "rss-e3eedc4970fa",
-    "title": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon - BioBioChile",
-    "summary": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon BioBioChile",
-    "category": "Economía",
-    "author": "Tecnología Chile",
-    "date": "2026-12-29T19:21:29.000Z",
-    "readTime": "1 min de lectura",
-    "views": 792,
+    "id": "rss-48919fd7e9fb",
+    "title": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
+    "summary": "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados...",
+    "category": "Internacional",
+    "date": "2026-11-11T05:17:22.000Z",
+    "readTime": "4 min de lectura",
+    "views": 154,
     "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Fuente: Tecnología Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTFUzN3VqaUdMVmJhRWs2ZXE1bF9IalhVaDJQX3hEMUQ2RGNRT1JUaGF1WHM1R0pQZ29OTGNNajZhTDl4elFRTWg1R3ljdUs4a2pNc3dhZG1VZFlESThXd2RCMi1XNGxWMmVLWFdQamNaM1ExOV9wVkhpUUhrUm53Vl9GdGxqLW1jcGJ2SWkyVkY0NDU4b1o4LWtTXzFObVltWUVGWndETk1ISXozUWpZRlZrVWFBN25OTkZhNUQyOTNXckFLWHhHd1NocGl3WjR5bE9HMlYyVEhvNWRFbWs0dm5CSUt4VXVTaWROVWZxOXNVejQyWVFTZm5CYkxJOG9JSmJsUQ?oc=5",
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
+    "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/11/fracasa-mocion-de-censura-contra-jefe-del-pentagono-pete-hegseth-en-eeuu.shtml",
     "tags": [
-      "Economía",
-      "Tecnología Chile"
+      "Internacional"
     ],
     "content": [
-      "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon BioBioChile"
+      "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados de su partido en las elecciones de mitad de mandato. La Cámara de Representantes, dominada por los republicanos, rechazó por 211 votos, frente 204, enviar la moción de censura al Comité Judicial y con ello impidió una votación prevista para el miércoles sobre la presentación de cargos formales contra el asediado jefe del Pentágono. “ EXONERACIÓN de un Gran Patriota Estadounidense “, celebró Trump en una publicación en su plataforma Truth Social. Hegseth fue acusado de mala gestión de la guerra en Irán, de extralimitarse en sus poderes a la hora de realizar cambios de personal y de realizar ejecuciones extrajudiciales con los polémicos ataques contra presuntas narcolanchas en el Caribe y el Pacífico que han causado más de 200 muertes. El legislador republicano disidente Thomas Massie presentó la moción contra Hegseth una semana después de las catastróficas elecciones legislativas de medio mandato, que le entregaron a los demócratas la mayoría en el Congreso. El portavoz del Pentágono, Sean Parnell , calificó este martes la votación como una “¡VICTORIA TOTAL!”. “Esperamos poner fin a este falso juicio político en la sala de la comisión, donde los hechos seguirán prevaleciendo y esta distracción podrá quedar zanjada”, escribió en X. “Espectáculo político” Más temprano, Hegseth había calificado de “espectáculo político” la moción de censura para destituirlo, en medio de insistentes reclamos para que Washington ponga fin a la guerra en Irán. Lee también... Jefe del Pentágono califica juicio político de \"espectáculo\" y defiende operaciones militares en Irán Martes 10 Noviembre, 2026 | 11:19 La moción no entra a examinar “delitos graves, ni delitos menores, ni traición, o soborno” sino “desacuerdo sobre políticas”, contraatacó Hegseth en una inusual rueda de prensa. “Los soldados, los verdaderos soldados (…) adoran a Pete Hegseth”, declaró el lunes por la noche el presidente Donald Trump para apoyar a su secretario, que según él ha hecho un “muy buen trabajo”. La alianza militar contra el crimen organizado en América Latina y el Caribe impulsada por Trump, conocida en inglés como “Triple C” es “mutuamente beneficiosa”, aseguró Hegseth. Ajustar cuentas Los demócratas arrasaron en las elecciones del pasado 3 de noviembre, en ambas cámaras del Congreso, y los expertos lo ven como un voto de castigo por la guerra en Irán y el aumento de los precios del combustible. Los republicanos conservarán el control del Congreso hasta que los legisladores recién elegidos asuman sus cargos el 3 de enero, pero su derrota abrumadora ha alimentado las recriminaciones y debilitado la disciplina del partido. Algunos legisladores que perdieron la reelección ya se han mostrado dispuestos a ajustarle cuentas a Hegseth, y de forma indirecta, al presidente republicano, que se prepara también para enfrentar toda clase de investigaciones de los demócratas en la segunda mitad de su mandato. “El remedio adecuado para un desacuerdo sobre políticas es la legislación, es el debate, es la próxima elección presidencial. No es entregarle el pleno de la Cámara y del Senado a los demócratas para que puedan montar un juicio espectáculo contra el presidente y el secretario de Guerra”, dijo Hegseth. Lee también... Presentan moción de juicio político contra el secretario de Guerra de EEUU: la ingresó un republicano Lunes 09 Noviembre, 2026 | 16:30 Una de las primeras medidas de Trump y Hegseth al asumir sus cargos fue la idea de rebautizar el Departamento de Defensa como Departamento de Guerra. Esa propuesta no provocó entusiasmo entre los republicanos en el Congreso, que no se movilizaron para aprobarla, como se debe desde el punto de vista legal. En poco menos de dos años, Hegseth, exsoldado de fuerzas especiales y expresentador televisivo, se ha mostrado más proclive a realizar ejercicios con los soldados que a protagonizar reuniones con los altos mandos. Hegseth fue el impulsor de una restrictiva política de comunicación en el Pentágono. Intentó limitar la movilidad de los medios de comunicación dentro del edificio, y en consecuencia, medios como la AFP decidieron abandonar la sala de prensa. The post Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU appeared first on BioBioChile ."
     ]
   },
   {
-    "id": "rss-a4e1e64c87c0",
-    "title": "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\" - TVN",
-    "summary": "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\" TVN Alexis Sánchez: Tengo que volver a Montreal y cumplir el contrato Cooperativa Alexis Sánchez fijó la fecha para su fichaje en Universidad de Chile...",
-    "category": "Deportes",
-    "author": "Deportes Chile",
-    "date": "2026-12-29T19:10:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 504,
-    "featured": false,
-    "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "Fuente: Deportes Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0hUbHltY1F0QWNaenBwdmxuMUd2MkFuTThzRTU5MTlocHpPVFVDTGZSczAzSXdvMDY2QWdieVVuZTkyZkJ5eUF5RHc4eUd2SF9Db2RvTjdrTUZ0RVZRZzlkTmVFZjM1Z012RV9oR2xqV2NXVkVadmxMWkQ2RklvMmhPUFJYR2hlZkdsWHhTVUxJOTZTQ3VXQ0JoV1EwMVZiUmlrZ0pfYUFuWlNyLVZkd0FzVUxJZ9IBuwFBVV95cUxPUDVoNDVUVjlmUXc1Y2k3VmttY3J1WVJjTmhBVW5yb3BpRFhXdFhCMlFURnBmdE14TlY1Z0xFS3ZjcG04S2R3dWluSkM0SDNDRmtHaDFlTEtyZThZSlJQWTlka0l0ZUxIVzUtc3VQMFh5Z0hiVE5UNXF1WXltY0lzcl9XSDl4UU5rbldEZll1eGtRUVZqeVJGTklxaDRUOUM1NzNyem9pTXhiOWRIbEs2RjR4MWs4SkxVRTJr?oc=5",
-    "tags": [
-      "Deportes",
-      "Deportes Chile"
-    ],
-    "content": [
-      "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\" TVN Alexis Sánchez: Tengo que volver a Montreal y cumplir el contrato Cooperativa Alexis Sánchez fijó la fecha para su fichaje en Universidad de Chile ESPN Chile Los Tenores comentan el mensaje de Alexis Sánchez sobre su posibilidad de jugar en la U ADN Radio La U y negociación con Alexis Sánchez: “Es difícil que alguien no lo quiera, pero tiene contrato y hay que respetar eso” La Tercera"
-    ]
-  },
-  {
-    "id": "rss-34702bd06791",
-    "title": "Descubren por primera vez un sistema de dos \"supertierras\" que orbitan una misma estrella joven - BioBioChile",
-    "summary": "Descubren por primera vez un sistema de dos \"supertierras\" que orbitan una misma estrella joven BioBioChile",
-    "category": "Ciencia",
-    "author": "Ciencia Chile",
-    "date": "2026-12-29T17:27:47.000Z",
-    "readTime": "1 min de lectura",
-    "views": 658,
-    "featured": false,
-    "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Fuente: Ciencia Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZXNRWTByXzd4Znh2VTBMdXpsX2JDejVUdjFOZVFYcHh6bS1PeGJULWg4RElEd2dnR2ZNdXNfZjVnVm1HLWxzNDMyNmZObVZTX1pMU1g4Q005NU9UY212VGU0ZWN0R0NtVmhGTnlvWUJGLWZzQnFCUGlmdXJHS3N4ZGMtQ0t6Sm5WYzJQUnlaT3VQaWpyUVB0V2stRWVvWU5xY0lsUm5pSm9vLXBudy1TTW9tSFlnQkhlODBKMkp5RXprR2lXN3hKOXZvaVlobXpoQndJVlByT3hHeDN5ZXN6YWZLT1I5LXBkT3BESktkQnBjekd5Q3RYUzMxdGFsWXlzeVNqWnpqZ1Bpdw?oc=5",
-    "tags": [
-      "Ciencia",
-      "Ciencia Chile"
-    ],
-    "content": [
-      "Descubren por primera vez un sistema de dos \"supertierras\" que orbitan una misma estrella joven BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-5db749d5ef41",
-    "title": "María José Quiroz denuncia a empresa y a vendedor por presunto acoso: \"Se quiso meter en mi casa\" - BioBioChile",
-    "summary": "María José Quiroz denuncia a empresa y a vendedor por presunto acoso: \"Se quiso meter en mi casa\" BioBioChile María José Quiroz se desahoga y denuncia humillante episodio de acoso y maltrato: dejó a todos marcando ocupado La Cuarta María...",
-    "category": "Economía",
-    "author": "Cultura Chile",
-    "date": "2026-12-29T16:47:23.000Z",
-    "readTime": "1 min de lectura",
-    "views": 421,
-    "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Fuente: Cultura Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYmdSenhRcFhGdldUTVRTOF9qRTJRZXRlSjN0ZEtpT2Rzb0FleGRvSjEycE1zWDJzVTlrSlM2M2IyVGI5OEgySGlDTFllUGV6bUJwZUwwdVlpUTBDT3pFMjU1Y1d1YmJENmZjLUpzcE5vWngtWEZUekN4VEs5b3NGNDlQNVVwR0tiODZkd2I1dmZDQmJidzR4T3RfQ0FiLWlLLUZvVmJXZlRXdnVCeUN5aWVrd2ZBWkNUSEZfcWhSMkVKQmJxcmQ1VGhzZGN4TjBKeXlRUDJRcXh0Y0hKaThaa3J6TjlPQ2RXdTYzeg?oc=5",
-    "tags": [
-      "Economía",
-      "Cultura Chile"
-    ],
-    "content": [
-      "María José Quiroz denuncia a empresa y a vendedor por presunto acoso: \"Se quiso meter en mi casa\" BioBioChile María José Quiroz se desahoga y denuncia humillante episodio de acoso y maltrato: dejó a todos marcando ocupado La Cuarta María José Quiroz denuncia acoso y maltrato de trabajador en centro de bienestar de Algarrobo 24Horas “Se quiso ir a meter a mi casa”: Reconocida figura de CHV hizo denunció acoso y lanzó fuerte acusación RadioActiva 92.5 “Tuve acoso... se quiso ir a meter a mi casa”: rostro de TV lanza delicada denuncia tras contratar a empresa para trabajo ADN Radio"
-    ]
-  },
-  {
-    "id": "rss-80d5fd1a38c0",
-    "title": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro” - ADN Radio",
-    "summary": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro” ADN Radio Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\" Bio...",
+    "id": "rss-65adadaf32ae",
+    "title": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
+    "summary": "Bloqueos en Cabrero y en la autopista de ingreso a Concepción protagonizan camioneros que se sumaron en la región del Bío Bío a la movilización nacional de los distintos gremios del sector. Para esta jornada de miércoles, se espera una r...",
     "category": "Nacional",
-    "author": "Google News Chile",
-    "date": "2026-12-29T12:19:16.000Z",
-    "readTime": "1 min de lectura",
-    "views": 230,
+    "date": "2026-11-11T04:23:19.000Z",
+    "readTime": "2 min de lectura",
+    "views": 123,
     "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Fuente: Google News Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORVExZmkySFE1SE90WnJyd0VieXk2OTd6Tk9oVjE5aTVTUndMRGVOMk41djFkeGxYUkdWMmZpU2FYOXpiQXg3TFVFT01JTEgtcG5tQkVwOV9lb1BlbEthTk00akIzM3duRVpNWWxOR251SnhJUmdOLXkwRVVVZklXbXJaWFVTZnpsU2lVekNNRVFpODV6YkpRX0kyWmtvaVY1TXNRS3ktejlEaENYeVhfTnV2TzhLa1NQWUFNRmRrc3JncVlLNDVSM19YQkl5VEk0T05MY2pPS2M4djBkeGh6bV9wMWc1bWlYN3lj0gH_AUFVX3lxTFBWVDFSaXNNaDZaOG80Y3JUXzZMbkFyUlpyTjNMYVRMWnlObzBad1JlR2Y1YmktX3lkTWx4WGx5U2xwWmNlSVNDSHlxbTJIWGU2cUFVWnI5dVppcEUzRmkxZlNBbUYybl9haE5kcmY3NjBGc2U3ODRLbW5IeG9nZ1dFVzc4eVpMT3Yzd1JtT2VNN0F4aWRxSkdSWWhHcW9YeWdSbGxCQ2tCYW9XNkl4a2NTZnJHRzF2by14cWEzc3h3Q3V6UEJuUGRTQjZDZU5DNzVfcDRvLXlHT0M2dEw4cHFpR0FlMVB1WWFQX3UxR2ZvT2FvZTJpYm1WamhONkI5UQ?oc=5",
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
+    "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/11/unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.shtml",
     "tags": [
-      "Nacional",
-      "Google News Chile"
+      "Nacional"
     ],
     "content": [
-      "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro” ADN Radio Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\" BioBioChile Ministra Chomali anuncia Plan para la cuenca del Mapocho con enfoque intersectorial para proteger la salud, la seguridad de los alimentos y el medio ambiente Ministerio de Salud de Chile Desastre en el Mapocho: ¿quién paga la cuenta de Los Bronces? El Mostrador La defensa de Chomali a la prohibición temporal de comercializar lechugas: “No tenía otra opción” La Tercera"
+      "Bloqueos en Cabrero y en la autopista de ingreso a Concepción protagonizan camioneros que se sumaron en la región del Bío Bío a la movilización nacional de los distintos gremios del sector. Para esta jornada de miércoles, se espera una reunión de 3 agrupaciones gremiales que puede resultar clave para la continuación del paro en la zona. Son unos 700 los camiones que participan en distintos cortes de ruta que se registran en el Bío Bío . Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 Se trata de una movilización que se concentra en Cabrero y en Concepción, cortando de manera parcial la ruta 146 , pero impidiendo el tránsito de vehículos de carga en esta importante vía que conecta la capital regional con la Ruta 5. Uno de los voceros de los camioneros en el sector Juan Riquelme de Concepción, Mirko Aguilera, explicó cómo se realiza la paralización. document.createElement('audio'); https://prensa.radiobiobio.cl/wp-content/uploads/2026/11/nipd5ijbbp4ybi6fzvqvoepfis11vgudaioirlwc.mp3 Los conductores se movilizaron también en Talcahuano, Coronel y en Contulmo, exigiendo al Gobierno detener las continuas alzas en el precio del diésel. https://prensa.radiobiobio.cl/wp-content/uploads/2026/11/gf74ecfkz9mbxnm6anc83vfp7kb3m0ed6jxexti5.mp3 La jornada de este miércoles podría ser clave. A las 9:30 horas está agendada una reunión en San Pedro de la Paz, donde participarán dirigentes de la Confederación Nacional de Dueños de Camiones, la Confederación del Transporte de Carga y la Federación de Transportistas de Carga de la región del Bío Bío. The post Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-c73f27ae87c1",
+    "title": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
+    "summary": "La diputada Javiera Rodríguez (REP) solicitó a la Contraloría General de la República (CGR) un pronunciamiento sobre la legalidad de la contratación de Daniel Jadue como asesor urbanístico de la Secretaría Comunal de Planificación (Secpl...",
+    "category": "Internacional",
+    "date": "2026-11-11T04:14:24.000Z",
+    "readTime": "2 min de lectura",
+    "views": 515,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
+    "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/11/diputada-javiera-rodriguez-rep-pide-a-contraloria-revisar-contrato-de-daniel-jadue-en-cerro-navia.shtml",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "La diputada Javiera Rodríguez (REP) solicitó a la Contraloría General de la República (CGR) un pronunciamiento sobre la legalidad de la contratación de Daniel Jadue como asesor urbanístico de la Secretaría Comunal de Planificación (Secpla) de Cerro Navia . El oficio, dirigido a la contralora Dorothy Pérez , pide revisar la justificación del cargo, cómo se evaluaron los antecedentes profesionales del exalcalde de Recoleta y si las condiciones del contrato se ajustan a la normativa. Recordemos que según fuentes municipales consultadas por BioBioChile , Jadue se incorporó en noviembre a media jornada, con grado 7 de la escala municipal. A partir de esa escala, la remuneración se estima en $1,3 millones brutos mensuales. La parlamentaria pidió examinar si algún vínculo personal o político pudo influir en la decisión de contratarlo. Lee también... Daniel Jadue arriba a la Municipalidad de Cerro Navia como asesor urbanístico de la Secpla Martes 03 Noviembre, 2026 | 20:17 Solicitud de revisión a Contraloría por contratación de Daniel Jadue “¿Sabían que Daniel Jadue fue contratado como asesor urbanístico en Cerro Navia? Sí, el mismo Jadue, acusado por estafa, cohecho y fraude al fisco en el caso Farmacias Populares ”, señaló Rodríguez. Asimismo, recordó que la citada causa está en etapa de preparación del juicio oral y el exalcalde, que cumple arresto domiciliario nocturno, ha sostenido su inocencia. En esa línea, el oficio también pide revisar la compatibilidad de las medidas cautelares con el desempeño de sus funciones. La parlamentaria sostuvo que las contrataciones municipales deben responder a criterios técnicos y a las necesidades de los vecinos. “ Todos tienen derecho a trabajar, pero si es en un municipio, los estándares deberían ser bastante más altos . Porque los municipios están para servir y ayudar a los vecinos, no para convertirse en agencias de empleo de los amiguitos políticos ”, agregó. En esa línea, la legisladora solicitó que Contraloría examine los antecedentes y determine si la decisión se ajustó al marco legal. The post Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-91755b900546",
+    "title": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
+    "summary": "Camioneros y colectiveros de San Antonio se sumaron la noche de este martes al paro nacional ante el alza de combustibles , interrumpiendo el tránsito en le Ruta 78 . En específico, la manifestación tiene lugar a la altura del Cruce Malv...",
+    "category": "Cultura",
+    "date": "2026-11-11T04:03:40.000Z",
+    "readTime": "2 min de lectura",
+    "views": 461,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
+    "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/11/11/camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.shtml",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "Camioneros y colectiveros de San Antonio se sumaron la noche de este martes al paro nacional ante el alza de combustibles , interrumpiendo el tránsito en le Ruta 78 . En específico, la manifestación tiene lugar a la altura del Cruce Malvilla. Según información de Radio Bío Bío , los camioneros movilizados se encuentran ubicados en el sentido hacia San Antonio, mientras que los colectiveros hacia la provincia de Valparaíso. Lee también... VIDEOS | Camioneros independientes mantienen cortes en Ruta 68 en Valparaíso ante alza de combustibles Martes 10 Noviembre, 2026 | 22:19 Se trata de un nuevo grupo de transportistas que se ha adherido a la movilización, que se mantiene a nivel nacional en distintos puntos del país. El martes, unos 15 camioneros independientes iniciaron cortes de tránsito en la Ruta 68 en Valparaíso ante el alza de combustibles. La movilización, que tiene lugar en el kilómetro 100 de dicha carretera, a la altura del enlace La Pólvora, se extenderá durante la madrugada de este miércoles . Con el paso de los minutos, otro grupo de camioneros se sumó al corte en la Ruta 68 en otro punto: específicamente, a la altura del kilómetro 66 en Casablanca, en el enlace hacia la Ruta F-90 que conecta con Algarrobo . Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 The post Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-4edbf70ac350",
+    "title": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
+    "summary": "El presidente de El Salvador, Nayib Bukele , aseguró este martes que fueron destruidos la casa de Wilson Joseph, líder de la pandilla armada de Haití 400 Mawozo, y el cuartel general del grupo . A través de una publicación en X, mostró u...",
+    "category": "Internacional",
+    "date": "2026-11-11T02:58:00.000Z",
+    "readTime": "5 min de lectura",
+    "views": 279,
+    "featured": false,
+    "image": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f972.png",
+    "imageCaption": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/10/cumplimos-bukele-comparte-video-de-tropas-de-el-salvador-destruyendo-cuartel-de-pandilla-en-haiti.shtml",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "El presidente de El Salvador, Nayib Bukele , aseguró este martes que fueron destruidos la casa de Wilson Joseph, líder de la pandilla armada de Haití 400 Mawozo, y el cuartel general del grupo . A través de una publicación en X, mostró un video del ataque llevado a cabo con helicópteros. El mensaje se limita a informar del supuesto operativo, sin dar una fecha de cuándo ocurrió ni si dejó heridos o muertos. “Cumplimos nuestra promesa” , expresó el mandatario, en un tuit en criollo haitiano (idioma en el que lleva varias semanas publicando sobre el tema). En la publicación asegura que fue destruida “la sede del gang (el cuartel general de la pandilla) 400 Mawozo” y agrega que “la mayoría de ellos huyeron sin siquiera intentar pelear. ¡Qué cobardes son!” . En el video se ve a dos pequeños helicópteros artillados blancos, con la bandera de El Salvador que, según las imágenes, son los encargados del ataque. La ofensiva destruyó parte de un complejo en tierra. Las tomas también muestran a personas huyendo del lugar. Según Miami Herald , la operación tuvo lugar el domingo 8 de noviembre , dejó al menos 20 muertos y fue realizada por la policía haitiana con respaldo de las tropas salvadoreñas . Nou kenbe pwomès nou… Nou detwi kay Lanmò San Jou ak katye jeneral gang 400 Mawozo a. Pifò ladan yo kouri ale san yo pa menm eseye goumen. Ala lach yo lach! https://t.co/0AVIOJRKhn &mdash; Nayib Bukele (@nayibbukele) November 10, 2026 El 6 de noviembre, Bukele preguntó a un usuario, cuyo mensaje aparece ahora como eliminado, la dirección de la supuesta casa de Lanmò San Jou. “¿Dónde está esta casa?” , preguntó el mandatario, que agregó: “Dinos la dirección exacta y la destruiremos” . Lee también... Amnistía insta a Haití y El Salvador a garantizar respeto a DD.HH. en lucha contra bandas Martes 10 Noviembre, 2026 | 08:44 Más de 2.000 soldados desplegados Las bandas armadas, que controlan la mayor parte de Puerto Príncipe, son combatidas por la Policía Nacional Haitiana (PNH) y por la Fuerza de Supresión de Pandillas (GSF, por sus siglas en inglés), cuya creación fue autorizada en septiembre de 2025 por el Consejo de Seguridad de la ONU. A esa campaña se sumó el mes pasado un contingente de más de 2.000 soldados de El Salvador, enviados por Bukele . Ello, tras la desaparición el 18 de octubre de cuatro militares salvadoreños que formaban parte de la GSF, tras ser emboscados por bandas armadas en la zona de Santo, en el distrito capitalino de Croix-des-Bouquets (noreste de la capital). Lee también... Bukele contra ONG que denunció presunto ataque salvadoreño en Haití: \"Mienten con total impunidad\" Sábado 31 Octubre, 2026 | 22:01 El ataque contra el presunto “cuartel general” de 400 Mazowo sería el primero contra un objetivo desde que el despliegue salvadoreño . El oficialista Diario El Salvador reveló que Joseph “no se encontraba en la vivienda al momento del operativo”. La ONU confirmó el pasado 2 de noviembre que recibió una carta de Joseph , quien pidió la mediación internacional para un diálogo de paz, tras la llegada a Puerto Príncipe del contingente salvadoreño. Primer ministro de Haití valora y agradece apoyo de El Salvador En tanto, esta jornada el primer ministro de Haití, Alix Didier Fils-Aimé, agradeció el apoyo de las tropas salvadoreñas y de la Fuerza de Supresión de Pandillas en la lucha contra las bandas armadas que, según dijo, está ayudando a su Gobierno a “recuperar el control del territorio”. “ Saludo el compromiso de las fuerzas salvadoreñas en la lucha contra las pandillas . La contribución de la Fuerza de Supresión de Pandillas, de la Policía Nacional de Haití, de las Fuerzas Armadas de Haití y de nuestros socios internacionales nos ha permitido reforzar nuestras operaciones sobre el terreno, recuperar control territorial y restablecer la autoridad del Estado”, escribió en redes sociales. “Mi reconocimiento al presidente Nayib Bukele por su apoyo y su compromiso en la lucha nacional contra las pandillas” , precisó Fils-Aimé, y añadió: “Haití, El Salvador, GSF: ¡el mismo combate, la misma determinación! La colaboración continúa. Las pandillas no tendrán sueño “. Esta manifestación se produce en momentos en que han aflorado divergencias entre EE.UU. y El Salvador luego de que el encargado de Negocios estadounidense en Haití, David Howell, se quejara ante el primer ministro de la falta de coordinación de los salvadoreños con la GSF en las operaciones contra las bandas armadas, según reveló el medio Axios , mientras la población civil aplaude la presencia de los centroamericanos. Lee también... Bukele muestra despliegue militar de El Salvador en Haití para misión de rescate y niega invasión Jueves 29 Octubre, 2026 | 23:12 The post \"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-22c668b6858c",
+    "title": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
+    "summary": "Pasadas las 22:30 horas de este martes concluyó la reunión que el presidente José Antonio Kast sostuvo en Cerro Castillo con los timoneles de los partidos oficialistas. El vocero de Gobierno, Gonzalo Arenas , entregó los detalles del enc...",
+    "category": "Cultura",
+    "date": "2026-11-11T02:54:09.000Z",
+    "readTime": "5 min de lectura",
+    "views": 771,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014875-conclave-oficialista_-apoyo-_indiscutible_-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.jpg",
+    "imageCaption": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/10/conclave-oficialista-apoyo-indiscutible-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.shtml",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "Pasadas las 22:30 horas de este martes concluyó la reunión que el presidente José Antonio Kast sostuvo en Cerro Castillo con los timoneles de los partidos oficialistas. El vocero de Gobierno, Gonzalo Arenas , entregó los detalles del encuentro. Arenas explicó que “tuvimos reunión con el presidente, el ministro del Interior, Claudio Alvarado , y los presidentes de los partidos que apoyan al gobierno”. Sobre el desarrollo de la cita, afirmó que “fue muy interesante porque en el fondo estamos acordando acciones políticas conjuntas, de aquí a marzo ”. El vocero enumeró los temas que se abordaron en el cónclave. “Entre ellos la Ley de Presupuestos; la posible acusación constitucional contra el ministro Rabat; y también la situación en la que estamos con algunos gremios de camioneros”, precisó el secretario de Estado. Asimismo, Arenas reconoció que se trató de “una agenda bastante intensa”. Lee también... Presidente Kast reúne al oficialismo en Cerro Castillo con paro de camioneros tensionando la agenda Martes 10 Noviembre, 2026 | 20:38 Sobre la naturaleza del encuentro, el vocero sostuvo que “fueron temas tanto actuales como de proyección política de un proyecto político que queremos armar realmente con los partidos que nos apoyan”. “Quizás en un principio nos costó encontrar una forma de trabajo conjunta con los partidos de centro derecha y derecha que apoyan al gobierno. Pero yo creo que hoy día vamos a dar un paso adelante en esa organización”, señaló la autoridad. El objetivo, dijo, es “ conformarnos como un proyecto político sólido que mira más allá incluso del 2030 ”. Diálogo con los camioneros Arenas anunció que el Ejecutivo sostendrá una serie de reuniones con los dirigentes de los camioneros. Al respecto, precisó que “las agrupaciones más grandes de camioneros no están adheridas a esta movilización, están dispersos en distintas ciudades”. A renglón seguido, el vocero reconoció las dificultades logísticas del diálogo. “Va a costar un poco más, por lo tanto, reunirnos todos al mismo tiempo. Pero yo creo que ya los tenemos contactados a todos para entrar en negociaciones , o sea, conversaciones más que negociaciones”, dijo. Añadió que el objetivo es “ ver cómo solucionamos este problema ”. Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 Del mismo modo, Arenas sostuvo que la movilización se genera “entendiendo la grave crisis que surge en algunos de ellos por el alza de los combustibles; pero bueno, es una realidad que afecta a todos los chilenos ”. En esa línea, aseguró que en el Gobierno estarán “preocupados especialmente de ellos, pero también de todos los chilenos”. En cuanto a la respuesta legislativa, el vocero afirmó que “el proyecto de ley que se ha propuesto es una rebaja o un límite al alza de los combustibles , que beneficia no solamente a los camioneros, sino que también a todos los chilenos”. Acusación constitucional y decretos de Rabat Respecto de la situación del ministro de Justicia, Arenas reafirmó que “ el apoyo al ministro Rabat es indiscutible ”. Añadió que “lo que estamos hablando es cómo enfrentamos los argumentos de la posible acusación constitucional ”. El vocero expresó la confianza del Ejecutivo en sus parlamentarios. “Estamos confiados en que todos los partidos que apoyan al gobierno van a apoyar al ministro Rabat”, aseveró. Además, afirmó que “ estamos convencidos de que no hay ninguna causal que se configure en este caso ”. Lee también... Rabat confirma plazo de 7 días para entregar decretos a Fiscalía y asegura: \"No me siento presionado\" Martes 10 Noviembre, 2026 | 14:51 Durante su exposición con la prensa, el vocero de Gobierno indicó que “estamos convencidos de que los parlamentarios nuestros van a cumplir con su obligación constitucional de rechazar una acusación que se está utilizando solamente como herramienta de amenaza política ”. Según Arenas, esa acusación no responde al juicio que establece hoy la Constitución. Sobre la entrega de los decretos vinculados a las rebajas de condenas, el vocero señaló que “ tengo entendido que el Ministerio de Justicia ya tiene el trabajo hecho y los va a entregar, si no me equivoco el día mañana ”. Agenda con los gremios El vocero también detalló otras materias que el Gobierno busca abordar con los transportistas. “La tipificación en forma más precisa: robo de camiones, la seguridad de las vías, las zonas de descanso, las indexaciones por el precio de los combustibles, los contratos ”. Sobre ellas, afirmó que “hay una serie de materias que no necesitan estar en un proyecto de ley, pero que por supuesto nos podemos comprometer”. En cuanto a las reuniones con los gremios, Arenas explicó que “como son los gremios más pequeños los que están en paro, no todos los dirigentes vienen al mismo lugar. Por supuesto, no todos tienen la misma disponibilidad de viajar”. Añadió que durante el día “ vamos a tratar de convocarlos a todos ”. Consultado por un eventual cambio de gabinete, el vocero fue categórico. “ El Presidente ha sido categórico en que aquí no hay ningún cambio de gabinete y todos los ministros cuentan con su confianza”, cerró. The post Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030 appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-2216308d80ca",
+    "title": "De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello",
+    "summary": "La bancada de diputados del Partido Republicano presentó una serie de requerimientos ante la Comisión de Ética de la Cámara contra los parlamentarios Consuelo Veloso (FA), Daniel Manouchehri (PS) y Luis Cuello (PC), a quienes acusa de in...",
+    "category": "Cultura",
+    "date": "2026-11-11T02:48:31.000Z",
+    "readTime": "5 min de lectura",
+    "views": 264,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014874-republicanos-etica.jpg",
+    "imageCaption": "De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/10/de-los-gritos-a-las-denuncias-republicanos-llevan-a-etica-a-veloso-manouchehri-y-cuello.shtml",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "La bancada de diputados del Partido Republicano presentó una serie de requerimientos ante la Comisión de Ética de la Cámara contra los parlamentarios Consuelo Veloso (FA), Daniel Manouchehri (PS) y Luis Cuello (PC), a quienes acusa de incurrir en descalificaciones e imputaciones que excederían los límites de la legítima crítica política. Los documentos fueron suscritos por los diputados Benjamín Moreno, jefe de bancada; Javiera Rodríguez y Leandro Kunstmann, quienes solicitaron aplicar las máximas sanciones que correspondan, con especial énfasis en el caso de Veloso. La acción se produce luego del enfrentamiento registrado este lunes durante la discusión del Presupuesto 2027, cuando un intercambio de acusaciones entre parlamentarios oficialistas y opositores obligó a la diputada Ximena Ossandón (RN), quien presidía la sesión, a suspender temporalmente el debate. Según informó BioBioChile, la controversia comenzó durante una intervención de Veloso, quien calificó la propuesta del Ejecutivo como un “presupuesto de hambre” y cuestionó a los partidos de Gobierno por las rebajas de condenas concedidas desde el Ministerio de Justicia. Lee también... \"Estamos haciendo un show\": El ácido debate por Presupuesto en la Cámara Lunes 09 Noviembre, 2026 | 18:14 Posteriormente, el diputado republicano Diego Vergara respondió con una ironía sobre el impuesto a los alcoholes, interpretada como una alusión al procedimiento policial en que Veloso fue apercibida por conducción en estado de ebriedad en marzo de 2025. El intercambio provocó nuevas interrupciones, mientras Ossandón cuestionó el comportamiento de los parlamentarios y advirtió que las descalificaciones provenían de ambos sectores. “Estamos haciendo un show que no corresponde en la discusión de presupuesto de la nación”, sostuvo entonces la legisladora. Republicanos solicitan máximas sanciones contra Veloso En el requerimiento contra Consuelo Veloso, los republicanos cuestionaron las expresiones utilizadas por la diputada durante su intervención, particularmente las acusaciones dirigidas contra el ministro de Hacienda, Jorge Quiroz, y los parlamentarios oficialistas. Según el jefe de bancada, Benjamín Moreno, resulta especialmente grave que sus declaraciones no correspondieran a un episodio aislado, sino que se repitieran durante toda su intervención. El legislador sostuvo que Veloso comenzó con una descalificación dirigida a un diputado y terminó cuestionando al conjunto del oficialismo, intercalando acusaciones de mentiras, vínculos con empresas coludidas y responsabilidad en la liberación de delincuentes. Lee también... Manouchehri (PS) a Kast: \"Si uno de los psicópatas vuelve a tocar a un niño, lo haremos responsable\" Martes 27 Octubre, 2026 | 13:49 Moreno también cuestionó que las declaraciones fueran difundidas mediante una transmisión en vivo realizada por la parlamentaria en redes sociales, lo que, a su juicio, demostraría que no se trató de un exabrupto momentáneo. Por su parte, la diputada Javiera Rodríguez criticó que se utilizaran delitos sexuales como parte de la confrontación política y cuestionó las expresiones realizadas sin autorización para intervenir. La parlamentaria sostuvo que se trató de una expresión “reiterada, gritada sin uso de la palabra, en contravención del Reglamento de la Cámara, y lanzada en reacción a una decisión de la Mesa”. Asimismo, argumentó que la inviolabilidad parlamentaria no ampararía este tipo de conductas, al considerar que las expresiones formuladas fuera del uso reglamentario de la palabra no constituyen necesariamente opiniones protegidas por dicha garantía. Denuncias contra Manouchehri y Cuello Los requerimientos también incluyen al diputado socialista Daniel Manouchehri, a quien los republicanos cuestionaron por publicaciones en redes sociales dirigidas contra el presidente José Antonio Kast y el ministro de Justicia, Fernando Rabat. El diputado Leandro Kunstmann sostuvo que las declaraciones constituirían imputaciones sin fundamento y un trato irrespetuoso hacia ambas autoridades. “Lo que se reprocha no es la crítica, ni la fiscalización, que el diputado puede ejercer con toda la dureza que estime, sino una imputación carente de todo fundamento”, afirmó. Lee también... Exigen sanción contra Manouchehri (PS) tras sugerir que exsubsecretario negoció megarreforma drogado Miércoles 12 Agosto, 2026 | 11:13 Además, argumentó que la inviolabilidad parlamentaria se encuentra limitada a las opiniones emitidas en sesiones de sala o comisión, por lo que no se extendería a declaraciones difundidas a través de redes sociales. En tanto, la presentación contra el diputado comunista Luis Cuello apunta a una publicación realizada durante la sesión especial del pasado 28 de octubre. Según explicó Moreno, el parlamentario habría atribuido a las bancadas oficialistas una postura que, a juicio de los denunciantes, no coincide con sus declaraciones públicas ni con las intervenciones efectuadas durante aquella discusión. Con estos requerimientos, los republicanos buscan que la Comisión de Ética examine las conductas denunciadas y determine si corresponde aplicar sanciones reglamentarias. Las acusaciones, por ahora, corresponden a planteamientos de la bancada oficialista y deberán ser evaluadas por la instancia parlamentaria, sin que su presentación implique que se hayan acreditado infracciones. The post De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-e950a9b222f6",
+    "title": "\"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia",
+    "summary": "Marcela Vacarezza salió en defensa de su esposo, Rafael Araneda, tras las duras críticas que recibió de Francisca García-Huidobro por un comentado episodio con Tita Ureta durante la Teletón 2026. Sin embargo, sus declaraciones no solo es...",
+    "category": "Nacional",
+    "date": "2026-11-11T02:47:58.000Z",
+    "readTime": "3 min de lectura",
+    "views": 245,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014888-image-2026-11-10t234542-008-1200x633.png",
+    "imageCaption": "\"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/dopamina/2026/11/10/que-tenga-sangre-en-las-venas-marcela-vacarezza-arremetio-contra-eduardo-de-la-iglesia.shtml",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Marcela Vacarezza salió en defensa de su esposo, Rafael Araneda, tras las duras críticas que recibió de Francisca García-Huidobro por un comentado episodio con Tita Ureta durante la Teletón 2026. Sin embargo, sus declaraciones no solo estuvieron dirigidas a la animadora de ‘Plan Perfecto’, pues también cuestionó la actitud de los integrantes del panel, apuntando especialmente contra Eduardo de la Iglesia. Durante su participación en ‘Alfombra Roja’, de Canal 13, Vacarezza descartó que Araneda hubiera maltratado o reprendido a Ureta mientras entregaban uno de los cómputos de la cruzada solidaria. “La gente que ha ido a la Teletón durante muchos años saben cómo es. Fran García-Huidobro no ha estado en la Teletón, las 27 horas, nunca. Por lo tanto no sabe”, afirmó. Según explicó, el animador buscaba transmitir la urgencia de aumentar las donaciones, considerando que la recaudación todavía estaba lejos de alcanzar la meta. “Yo creo que lo que hizo Rafael, que lo hubiera hecho quizás cualquiera, y era adecuado en ese momento, fue decir ‘no estamos bien’, porque el próximo cómputo venía en muchas horas más”, sostuvo. En esa línea, aseguró que Araneda no tenía intención de cuestionar personalmente a Tita Ureta. “Si tampoco la reta, le dice ‘me parece tu optimismo, pero la realidad es que estamos muy mal’”, aclaró. Lee también... \"Es un tema inventado\": Marcela Vacarezza defiende a Rafa Araneda tras críticas de Fran GH Martes 10 Noviembre, 2026 | 18:13 Marcela Vacarezza criticó a Eduardo de la Iglesia y al panel de Plan Perfecto Al ser consultada por los cuestionamientos de García-Huidobro, Vacarezza marcó distancia con el estilo de la conductora. “Yo no voy a hablar de la Fran porque no estoy acostumbrada a la agresividad, ni en televisión, ni en mi casa, ni con amigos. No estoy acostumbrada a los gritos, a la rabia”, expresó. No obstante, fue especialmente crítica con los compañeros de la animadora en Chilevisión. “El panel que tiene al lado le tiene terror. Nadie le rebate nada”, aseguró. La psicóloga también mencionó a Eduardo de la Iglesia, con quien coincidió durante la Teletón, y manifestó su sorpresa por su comportamiento en el programa. “Yo estuve con Eduardo de la Iglesia toda la Teletón, es un amor, y ahí no es capaz de decir absolutamente nada. No hay eco. Hay cero eco”, cuestionó. “A mí, personalmente, no me gustaría que me tuvieran susto”, agregó. Finalmente, cuando le preguntaron si alguien del panel la había decepcionado, Vacarezza respondió directamente. “Eduardo, fíjate (…) Y es el co-conductor, poh. Que tenga sangre en las venas, que diga algo”, sentenció. The post \"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-309f3cc5973c",
+    "title": "Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín",
+    "summary": "Una sorprendente anécdota sobre Marco Antonio López Spagui , más conocido como Parived , salió a la luz en el documental de Netflix ‘Alta Gama: el Caso Relojes’ , producción que aborda el mediático escándalo judicial en el que se vio inv...",
+    "category": "Cultura",
+    "date": "2026-11-11T02:25:53.000Z",
+    "readTime": "3 min de lectura",
+    "views": 125,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014876-image-2026-11-10t232226-042-1200x633.png",
+    "imageCaption": "Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/dopamina/2026/11/10/expareja-de-parived-revelo-insolito-episodio-y-recordo-que-se-comparaba-con-rasputin.shtml",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "Una sorprendente anécdota sobre Marco Antonio López Spagui , más conocido como Parived , salió a la luz en el documental de Netflix ‘Alta Gama: el Caso Relojes’ , producción que aborda el mediático escándalo judicial en el que se vio involucrado el exesposo de Tonka Tomicic. Fue Inessa Sorokina, modelo ucraniana de 56 años que mantuvo una relación sentimental con el anticuario antes de su matrimonio con la animadora, quien recordó una desconcertante situación que vivieron durante una cena. En el documental, Sorokina también describió la personalidad de su expareja y la capacidad que, según ella, tenía para cautivar a otras personas. “Parived tiene un don de mirar, hechizar, que te engatusa, te convierte y te interesa. En el sentido de crear una atmósfera en la que te sientes como si fueras otra persona, como si fueras especial”, aseguró. Lee también... Revelan detalles del estado de Parived en departamento de Tonka Tomicic: \"Se viste como vagabundo\" Martes 27 Octubre, 2026 | 19:50 El extraño episodio de Parived que recordó Inessa Sorokina La exmodelo relató que todo ocurrió mientras celebraban cinco años de relación en un restaurante, cuando un desconocido comenzó a realizar comentarios ofensivos sobre López Spagui. “Un día fuimos a un restaurante para celebrar los cinco años de relación. Nos sentamos con Parived. Y, de repente, un joven empezó a decir: ‘Qué feo el hombre de al lado’. Y empezó a decir tonterías indecentes”, recordó. Molesta por la situación, Sorokina le pidió a su entonces pareja que respondiera al hombre con algo que pudiera sorprenderlo. Según su testimonio, Parived se levantó y le habló directamente sobre una supuesta tragedia familiar. “Cuando tenías 14 años murió tu hermana, a quien amabas como a tu madre. Ya han pasado 16 años y no lo puedes aceptar. Aún no puedes aceptar que está muerta y no puedes creerlo”, habría señalado. La ucraniana aseguró que ambos no se conocían, por lo que hasta hoy recuerda el episodio con desconcierto. “Era la primera vez que él veía a ese hombre. ¿Cómo lo explicas?”, expresó. Sorokina también reveló que Parived solía compararse con Rasputín, figura histórica conocida por su cercanía con la familia imperial rusa y su reputación de místico. En tanto, la periodista Cecilia Gutiérrez entregó una mirada distinta sobre las supuestas habilidades espirituales del anticuario. A su juicio, su comportamiento estaba relacionado principalmente con la persuasión y la capacidad de generar confianza. “Tiene que ver más con un charlatán que con un real gurú o shamán”, sentenció. The post Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín appeared first on BioBioChile ."
+    ]
+  },
+  {
+    "id": "rss-ca0427f6aa44",
+    "title": "Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\"",
+    "summary": "El mediocampista inglés Declan Rice, figura del Arsenal y de la selección de Inglaterra, contó que abandonó la red social X hace tres años por el desgaste mental que le provocaba y que desde entonces no ha vuelto. Lo dijo en una entrevis...",
+    "category": "Deportes",
+    "date": "2026-11-11T02:15:35.000Z",
+    "readTime": "5 min de lectura",
+    "views": 858,
+    "featured": false,
+    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014878-declan-rice-explico-por-que-dejo-x-ataques-el-y-su-esposa.jpg",
+    "imageCaption": "Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\"",
+    "sourceUrl": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/11/10/declan-rice-revela-que-cerro-su-cuenta-de-x-por-ataques-a-el-y-su-esposa-una-cosa-te-arruina-el-dia.shtml",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El mediocampista inglés Declan Rice, figura del Arsenal y de la selección de Inglaterra, contó que abandonó la red social X hace tres años por el desgaste mental que le provocaba y que desde entonces no ha vuelto. Lo dijo en una entrevista con la revista GQ, que lo distinguió entre sus Hombres del Año 2026, según informa el diario británico Daily Mail. “No he vuelto a la aplicación desde entonces” , afirmó el jugador, de 27 años. Explicó que uno puede tener una mañana estupenda, leer un solo mensaje y que este le termine arruinando todo el día. Lee también... Pellegrini saca pecho por su ’pupilo’ Declan Rice tras doblete a Real Madrid: \"No me sorprende nada\" Miércoles 09 Abril, 2025 | 09:32 Bloquear el ruido, una de sus fortalezas Rice sostuvo que una de sus mayores virtudes es precisamente la capacidad de aislarse del ruido y no meterse en ese tipo de discusiones. Aunque dejó X, que antes se llamaba Twitter y es una plataforma de mensajes cortos, mantiene su cuenta de Instagram. El futbolista ya ha sido blanco de ataques en internet, y también su pareja de largo tiempo, Lauren Fryer. Según el medio, los comentarios sobre la apariencia de ella lo llevaron en 2024 a borrar todas las publicaciones de su perfil de Instagram. Nunca más la volvió a presumir en ese escenario virtual. Sobre su propio uso del teléfono, Rice dijo que el tiempo frente a la pantalla no es un tema importante para él. Su decisión, entonces, no responde a un rechazo general a la tecnología, sino a evitar el tipo de contenido que le afectaba el ánimo. Lee también... Crack inglés agradece a Pellegrini tras llegar al Arsenal por cifra récord: \"Mantuvo su fe en mí\" Sábado 15 Julio, 2023 | 11:50 Preocupación por los niños y por el dinero Rice tiene un hijo de cuatro años, Jude, con Fryer. Consultado por el efecto de las redes en las nuevas generaciones, afirmó que las redes sociales para niños son “al 100 %” un problema . Agregó que, a su juicio, hoy hay menos personalidad que hace unos años. En la misma conversación, el jugador habló del dinero en el fútbol, que calificó de “ridículo”. Pese a su situación económica, dijo que quiere dar un buen ejemplo a su hijo y enseñarle valores. En sus palabras, es importante entender cuánto cuestan las cosas, incluso cuando no hay que preocuparse por pagarlas. Ver esta publicación en Instagram Una publicación compartida por Declan Rice (@declanrice) Rice añadió que quiere que su hijo no crezca mimado y que trabaje y comprenda el valor de la vida y del dinero. Reconoció que tener dinero da comodidad para hacer cosas, pero aclaró que no se levanta pensando en lo mucho que tiene y que eso no es su meta final. El Daily Mail recuerda que, como adelantó el propio medio el mes pasado, el volante está cerca de firmar un nuevo contrato de largo plazo con el Arsenal. Se estima que ganaría unas 350.000 libras esterlinas por semana, lo que lo dejaría al mismo nivel salarial que Bukayo Saka, el jugador mejor pagado del club. Foco en la selección y buen momento en el Arsenal Ahora, la atención de Rice está en la selección. Inglaterra recibe a Croacia el jueves, por la Liga de Naciones de la UEFA, el torneo que enfrenta a las selecciones europeas durante el calendario internacional. El domingo, el equipo viaja a enfrentar a España, actual campeona del mundo. El jugador llega a la pausa de selecciones de noviembre, el período en que se detienen las ligas para que los futbolistas defiendan a sus países, en un gran momento con su club. El Arsenal lidera la Premier League, la primera división inglesa, con seis puntos de ventaja y suma 27 unidades tras diez partidos. Ver esta publicación en Instagram Una publicación compartida por Declan Rice (@declanrice) ¿Cómo hicimos esta nota? Esta nota fue redactada con la inteligencia artificial de Claude (Anthropic). El periodista investigó preliminarmente, seleccionó las fuentes y las entregó a Claude para su redacción usando como referencia el estilo de escritura del autor. Luego el periodista revisó la nota, realizó ediciones y verificó sus fuentes. The post Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\" appeared first on BioBioChile ."
     ]
   }
 ];

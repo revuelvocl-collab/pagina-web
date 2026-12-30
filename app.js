@@ -64,7 +64,6 @@
     modalCat: document.getElementById('modal-article-cat'),
     modalTitle: document.getElementById('modal-article-title'),
     modalSummary: document.getElementById('modal-article-summary'),
-    modalAuthor: document.getElementById('modal-article-author'),
     modalDate: document.getElementById('modal-article-date'),
     modalReadtime: document.getElementById('modal-article-readtime'),
     modalImg: document.getElementById('modal-article-img'),
@@ -297,15 +296,14 @@
     if (!lead) return;
 
     el.heroLead.innerHTML = `
+      ${lead.image ? `
       <div class="hero-lead-media" data-open-id="${escapeHTML(lead.id)}">
         <img src="${escapeHTML(lead.image)}" alt="${escapeHTML(lead.title)}">
-      </div>
+      </div>` : ''}
       <span class="badge">${escapeHTML(lead.category)}</span>
       <h1 class="hero-title" data-open-id="${escapeHTML(lead.id)}">${escapeHTML(lead.title)}</h1>
       <p class="hero-summary">${escapeHTML(lead.summary)}</p>
       <div class="card-meta">
-        <span>Por <strong>${escapeHTML(lead.author)}</strong></span>
-        <span aria-hidden="true">·</span>
         <span>${escapeHTML(lead.timeLabel || formatArticleDate(lead.date))}</span>
         <span aria-hidden="true">·</span>
         <span>${escapeHTML(lead.readTime)}</span>
@@ -315,7 +313,7 @@
     const timelineItems = sortedByDate.filter((a) => a.id !== lead.id).slice(0, 4);
     el.timelineFeed.innerHTML = timelineItems.map((art) => `
       <article class="timeline-item" data-open-id="${escapeHTML(art.id)}">
-        <span class="timeline-time">${escapeHTML(art.timeLabel || 'Hoy')}</span>
+        <span class="timeline-time">${escapeHTML(art.timeLabel || formatArticleDate(art.date))}</span>
         <h3 class="timeline-title">${escapeHTML(art.title)}</h3>
         <span class="timeline-cat">${escapeHTML(art.category)} · ${escapeHTML(art.readTime)}</span>
       </article>
@@ -354,9 +352,10 @@
       const isSaved = state.bookmarks.includes(art.id);
       return `
         <article class="news-card" data-open-id="${escapeHTML(art.id)}">
+          ${art.image ? `
           <div class="news-card-img-wrap">
             <img src="${escapeHTML(art.image)}" alt="${escapeHTML(art.title)}">
-          </div>
+          </div>` : ''}
           <div class="news-card-body">
             <div class="news-card-top">
               <span class="badge">${escapeHTML(art.category)}</span>
@@ -373,9 +372,9 @@
             <h3 class="news-card-title">${escapeHTML(art.title)}</h3>
             <p class="news-card-summary">${escapeHTML(art.summary)}</p>
             <div class="card-meta">
-              <span>${escapeHTML(art.author)}</span>
-              <span aria-hidden="true">·</span>
               <span>${escapeHTML(art.timeLabel || formatArticleDate(art.date))}</span>
+              <span aria-hidden="true">·</span>
+              <span>${escapeHTML(art.readTime)}</span>
             </div>
           </div>
         </article>
@@ -410,12 +409,18 @@
     el.modalCat.textContent = art.category;
     el.modalTitle.textContent = art.title;
     el.modalSummary.textContent = art.summary;
-    el.modalAuthor.textContent = `Por ${art.author}`;
     el.modalDate.textContent = formatArticleDate(art.date);
     el.modalReadtime.textContent = art.readTime;
-    el.modalImg.src = art.image;
-    el.modalImg.alt = art.title;
-    el.modalCaption.textContent = art.imageCaption || art.title;
+    const figureEl = el.modalImg.parentElement;
+    if (art.image) {
+      figureEl.hidden = false;
+      el.modalImg.src = art.image;
+      el.modalImg.alt = art.title;
+      el.modalCaption.textContent = art.imageCaption || art.title;
+    } else {
+      figureEl.hidden = true;
+      el.modalImg.removeAttribute('src');
+    }
 
     el.modalContent.innerHTML = (art.content || [])
       .map((p) => `<p>${escapeHTML(p)}</p>`)

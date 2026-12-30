@@ -2,16 +2,6 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import crypto from 'node:crypto';
 
-const FALLBACK_IMAGES = {
-  Nacional: 'assets/images/hero-city.jpg',
-  Internacional: 'assets/images/hero-city.jpg',
-  Economía: 'assets/images/economy-andes.jpg',
-  Tecnología: 'assets/images/tech-lab.jpg',
-  Ciencia: 'assets/images/science-atacama.jpg',
-  Cultura: 'assets/images/culture-museum.jpg',
-  Deportes: 'assets/images/sports-stadium.jpg'
-};
-
 function decodeEntities(str = '') {
   return str
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -38,7 +28,7 @@ function extractTag(block, tag) {
   return m ? m[1].trim() : '';
 }
 
-function extractImage(block, rawDesc) {
+function extractImageFromRss(block, rawDesc) {
   const mediaMatch = block.match(/<(?:media:content|media:thumbnail|enclosure)[^>]+url=["']([^"']+)["']/i);
   if (mediaMatch && mediaMatch[1].startsWith('http')) {
     return mediaMatch[1];
@@ -50,11 +40,32 @@ function extractImage(block, rawDesc) {
   return '';
 }
 
+async function fetchOgImage(url) {
+  if (!url || !url.startsWith('http') || url.includes('news.google.com')) {
+    return '';
+  }
+  try {
+    const res = await fetch(url, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; REVUELVO-Bot/1.0)' },
+      signal: AbortSignal.timeout(5000)
+    });
+    if (!res.ok) return '';
+    const html = await res.text();
+    const og = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]+content=["']([^"']+)["']/i)
+      || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["'](?:og:image|twitter:image)["']/i);
+    if (og && og[1] && og[1].startsWith('http')) {
+      return decodeEntities(og[1]).trim();
+    }
+  } catch {
+    // Si falla el timeout o el sitio bloquea, devolvemos vacío en lugar de una foto falsa
+  }
+  return '';
+}
+
 function classifyCategory(title, summary, defaultCat, url = '') {
   const path = url.toLowerCase();
   const text = `${title} ${summary}`.toLowerCase();
 
-  // 1. Señales directas en la URL del medio (ej: Cooperativa, BioBioChile)
   if (/\/(deportes|futbol|tenis|basquetbol)\b/.test(path)) return 'Deportes';
   if (/\/(mundo|internacional)\b/.test(path)) return 'Internacional';
   if (/\/(economia|negocios|bolsillo|finanzas)\b/.test(path)) return 'Economía';
@@ -62,7 +73,6 @@ function classifyCategory(title, summary, defaultCat, url = '') {
   if (/\/(ciencia|astronomia)\b/.test(path)) return 'Ciencia';
   if (/\/(cultura|magazine|espectaculos|television|cine|musica|artes)\b/.test(path)) return 'Cultura';
 
-  // 2. Clasificación por contenido
   if (/(fútbol|futbol|gol|selección|torneo|campeonato|tenis|nba|estadio|deporte|colo colo|universidad de chile|católica|fichó|fichaje|dt |entrenador|anfp|copa libertadores)/.test(text)) {
     return 'Deportes';
   }
@@ -85,14 +95,14 @@ function classifyCategory(title, summary, defaultCat, url = '') {
   return defaultCat || 'Nacional';
 }
 
-function parseRssItems(xml, feed) {
+async function parseRssItems(xml, feed) {
   const items = [];
   const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
 
-  for (const block of itemMatches.slice(0, feed.limit || 8)) {
+  const parsed = await Promise.all(itemMatches.slice(0, feed.limit || 8).map(async (block) => {
     const rawTitle = extractTag(block, 'title');
     const title = stripHtml(rawTitle);
-    if (!title) continue;
+    if (!title) return null;
 
     let link = stripHtml(extractTag(block, 'link'));
     if (!link) {
@@ -107,7 +117,7 @@ function parseRssItems(xml, feed) {
       summary = `${summary.slice(0, 237).trim()}...`;
     }
     if (!summary) {
-      summary = `Cobertura informativa publicada originalmente por ${feed.name}.`;
+      summary = title;
     }
 
     const pubDateRaw = stripHtml(extractTag(block, 'pubDate') || extractTag(block, 'published') || extractTag(block, 'updated'));
@@ -115,87 +125,44 @@ function parseRssItems(xml, feed) {
     const isoDate = Number.isNaN(parsedDate.getTime()) ? new Date().toISOString() : parsedDate.toISOString();
 
     const category = classifyCategory(title, summary, feed.category, link);
-    const extractedImg = extractImage(block, rawDesc);
-    const image = extractedImg || FALLBACK_IMAGES[category] || FALLBACK_IMAGES.Nacional;
 
+    let image = extractImageFromRss(block, rawDesc);
+    if (!image) {
+      image = await fetchOgImage(link);
+    }
+
+    // Si no tiene imagen real propia, no inventamos una imagen que nada que ver
     const uid = crypto.createHash('sha1').update(link || title).digest('hex').slice(0, 12);
-    const contentParagraphs = fullText && fullText.length > 20
-      ? [fullText]
-      : [summary];
+    const contentParagraphs = fullText && fullText.length > 20 ? [fullText] : [summary];
 
-    items.push({
+    return {
       id: `rss-${uid}`,
       title,
       summary,
       category,
-      author: feed.name,
       date: isoDate,
       readTime: `${Math.max(1, Math.ceil((fullText || summary).split(/\s+/).length / 180))} min de lectura`,
       views: Math.floor(Math.random() * 900) + 120,
       featured: false,
       image,
-      imageCaption: `Fuente: ${feed.name}`,
+      imageCaption: title,
       sourceUrl: link,
-      tags: [category, feed.name],
+      tags: [category],
       content: contentParagraphs
-    });
+    };
+  }));
+
+  for (const item of parsed) {
+    if (item) items.push(item);
   }
   return items;
-}
-
-async function fetchDirectLink(url) {
-  try {
-    const res = await fetch(url, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; REVUELVO-Bot/1.0)' },
-      signal: AbortSignal.timeout(8000)
-    });
-    if (!res.ok) return null;
-    const html = await res.text();
-    const getMeta = (prop) => {
-      const m = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${prop}["'][^>]+content=["']([^"']+)["']`, 'i'))
-        || html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']${prop}["']`, 'i'));
-      return m ? decodeEntities(m[1]).trim() : '';
-    };
-    const title = getMeta('og:title') || stripHtml(extractTag(html, 'title'));
-    if (!title) return null;
-    const summary = getMeta('og:description') || getMeta('description') || 'Noticia agregada automáticamente desde enlace externo.';
-    const image = getMeta('og:image') || FALLBACK_IMAGES.Nacional;
-    const host = new URL(url).hostname.replace(/^www\./, '');
-    const category = classifyCategory(title, summary, 'Nacional');
-
-    return {
-      id: `url-${Buffer.from(url).toString('base64url').slice(0, 14)}`,
-      title,
-      summary: summary.slice(0, 240),
-      category,
-      author: host,
-      date: new Date().toISOString(),
-      readTime: '2 min de lectura',
-      views: 150,
-      featured: false,
-      image,
-      imageCaption: `Fuente: ${host}`,
-      sourceUrl: url,
-      tags: [category, host],
-      content: [
-        summary
-      ]
-    };
-  } catch (err) {
-    console.warn(`No se pudo leer enlace ${url}: ${err.message}`);
-    return null;
-  }
 }
 
 async function main() {
   const config = JSON.parse(fs.readFileSync('fuentes.json', 'utf8'));
   const maxArticles = config.maxArticles || 36;
-  const extraLinksRaw = process.env.EXTRA_URLS || '';
-  const extraLinks = extraLinksRaw.split(/[\n,]+/).map((s) => s.trim()).filter((s) => s.startsWith('http'));
-
   const fetched = [];
 
-  // 1. Descargar todos los feeds RSS en paralelo
   await Promise.all((config.feeds || []).map(async (feed) => {
     try {
       const res = await fetch(feed.url, {
@@ -207,7 +174,7 @@ async function main() {
         return;
       }
       const xml = await res.text();
-      const items = parseRssItems(xml, feed);
+      const items = await parseRssItems(xml, feed);
       console.log(`✓ ${feed.name}: ${items.length} noticias obtenidas`);
       fetched.push(...items);
     } catch (err) {
@@ -215,14 +182,6 @@ async function main() {
     }
   }));
 
-  // 2. Descargar enlaces directos opcionales
-  const allDirectLinks = [...(config.enlaces || []), ...extraLinks];
-  for (const url of allDirectLinks) {
-    const item = await fetchDirectLink(url);
-    if (item) fetched.push(item);
-  }
-
-  // Cargar existentes para preservar vistas/historial reciente si faltara algún feed
   let existing = [];
   try {
     const sandbox = { window: {} };
@@ -239,22 +198,31 @@ async function main() {
     return;
   }
 
-  // Combinar y deduplicar por sourceUrl o título normalizado
   const seen = new Set();
   const merged = [];
   for (const art of [...fetched, ...existing]) {
     const key = (art.sourceUrl || art.title).toLowerCase().trim();
     if (seen.has(key)) continue;
     seen.add(key);
-    merged.push({ ...art, featured: false });
+    // Eliminar campo author si existía en registros previos
+    const { author: _omit, ...cleanArt } = art;
+    merged.push({ ...cleanArt, featured: false });
   }
 
   merged.sort((a, b) => new Date(b.date) - new Date(a.date));
-  const finalArticles = merged.slice(0, maxArticles);
 
-  // Destacar el primer artículo que tenga foto real (o el primero)
-  const heroIdx = finalArticles.findIndex((a) => a.image && a.image.startsWith('http'));
-  finalArticles[heroIdx >= 0 ? heroIdx : 0].featured = true;
+  // Priorizar noticias con imagen real; si sobran cupos, incluir el resto
+  const withImage = merged.filter((a) => Boolean(a.image));
+  const withoutImage = merged.filter((a) => !a.image);
+  const finalArticles = [...withImage, ...withoutImage].slice(0, maxArticles);
+  finalArticles.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+  const heroIdx = finalArticles.findIndex((a) => Boolean(a.image));
+  if (heroIdx >= 0) {
+    finalArticles[heroIdx].featured = true;
+  } else if (finalArticles.length > 0) {
+    finalArticles[0].featured = true;
+  }
 
   const output = `/* ==========================================================================
    Base de datos de noticias (Actualizada automáticamente) — REVUELVO
@@ -264,7 +232,7 @@ window.INITIAL_ARTICLES = ${JSON.stringify(finalArticles, null, 2)};
 `;
 
   fs.writeFileSync('data.js', output, 'utf8');
-  console.log(`✅ data.js actualizado con ${finalArticles.length} noticias.`);
+  console.log(`✅ data.js actualizado con ${finalArticles.length} noticias (${withImage.length} con imagen real).`);
 }
 
 main();

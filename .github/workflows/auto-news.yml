@@ -2,8 +2,8 @@ name: Actualizar noticias automáticamente
 
 on:
   schedule:
-    # Se ejecuta automáticamente cada 2 horas
-    - cron: "0 */2 * * *"
+    # Se ejecuta automáticamente cada 30 minutos
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       extra_urls:
