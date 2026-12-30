@@ -4,14 +4,128 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-7f89dbb94a22",
+    "title": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
+    "summary": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
+    "category": "Nacional",
+    "date": "2026-12-30T17:57:08.000Z",
+    "readTime": "1 min de lectura",
+    "views": 701,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230145708.jpg",
+    "imageCaption": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ano-nuevo-2027-en-la-torre-entel-horarios-artistas-cortes-de-transito/2026-12-30/145708.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro"
+    ]
+  },
+  {
+    "id": "rss-cc66c05b2b7b",
+    "title": "Día de anuncios en El Salvador: Cobresal oficializó las llegadas de dos nuevos refuerzos",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal no se detiene en el mercado de pases y continúa armando su plantel con miras a la temporada 2027 luego de que este miércoles confirmara la llegada de dos nuevos refuerzos:...",
+    "category": "Deportes",
+    "date": "2026-12-30T17:57:02.000Z",
+    "readTime": "2 min de lectura",
+    "views": 727,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230145702.jpg",
+    "imageCaption": "Día de anuncios en El Salvador: Cobresal oficializó las llegadas de dos nuevos refuerzos",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/cobresal/dia-de-anuncios-en-el-salvador-cobresal-oficializo-las-llegadas-de-dos/2026-12-30/145702.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal no se detiene en el mercado de pases y continúa armando su plantel con miras a la temporada 2027 luego de que este miércoles confirmara la llegada de dos nuevos refuerzos: el delantero Alex Valdés y el mediocampista Diego Plaza. Para la ofensiva, el conjunto albinaranja aseguró el fichaje del extremo izquierdo Valdés (24 años), quien arriba a El Salvador procedente de Ñublense, club en el que militó entre 2023 y 2026, sumando además un préstamo en Cobreloa durante 2025. El atacante inició su trayectoria profesional defendiendo los colores de Santiago Morning en 2022. En la zona media, la dirigencia norteña cerró el arribo del volante central Diego Plaza (23 años). El mediocampista viene de cumplir dos campañas regulares en Deportes Santa Cruz (2025-2026) tras formarse y debutar profesionalmente en Colo Colo, donde perteneció al primer equipo entre 2021 y 2025. Con estos dos anuncios, el cuadro minero completó una jornada redonda con cuatro incorporaciones confirmadas, sumándose a los fichajes presentados horas antes, Javier Rivera: defensor central proveniente de San Marcos de Arica, con pasos anteriores por Rangers, Deportes Valdivia y Constitución Unido; y Pedro Navarro , lateral izquierdo formado en el Monumental y de última campaña en Santiago Wanderers, registrando pasos previos por Barnechea, O'Higgins y Unión San Felipe."
+    ]
+  },
+  {
+    "id": "rss-e8fe66124595",
+    "title": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
+    "summary": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
+    "category": "Deportes",
+    "date": "2026-12-30T17:54:59.000Z",
+    "readTime": "1 min de lectura",
+    "views": 473,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230145459.jpg",
+    "imageCaption": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/diego-valdes-y-su-llegada-a-colo-colo-puede-ser-la-camiseta-mas/2026-12-30/145459.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante"
+    ]
+  },
+  {
+    "id": "rss-c85514c68427",
+    "title": "Mosa puso exigencias para el 2027: Revalidar el título y cuartos de final en Libertadores",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El presidente de Blanco y Negro, Aníbal Mosa, estableció como objetivos para Colo Colo en la temporada 2027 la conquista de un nuevo título nacional y alcanzar los cuartos de final...",
+    "category": "Deportes",
+    "date": "2026-12-30T17:54:14.000Z",
+    "readTime": "2 min de lectura",
+    "views": 204,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230145414.jpg",
+    "imageCaption": "Mosa puso exigencias para el 2027: Revalidar el título y cuartos de final en Libertadores",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-puso-exigencias-para-el-2027-revalidar-el-titulo-y-cuartos-de/2026-12-30/145414.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El presidente de Blanco y Negro, Aníbal Mosa, estableció como objetivos para Colo Colo en la temporada 2027 la conquista de un nuevo título nacional y alcanzar los cuartos de final de la Copa Libertadores , durante la presentación del mediocampista Diego Valdés . \"Colo Colo tiene que pelear por todo. Ahora, ¿con qué me quedaría conforme o tranquilo? Revalidando el título, obteniendo la otra estrella que quede acá en casa\", señaló el timonel del conjunto de Macul. En cuanto a la competencia internacional, recordó las campañas de 2018, bajo la conducción de Héctor Tapia, y de 2024, con Jorge Almirón, en las que el \"Cacique\" alcanzó los cuartos de final. \"Creo que esta institución es una institución para estar metida dentro de las ocho más importantes de Latinoamérica sin lugar a dudas\" , sostuvo. Mosa también expresó su satisfacción por las tres incorporaciones realizadas hasta el momento y manifestó su deseo de comenzar la temporada con un triunfo ante Universidad Católica en la Supercopa, sin esconder su entusiasmo ante la posibilidad de disputar una eventual final frente a Universidad de Chile. Respecto al futuro de los juveniles, especialmente de Gedeón Díaz , señaló que espera consolidarlos en el primer equipo antes de una eventual transferencia al extranjero. \"No hemos recibido ninguna propuesta, no estamos esperando ofertas por nuestros juveniles\", enfatizó. El dirigente también fue consultado por los rumores sobre un eventual regreso de Carlos Palacios desde Boca Juniors. Si bien reconoció su cariño y respeto por el futbolista, evitó pronunciarse sobre una posible negociación debido a que mantiene contrato con el conjunto argentino. Asimismo, descartó que hayan recibido propuestas por Jonathan Villagra. Finalmente, Mosa aseguró que Blanco y Negro continúa trabajando en el proyecto de remodelación del Estadio Monumental , tanto en materia arquitectónica como en la búsqueda de financiamiento, aunque evitó entregar plazos para anunciar novedades."
+    ]
+  },
+  {
+    "id": "rss-7ef52f77ed00",
+    "title": "Coudet espera retener a Matías Dituro en Elche",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El argentino Eduardo Coudet, flamante entrenador de Elche, manifestó su intención de retener al arquero Matías Dituro en medio de las negociaciones que sostiene Universidad de Chil...",
+    "category": "Deportes",
+    "date": "2026-12-30T17:46:09.000Z",
+    "readTime": "2 min de lectura",
+    "views": 360,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230144609.jpg",
+    "imageCaption": "Coudet espera retener a Matías Dituro en Elche",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-espanola/coudet-espera-retener-a-matias-dituro-en-elche/2026-12-30/144609.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El argentino Eduardo Coudet, flamante entrenador de Elche, manifestó su intención de retener al arquero Matías Dituro en medio de las negociaciones que sostiene Universidad de Chile para incorporar al guardameta de cara a la temporada 2027. Durante su presentación de este miércoles, el \"Chacho\" fue consultado por la eventual partida del portero nacionalizado chileno y otros integrantes del plantel, asegurando que \"no me han dicho que se vayan, y no es mi intención\". \"No tengo redes sociales, no consumo nada, lo pueden saber, así que muchas veces no estoy al tanto del minuto a minuto de lo que se habla. Son jugadores que son participativos y que no me han dicho ni que se van a ir ni mucho menos y no es mi intención. Es lo único que puedo decir, se puede decir un montón de cosas\", detalló. \"Los rumores o lo que se maneja a nivel de redes sociales, no va de la mano de la realidad, por eso no quería hablar de casos particulares, son movimientos que al día de hoy no están en lo que hablábamos del mercado, después, el mercado no lo sé, pero son jugadores que ojalá no salga ninguno de los que han mencionado\", explicó. Coudet ya dirigió a Dituro durante su etapa en Celta de Vigo en la temporada 2021-2022. El guardameta de 39 años, que tiene contrato con Elche hasta junio de 2027, es la principal opción de Fernando Gago para reforzar la portería de Universidad de Chile y sumar competencia a Gabriel Castellón tras la partida de Cristopher Toselli. Eduardo Coudet. Día 1. ⚔️ pic.twitter.com/lQBLEQgXDz — Elche Club de Fútbol (@elchecf) December 28, 2026"
+    ]
+  },
+  {
+    "id": "rss-d74e5e786b28",
+    "title": "EE.UU., Reino Unido y Sudáfrica condenan matanza de 34 cristianos en Mozambique",
+    "summary": "Los gobiernos de Estados Unidos, Reino Unido y Sudáfrica condenaron la matanza de cristianos el pasado 20 de diciembre en el norte de Mozambique , donde opera un grupo yihadista y se vive un espiral casi incontrolable de violencia. Según...",
+    "category": "Internacional",
+    "date": "2026-12-30T17:37:40.000Z",
+    "readTime": "2 min de lectura",
+    "views": 869,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230143740.jpg",
+    "imageCaption": "EE.UU., Reino Unido y Sudáfrica condenan matanza de 34 cristianos en Mozambique",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/africa/ee-uu-reino-unido-y-sudafrica-condenan-matanza-de-34-cristianos-en/2026-12-30/143740.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "Los gobiernos de Estados Unidos, Reino Unido y Sudáfrica condenaron la matanza de cristianos el pasado 20 de diciembre en el norte de Mozambique , donde opera un grupo yihadista y se vive un espiral casi incontrolable de violencia. Según la policía local, al menos 34 personas fueron decapitadas y otras 16 se encuentran desaparecidas tras el ataque contra una iglesia de Manlia, en la provincia de Niassa, donde cerca del 38% de la población es cristiana. \"EE.UU. condena los devastadores asesinatos de cristianos que asistían a una misa católica en Mozambique el 20 de diciembre. Ofrecemos nuestras condolencias a las familias y amigos afligidos de los fallecidos y heridos\", afirmó la Oficina de Asuntos Africanos del Departamento de Estado. Por su parte, el Ministerio de Exteriores sudafricano transmitió sus \"más sinceras condolencias\" tras esa \"horrible masacre\" ocurrida. De forma parecida se pronunció la embajada británica en Mozambique, que expresó su consternación por esos \"brutales asesinatos\" y por la violencia continua en la zona septentrional del país, otrora colonia portuguesa. Otro ataque se registró el 25 de diciembre en el mercado de Namacande , en la provincia de Cabo Delgado, en el que murieron ocho personas, incluidos cuatro miembros de las Fuerzas de Defensa y Seguridad (FDS). Cerca de 68.000 personas -más de la mitad de ellas, niños- se vieron desplazadas entre los pasados 26 de noviembre y 11 de diciembre tras ataques perpetrados en el norte de Mozambique, alertó el 18 de diciembre el Consejo Noruego de Refugiados (NRC, en inglés). La provincia de Cabo Delgado es escenario desde 2017 de un conflicto protagonizado por un grupo afiliado a la organización terrorista Estado Islámico (EI) y conocido localmente como Al Shabab -que no guarda vínculos con la organización homónima somalí-, si bien también usa apelativos como Ansar al-Sunna o Al Sunnah wa Jamaah (ASWJ). Esa violencia ha causado más de 1,3 millones de desplazados, según el Alto Comisionado de las Naciones Unidas para los Refugiados (ACNUR), y más de 6.000 muertos, de acuerdo con el Proyecto de Datos de Ubicación y Eventos de Conflictos Armados (ACLED)."
+    ]
+  },
+  {
     "id": "rss-64e1d545b9ec",
     "title": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
     "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo está a las puertas de abrochar a su cuarto refuerzo para la temporada 2027 luego de que las gestiones por el delantero Bruno Barticciotto entraran en su recta final. Segú...",
     "category": "Deportes",
     "date": "2026-12-30T17:29:32.000Z",
     "readTime": "1 min de lectura",
-    "views": 368,
-    "featured": true,
+    "views": 490,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230142932.jpg",
     "imageCaption": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
     "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acerco-posiciones-con-talleres-por-bruno-barticciotto/2026-12-30/142932.html",
@@ -23,13 +137,32 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-68ff45105256",
+    "title": "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta - BioBioChile",
+    "summary": "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta BioBioChile",
+    "category": "Tecnología",
+    "date": "2026-12-30T17:09:20.000Z",
+    "readTime": "1 min de lectura",
+    "views": 345,
+    "featured": false,
+    "image": "",
+    "imageCaption": "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta - BioBioChile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYURzUGJZN1c5VlhEcjgySGowTWxmZ1N0eXFsLWc5bHI0dUVFMDNuUjdoVXI0MWo0S1BPTkREd25LUEt0ekUzVTY5akVIbFhfbm9TeDhLd0pwMjIyYlFVMHB6TExBRDRYZnlCdmMtaHpLREhRQWFvamstZ3hiczlCTDZHVGRUcFlCelNGSGtFenVaTHZ5TEEzYTJVVjdDb093aU5aamREdHQzb21BVzBlcGZuNkhFZk1tOHg5cnpRWHZPLXBzdGkyWWZMT1BJT3JRdkMwUlphRk44MzN1R1JHbzExRkl0TEJYZnpVR2hNNVo5UjZOUlg2MQ?oc=5",
+    "tags": [
+      "Tecnología"
+    ],
+    "content": [
+      "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta BioBioChile"
+    ]
+  },
+  {
     "id": "rss-d8a1f859589e",
     "title": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
     "summary": "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina L...",
     "category": "Economía",
     "date": "2026-12-30T16:58:16.000Z",
     "readTime": "4 min de lectura",
-    "views": 808,
+    "views": 122,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230135816.jpeg",
     "imageCaption": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
@@ -48,7 +181,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T16:54:12.000Z",
     "readTime": "1 min de lectura",
-    "views": 318,
+    "views": 185,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230135412.jpg",
     "imageCaption": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
@@ -67,7 +200,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T16:48:52.000Z",
     "readTime": "2 min de lectura",
-    "views": 941,
+    "views": 840,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230134852.jpg",
     "imageCaption": "Gobierno respaldó al embajador Ergas tras elogios a Trump: \"Fueron a título personal\"",
@@ -86,7 +219,7 @@ window.INITIAL_ARTICLES = [
     "category": "Tecnología",
     "date": "2026-12-30T16:46:10.000Z",
     "readTime": "1 min de lectura",
-    "views": 717,
+    "views": 916,
     "featured": false,
     "image": "",
     "imageCaption": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II - BioBioChile",
@@ -219,7 +352,7 @@ window.INITIAL_ARTICLES = [
     "category": "Ciencia",
     "date": "2026-12-30T15:00:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 720,
+    "views": 668,
     "featured": false,
     "image": "",
     "imageCaption": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
@@ -238,7 +371,7 @@ window.INITIAL_ARTICLES = [
     "category": "Ciencia",
     "date": "2026-12-30T13:43:02.000Z",
     "readTime": "1 min de lectura",
-    "views": 511,
+    "views": 672,
     "featured": false,
     "image": "",
     "imageCaption": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" - BioBioChile",
@@ -257,7 +390,7 @@ window.INITIAL_ARTICLES = [
     "category": "Tecnología",
     "date": "2026-12-30T12:29:02.000Z",
     "readTime": "1 min de lectura",
-    "views": 610,
+    "views": 337,
     "featured": false,
     "image": "",
     "imageCaption": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
@@ -276,7 +409,7 @@ window.INITIAL_ARTICLES = [
     "category": "Ciencia",
     "date": "2026-12-30T12:27:29.000Z",
     "readTime": "1 min de lectura",
-    "views": 642,
+    "views": 401,
     "featured": false,
     "image": "",
     "imageCaption": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
@@ -295,7 +428,7 @@ window.INITIAL_ARTICLES = [
     "category": "Tecnología",
     "date": "2026-12-30T10:57:51.000Z",
     "readTime": "1 min de lectura",
-    "views": 506,
+    "views": 153,
     "featured": false,
     "image": "",
     "imageCaption": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
@@ -314,7 +447,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-12-30T01:54:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 405,
+    "views": 337,
     "featured": false,
     "image": "",
     "imageCaption": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente - Mega.cl",
@@ -327,13 +460,32 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-8c6782cc8602",
+    "title": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol - Cooperativa",
+    "summary": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de...",
+    "category": "Deportes",
+    "date": "2026-12-30T01:24:00.000Z",
+    "readTime": "1 min de lectura",
+    "views": 813,
+    "featured": false,
+    "image": "",
+    "imageCaption": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol - Cooperativa",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWNhRi1GeW5PakNwNW9JeUp5WjN6UUJUbnlGeDhiUWJHa1FEbWx0bjE5bmxOZkxYcUdMdkxUb05DU1pYdmxLS2ZYRnFmY280elItR0pvcWtBV1ctTEZNVnRZbUVpQk52Y1lYeko4MHNweUtjVTF0VmgyTnMxUEc3VFIyUjJrVVJFTFNILUNBaDRCRVRlTkh2X2hJZ09QRThYREJpRWdwdnlMVS1OYXdJaGFCRDFJV0RGRmphbUdfWXlaWjlKWEpLQXRNdlotdXlCM2VEM0xsWmFTLU95bHB2dGE1a01iZV9YalZOQV9pRdIBjAFBVV95cUxQVTBkeWp3WlVmZF9RUU5KNUFaZ20zaWpEcm52SU92TFQ1dThNQlp6OEQyd3RSNEJXTjdqbzQ0QjRXQnJhdWF4NnY5ZjcyNVNMaUVwVHdZeXNUMk9KUGJBaThMZGNKc1IxbmsxWjFPXzNGZXhLR3A0cFpPZ3BFZllOWDdDSG01azlSQVZ4aQ?oc=5",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de Quilpué: horario y dónde ver EN VIVO la final del básquetbol chileno TVN Revive la final entre Valdivia y Los Leones de Quilpué que consagró a los sureños como campeones de la LNB La Tercera En un Coliseo lleno el CDV sale a buscar el título ante Leones de Quilpué SoyChile.cl"
+    ]
+  },
+  {
     "id": "rss-eea527ad8957",
     "title": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
     "summary": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al...",
     "category": "Cultura",
     "date": "2026-12-30T01:15:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 756,
+    "views": 380,
     "featured": false,
     "image": "",
     "imageCaption": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
@@ -346,165 +498,13 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-631d88b587cb",
-    "title": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara - BioBioChile",
-    "summary": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara BioBioChile “Crisis total” en el Festival de Viña 2027: aseguran que ningún humorista ha firmado contrato y revelan el motivo ADN Radio L...",
-    "category": "Cultura",
-    "date": "2026-12-30T00:52:53.000Z",
-    "readTime": "1 min de lectura",
-    "views": 255,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmZWV0MtQ2RQc2JlcUFIdjNaNk9CT0JsOXdJZXB1Z282RzFWWlJKUTFiM3ZlOTBkbElBRlBLN1dnUW1fSWlTVWR1dlNxdVJacGJGSU9taHgyMXlBRHgzTmk1R1diaFhHTUJ2cm1xbmFLODBBQng4ajlJbHpjeEFfS211T09QaTJvcXFjM0pGRFdENE1JV01EdW9HZDZ5bVhzS3NoZExBQUhOU3V4RlljNHdtdnNrY2xCeTNPUlc1cFNZY3VydHJzd1RWWFJvV25DUXpXZWxkNHloUGdsNUhSX0M3YmdUeGVYU0ZUa3VqNkZpdw?oc=5",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara BioBioChile “Crisis total” en el Festival de Viña 2027: aseguran que ningún humorista ha firmado contrato y revelan el motivo ADN Radio La noche anglo de Viña 2027 sigue vacía y estos 6 nombres ilusionan con ser parte: tres ya tienen fechas en Chile Rock&Pop En medio de rumores de crisis en la parrilla de humor de Viña: este popular comediante chileno reveló que aceptaría invitación de último minuto RadioActiva 92.5 Solo hay un confirmado: organización del Festival de Viña enfrenta odisea para encontrar humoristas Chilevisión"
-    ]
-  },
-  {
-    "id": "rss-66e39df25096",
-    "title": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial - BioBioChile",
-    "summary": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile",
-    "category": "Tecnología",
-    "date": "2026-12-29T23:45:33.000Z",
-    "readTime": "1 min de lectura",
-    "views": 865,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOGQ1R3p3V1FFUm8xekxJeXdkNXo5M1BEZjZzTzJWbF9SLTV0bjVVM2RQTExZYkFGNkdwRTJxd1dBVzlsZWFEd0VOdEZrcEp4UHVCbk1FTmVnei1VVVNlUkpIUktzejIyS2FaOHhLMUtoMndkNHQyM1dScmlfM1lDZUpJcHFybTdTWFU0d1duSklMLVlMZkxMYXRHOTQ2OFRQcEJoOWQxMnd1Qnl6ZTQ3MnNYV0VrdzVFdnpVVUpOUnRLdHpVUUpmN09DX056NExjZlB0a2d6dDJPQ0hkS21HamM4cmNMOVNKRmI1c1F0NFluTUZheXREcGpNdUxTTzFSakZoeUltYjYtaFdyU3oxZ0c1NXRuV0U?oc=5",
-    "tags": [
-      "Tecnología"
-    ],
-    "content": [
-      "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-6e17ee4549ac",
-    "title": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" - BioBioChile",
-    "summary": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodrígue...",
-    "category": "Internacional",
-    "date": "2026-12-29T22:34:22.000Z",
-    "readTime": "1 min de lectura",
-    "views": 124,
-    "featured": false,
-    "image": "",
-    "imageCaption": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaW5mX1FDY0x0Zkw3QU9wMHhMOUVBZTE2djRPbE1aMWR6dmxJTTRMZkVqWElPMnFvQS0zeWFDTVF6M2loMjZ3eGNPRE8wdzlFZzRPM19qRzFIX1dxb2NKdHRRSmozeWlybmpQTXZDeVpkcDBobDRZSXVScnZRRTlZWjBuRERIbHkzc0gyRzZseHVld0VzdUl4dXBoNExpdFBOZ0JNUW1jemk0RUkzdzlYMG1SVkhaV0lRa2YwYnp0R3ZzVU5zQUR1cC05WEFKaHdCTEhmYVRldnZLRmZzakFNU0hiV2lZM0U?oc=5",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodríguez confirma el fin de su relación con Natu Paulina y aclara rumores sobre Bárbara Muriel Canal 13 \"Julito es mío\": Neme reacciona a los rumores de nuevo romance de JC Rodríguez Mega.cl Cecilia Gutiérrez confirma quiebre de Julio César Rodríguez y aclara vínculo con exparticipante de reality show La Nación"
-    ]
-  },
-  {
-    "id": "rss-0535ba6d51cd",
-    "title": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb - BioBioChile",
-    "summary": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile",
-    "category": "Tecnología",
-    "date": "2026-12-29T21:55:45.000Z",
-    "readTime": "1 min de lectura",
-    "views": 329,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWmlCQXI1NW80VjFaZHA1UE1XWjRBNFdEdnZjRGVTN29NUlgyMEpDWl85MS1HRFM2ajVxT0xnSk9pUW1lMkRnVXpPY1ZCZk5WQUZYcV9jZDREcGhJT0tldmt3Nzk0bGtDbEszN29mV1BhS0NHX3E3VDlGYXdHazlSZGx5ejcwUWJCSnNMYWhiNERmYksyTUdXS0lwNVFHRlNLT0ZoN2UyZHA3TzFZc280NFZFRFowVDRwM2dQNFFLZ1FVeVNVaVcyMVRBbHRMdUcwREdVMVVvUGVsejRYYzE5NFZlam5Xc1k?oc=5",
-    "tags": [
-      "Tecnología"
-    ],
-    "content": [
-      "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-094590e454d1",
-    "title": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización - El Mostrador",
-    "summary": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización El Mostrador CEI por Los Bronces: las contradicciones entre la SMA, Sernageomin y la ministra del Medio Ambiente Universidad de Chile “Nos recort...",
-    "category": "Deportes",
-    "date": "2026-12-29T21:10:22.000Z",
-    "readTime": "1 min de lectura",
-    "views": 618,
-    "featured": false,
-    "image": "",
-    "imageCaption": "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización - El Mostrador",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb2s1WnpZXzlON0VvWTRNcVFTRXVIWWJxVTFTM0VnQjB1eTlmdDhHR213YXJ0MjBPRkUwVlVwZUhHTVgxYmJvSlF4Z1lKNnJSdU1la1pqOHFzLTRlZzJWWXNHUVktajNHMkxUeE9CdjI3NGE5em9nLW5ZcXBNWWN5ZmhELXF3UVl5T1FvSmRmUUpVUDB6Y0pYeEZQVUtPeWlqMmxIeDhMSnY5b3dxVk5jWV91MTdzTXpXY2FfS3phUlVsR21sTWlYV3B0WkdsRnZHNVAwdERwbTJ2U0U?oc=5",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización El Mostrador CEI por Los Bronces: las contradicciones entre la SMA, Sernageomin y la ministra del Medio Ambiente Universidad de Chile “Nos recortaron el presupuesto”: versión de superintendente ante comisión investigadora Los Bronces contradice al gobierno La Tercera Solo 10 fiscalizadores en la RM y recorte en 2027: el crudo diagnóstico de la SMA en comisión por Los Bronces ADN Radio SMA y falta de fiscalización previa a Los Bronces: \"Sinceramente, a nivel de dotación es imposible\" BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-6d2d78251f30",
-    "title": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos - BioBioChile",
-    "summary": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos BioBioChile Fiscal Cruces logra condena de 20 años de presidio para sujeto que asesinó a su exconviviente en la vía pública Fiscalía de...",
-    "category": "Nacional",
-    "date": "2026-12-29T20:44:34.000Z",
-    "readTime": "1 min de lectura",
-    "views": 247,
-    "featured": false,
-    "image": "",
-    "imageCaption": "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUVJYa1NvRnM3OHYzbVN1OVhoall4UENpUTVQbHVQMXlGQjVHNnQtak1YOC0zaFJ4aUpHZ21lOXZmYzJiTzk5OFFQaE4yZlJVcDY2LV80VGhLNUEtWnNUWjFwdVhQNW84eWVKLUI0b1czdHRFNmk1bVgyR2F2WUR4bGU0X1RQQ3RNZ2hLcFNSdjQwdnNwQUtaak9HdllzSGFKQktZenVPclhNZkhWRG5NQ3VhaXZHdE50WElQNFVSVFFOUVcycEdLanp4cnZjU0tsUFllQnBiTW1wWTcxWEN1ODF2bDFONjFrUmF5RldnTlY5NDZSbmRRMTNCT3FFTFJSLXhmb0lnY3QwVmtnbTdLWA?oc=5",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos BioBioChile Fiscal Cruces logra condena de 20 años de presidio para sujeto que asesinó a su exconviviente en la vía pública Fiscalía de Chile Femicidio en Cerrillos: 20 años de cárcel para hombre que apuñaló a su exconviviente en plena vía pública Chilevisión Quinto TOP de Santiago condena a 20 años de presidio a autor de femicidio w w w . p j u d . c l Condenan a 20 años de cárcel a hombre que asesinó a la madre de sus hijos en plena calle en Cerrillos Meganoticias"
-    ]
-  },
-  {
-    "id": "rss-a5931b7dceda",
-    "title": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» - RadioActiva 92.5",
-    "summary": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pabl...",
-    "category": "Ciencia",
-    "date": "2026-12-29T20:20:45.000Z",
-    "readTime": "1 min de lectura",
-    "views": 318,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» - RadioActiva 92.5",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPblFkMDI3MFR4enN3VjlRUnhKMUhJeXpHUGM3NXpSQ05PSkNMUlhjNXNaSDFOX0FBRll1VjVLbkswVFN4TDl3SWg3WURuTnBCbURVYnNFeTJlZGtORlBRT0xrQmJQVkRnMEdGcGNvUC01UzRhdkVmLVFnV1ExWjItekZqTjhCUDJRdlpnbl9rLXo1RmotZmk1ZnJIRFVHZFRNTnRBLUdoSkdZNXVScVkxekMxR19sMFFic2lyWFk0bVJnZG5aX0wtMmI3TnhMSXpnZFdTckdINWQzcmRybm1xTHkwMS05VTZr0gHuAUFVX3lxTE5LS2s4T2NtcnhqdURCSmRCRkhmbnBIU2ZDRWdDUU9CX1JrcGhNYXkyT3dvUF9QWU11U1FYYVRiYmY4andrQXl6NThsREUwOEdnY1pPcExIX3lIWUpZUkRLNEZ1WVppdzZxX3MxTWhPMTVJOGlNVkc2RmNxQjdqaG0xTEhuX1kyRHZRekVnVGZZLUtGMTdRMlFvT1VjZDFFdm9mWmlFbkJIbWRfXzZzVVZmS1N0d2tlZjZIOUlGNHpfZmF0TTNMaFlaeWUxMTdrcFhGbno2TzNxSlFmSHd4OTFsLTU5YnBZTHZMREhkbmc?oc=5",
-    "tags": [
-      "Ciencia"
-    ],
-    "content": [
-      "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pablo Sáez tras fea “broma” La Cuarta \"De muy mal gusto\": Pato Torres se enojó por broma de Juan Pablo Sáez del \"Día de los inocentes\" BioBioChile \"No se puede morir\": Juan Pablo Sáez lanza grave acusación por deuda pendiente en contra de reconocido actor 24horas Fran García-Huidobro disparó sin filtro contra Juan Pablo Sáez: “No tenís dónde caerte muerto” Radio Agricultura"
-    ]
-  },
-  {
-    "id": "rss-0c0c6aca9859",
-    "title": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba - El Mostrador",
-    "summary": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cu...",
-    "category": "Internacional",
-    "date": "2026-12-29T19:27:32.000Z",
-    "readTime": "1 min de lectura",
-    "views": 514,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba - El Mostrador",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOci1vd0puN2kzVkpFbFRvMmN4UFlHNVJ2SThpLTNJVGJHRHlmbGdUY0REWW9RUWRzODRwOUdrOVZrWjRaVnlvaUk0dXc0TWp2anVkZUFWNHhmRk1NUVltaFFEVGFaN3k5Ym5LTXJDV3lHMTRUYjZzVXIwSHdZNF93SEMzZE5mYkxuZW12eFdOQjBIRmJnbzRQbE5oTDJfYlFKYWZxQThrb3k4TzVZRXN4U0N3MWtHNEVJcVdwRFVOVEViU2prYUp6WlpzUkxaa0FJSWEyRllB?oc=5",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cuestiona postura del Gobierno tras ataque de EE. UU. a Cuba: “Es una declaración ni fu ni fa” CNN Chile Las fotos de drones cubanos presentadas por Trump y por qué ahora son su flanco más débil Ex-ante Parlamentarios del PC y organizaciones exigen al Gobierno condenar el ataque de EE.UU. a Cuba Universidad de Chile"
-    ]
-  },
-  {
     "id": "rss-48919fd7e9fb",
     "title": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
     "summary": "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados...",
     "category": "Internacional",
     "date": "2026-11-11T05:17:22.000Z",
     "readTime": "4 min de lectura",
-    "views": 154,
+    "views": 441,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
     "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
@@ -523,7 +523,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T04:23:19.000Z",
     "readTime": "2 min de lectura",
-    "views": 123,
+    "views": 177,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
     "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
@@ -542,7 +542,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T04:14:24.000Z",
     "readTime": "2 min de lectura",
-    "views": 515,
+    "views": 981,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
     "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
@@ -561,7 +561,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T04:03:40.000Z",
     "readTime": "2 min de lectura",
-    "views": 461,
+    "views": 224,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
     "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
@@ -580,7 +580,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T02:58:00.000Z",
     "readTime": "5 min de lectura",
-    "views": 279,
+    "views": 549,
     "featured": false,
     "image": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f972.png",
     "imageCaption": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
@@ -599,7 +599,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:54:09.000Z",
     "readTime": "5 min de lectura",
-    "views": 771,
+    "views": 930,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014875-conclave-oficialista_-apoyo-_indiscutible_-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.jpg",
     "imageCaption": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
@@ -618,7 +618,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:48:31.000Z",
     "readTime": "5 min de lectura",
-    "views": 264,
+    "views": 124,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014874-republicanos-etica.jpg",
     "imageCaption": "De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello",
@@ -637,7 +637,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T02:47:58.000Z",
     "readTime": "3 min de lectura",
-    "views": 245,
+    "views": 141,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014888-image-2026-11-10t234542-008-1200x633.png",
     "imageCaption": "\"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia",
@@ -656,7 +656,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:25:53.000Z",
     "readTime": "3 min de lectura",
-    "views": 125,
+    "views": 281,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014876-image-2026-11-10t232226-042-1200x633.png",
     "imageCaption": "Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín",
@@ -675,7 +675,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-11-11T02:15:35.000Z",
     "readTime": "5 min de lectura",
-    "views": 858,
+    "views": 470,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014878-declan-rice-explico-por-que-dejo-x-ataques-el-y-su-esposa.jpg",
     "imageCaption": "Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\"",
