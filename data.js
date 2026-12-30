@@ -4,14 +4,90 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-e08ee8334b37",
+    "title": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
+    "summary": "Diego Taveira , representante del fallecido arquero de Santos Diógenes Vinicius , entregó detalles de la tragedia ocurrida en el balneario brasileño de Búzios y reveló que el futbolista perdió la vida cuando intentaba salvar a su hijo de...",
+    "category": "Deportes",
+    "date": "2026-12-30T19:44:50.000Z",
+    "readTime": "2 min de lectura",
+    "views": 429,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230164450.jpg",
+    "imageCaption": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/diogenes-vinicius-se-lanzo-al-mar-sin-saber-nadar-para-salvar-a-su-hijo/2026-12-30/164450.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Diego Taveira , representante del fallecido arquero de Santos Diógenes Vinicius , entregó detalles de la tragedia ocurrida en el balneario brasileño de Búzios y reveló que el futbolista perdió la vida cuando intentaba salvar a su hijo de 11 meses, pese a que no sabía nadar. En declaraciones a Globo News , el agente explicó que el pequeño cayó al mar producto del fuerte oleaje y que tanto su niñera como el guardameta se lanzaron al agua para intentar rescatarlo. \"Fue un acto de desesperación, un acto paternal, de amor paternal\" , expresó Taveira, quien precisó que el futbolista no sabía nadar y tampoco llevaba chaleco salvavidas. El cuerpo del arquero de 25 años fue encontrado durante la mañana de este miércoles, tras un operativo de búsqueda. En el accidente también fallecieron su madre, su hijo y la niñera del menor. Por otro lado, Taveira señaló que María Clara Coutinho, esposa del futbolista y sobreviviente de la tragedia , presentó una denuncia contra el conductor de la embarcación por una presunta falta de auxilio a las víctimas, situación que fue desmentida por el abogado del implicado. El velatorio del guardameta, su madre y su hijo está previsto para este jueves 31 de diciembre en el Estadio Vila Belmiro, recinto de Santos."
+    ]
+  },
+  {
+    "id": "rss-b768bdb36875",
+    "title": "El jefe de IA de Meta se disculpó por llamar \"retrasados\" a los humanos",
+    "summary": "El director de inteligencia artificial (IA) de Meta, Alexandr Wang, se disculpó ayer en una publicación en la red social X tras filtrarse unas polémicas declaraciones de un evento privado del pasado verano, en las que insultó a los human...",
+    "category": "Tecnología",
+    "date": "2026-12-30T19:21:40.000Z",
+    "readTime": "3 min de lectura",
+    "views": 656,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230162140.jpg",
+    "imageCaption": "El jefe de IA de Meta se disculpó por llamar \"retrasados\" a los humanos",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/el-jefe-de-ia-de-meta-se-disculpo-por-llamar-retrasados-a-los-humanos/2026-12-30/162140.html",
+    "tags": [
+      "Tecnología"
+    ],
+    "content": [
+      "El director de inteligencia artificial (IA) de Meta, Alexandr Wang, se disculpó ayer en una publicación en la red social X tras filtrarse unas polémicas declaraciones de un evento privado del pasado verano, en las que insultó a los humanos y auguró que la IA los suplantará . \"Me disculpo por el lenguaje que utilicé en un evento privado el verano pasado. Fue totalmente estúpido e incorrecto y es responsabilidad mía\" , escribió el martes el ejecutivo, de 29 años. La retractación responde a una exclusiva de The New York Times basada en una grabación correspondiente a una charla de 45 minutos que Wang ofreció ante fundadores de empresas emergentes de Silicon Valley. En ese encuentro, el directivo, elegido por Mark Zuckerberg el año pasado para liderar los Meta Superintelligence Labs, aseguró que las tecnologías de los gigantes del sector volverán obsoletos a los emprendedores. \"Todos reconoceremos que obviamente la IA va a ser mejor para ganar dinero que nosotros\" , afirmó entonces, antes de añadir: \"Somos muy retrasados. Los humanos son muy estúpidos. En definitiva, la IA va a ser mejor para crear empresas que los humanos\" . Wang también confesó que se unió a Meta ante la \"inquietante sensación\" de que pocos laboratorios controlarían la economía global como un \"sifón\" que \"vaciaría poco a poco toda la sociedad y la economía humanas, algo así como succionar el tuétano de un hueso\" . \"Extractos sacados de contexto\" En su mensaje de disculpa de ayer, el directivo criticó que The New York Times utilizara \"extractos que están claramente sacados de contexto\" , pues explicó que le pidieron \"explorar escenarios provocadores sobre el futuro de la IA\" . \"Me tomo en serio los riesgos asociados con la IA y creo que es importante discutirlos y debatirlos, pero creo firmemente que esos riesgos pueden mitigarse, que es el trabajo que hacemos todos los días en nuestro laboratorio\" , añadió, insistiendo en que el enfoque principal de Meta es empoderar a los usuarios. La polémica estalló antes de que el director ejecutivo de Meta, Mark Zuckerberg, comparezca el próximo 9 de febrero ante el Comité de Energía y Comercio de la Cámara de Representantes de EE.UU. para dar explicaciones sobre la seguridad de la IA, en una de las primeras audiencias del nuevo Congreso de mayoría demócrata. Junto al responsable de Meta también comparecerán Dario Amodei (Anthropic) , Sundar Pichai (Google), Sam Altman (OpenAI) y Elon Musk (SpaceX) ."
+    ]
+  },
+  {
+    "id": "rss-0050732e0358",
+    "title": "Angelo Araos dejó Unión Española y fichó en Ñublense para 2027",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Angelo Araos dejó Unión Española y se convirtió este miércoles en nuevo refuerzo de Ñublense para la temporada 2027, horas después de que la FIFA levantó la prohibición de inscribi...",
+    "category": "Deportes",
+    "date": "2026-12-30T19:18:01.000Z",
+    "readTime": "1 min de lectura",
+    "views": 333,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161801.jpg",
+    "imageCaption": "Angelo Araos dejó Unión Española y fichó en Ñublense para 2027",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/angelo-araos-dejo-union-espanola-y-ficho-en-nublense-para-2027/2026-12-30/161801.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Angelo Araos dejó Unión Española y se convirtió este miércoles en nuevo refuerzo de Ñublense para la temporada 2027, horas después de que la FIFA levantó la prohibición de inscribir jugadores que pesaba sobre el conjunto chillanejo. El volante ofensivo de 29 años, formado en Deportes Antofagasta y con pasado en Universidad de Chile, regresó al fútbol nacional en agosto pasado para defender al cuadro \"hispano\", tras una trayectoria en el extranjero que incluyó pasos por C orinthians, Atlético Goianiense y Ponte Preta de Brasil , además de Necaxa y Puebla de México. Araos, quien registra una presentación con la selección chilena adulta, se incorporará al plantel dirigido por Germán Lanaro , que tendrá entre sus principales desafíos la disputa de la primera fase de la Copa Sudamericana ante Deportes Limache. Ver esta publicación en Instagram Una publicación compartida de Ñublense SADP (@nublensesadp)"
+    ]
+  },
+  {
+    "id": "rss-3ce4cfa0beae",
+    "title": "Matías Palavecino dejará Universidad Católica y partirá al fútbol colombiano",
+    "summary": "El volante argentino Matías Palavecino no continuará en Universidad Católica d e cara a la temporada 2027 y dejará el fútbol chileno para firmar en Millonarios de Colombia. Según información de Cooperativa Deportes , la salida del medioc...",
+    "category": "Deportes",
+    "date": "2026-12-30T19:12:43.000Z",
+    "readTime": "1 min de lectura",
+    "views": 316,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161243.jpg",
+    "imageCaption": "Matías Palavecino dejará Universidad Católica y partirá al fútbol colombiano",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-palavecino-dejara-universidad-catolica-y-partira-al-futbol/2026-12-30/161243.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El volante argentino Matías Palavecino no continuará en Universidad Católica d e cara a la temporada 2027 y dejará el fútbol chileno para firmar en Millonarios de Colombia. Según información de Cooperativa Deportes , la salida del mediocampista del elenco cruzado está zanjada, por lo que rescindirá su contrato con la institución y firmará un vínculo por dos años con el conjunto de Bogotá. Palavecino llegó a Universidad Católica tras ser una de las figuras de Coquimbo Unido en la histórica campaña de 2025, aunque no logró exhibir el mismo rendimiento con la camiseta de la UC. Durante la temporada 2026, el argentino disputó 27 partidos en el Campeonato Nacional, 14 de ellos como titular, y registró dos goles y seis asistencias. Millonarios será el octavo club en la carrera del futbolista, quien se formó en Rosario Central y registra pasos por Lysi de Chipre, Gimnasia y Esgrima de Jujuy, Patronato, Belgrano, Coquimbo Unido y Universidad Católica."
+    ]
+  },
+  {
     "id": "rss-6ddb9d79d551",
     "title": "Ola de calor al norte argentino causó 37 muertos durante la semana de Navidad",
     "summary": "Una ola de calor extremo que alcanzó picos de 55 grados de sensación térmica dejó al menos 37 muertos en el norte de Argentina durante la semana de Navidad, según confirmaron fuentes oficiales. En la provincia de Jujuy, el Sistema de Ate...",
     "category": "Internacional",
     "date": "2026-12-30T19:07:46.000Z",
     "readTime": "2 min de lectura",
-    "views": 368,
-    "featured": true,
+    "views": 549,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160746.jpg",
     "imageCaption": "Ola de calor al norte argentino causó 37 muertos durante la semana de Navidad",
     "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/argentina/ola-de-calor-al-norte-argentino-causo-37-muertos-durante-la-semana-de/2026-12-30/160746.html",
@@ -29,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:06:59.000Z",
     "readTime": "2 min de lectura",
-    "views": 679,
+    "views": 576,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160659.jpg",
     "imageCaption": "Sifup denunció \"grave incumplimiento laboral\" de Colo Colo por el pago de finiquitos",
@@ -48,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Economía",
     "date": "2026-12-30T18:58:49.000Z",
     "readTime": "1 min de lectura",
-    "views": 783,
+    "views": 962,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/imag/fotos/logo-cooperativa-cl-facebook-1200x630.jpg",
     "imageCaption": "Encapuchados intentaron quemar maquinaria en una faena forestal de Ercilla",
@@ -67,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T18:46:09.000Z",
     "readTime": "2 min de lectura",
-    "views": 710,
+    "views": 396,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230154609.jpg",
     "imageCaption": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
@@ -86,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T18:30:58.000Z",
     "readTime": "1 min de lectura",
-    "views": 807,
+    "views": 171,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230153058.jpg",
     "imageCaption": "Godoy Cruz quiere repatriar a Lucero y presentó oferta a la U",
@@ -124,7 +200,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T18:21:33.000Z",
     "readTime": "2 min de lectura",
-    "views": 927,
+    "views": 782,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152133.jpg",
     "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afecta a viviendas",
@@ -504,7 +580,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T05:17:22.000Z",
     "readTime": "4 min de lectura",
-    "views": 610,
+    "views": 573,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
     "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
@@ -523,7 +599,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T04:23:19.000Z",
     "readTime": "2 min de lectura",
-    "views": 871,
+    "views": 1000,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
     "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
@@ -542,7 +618,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T04:14:24.000Z",
     "readTime": "2 min de lectura",
-    "views": 887,
+    "views": 747,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
     "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
@@ -561,7 +637,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T04:03:40.000Z",
     "readTime": "2 min de lectura",
-    "views": 284,
+    "views": 845,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
     "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
@@ -580,7 +656,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T02:58:00.000Z",
     "readTime": "5 min de lectura",
-    "views": 449,
+    "views": 197,
     "featured": false,
     "image": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f972.png",
     "imageCaption": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
@@ -599,7 +675,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:54:09.000Z",
     "readTime": "5 min de lectura",
-    "views": 907,
+    "views": 635,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014875-conclave-oficialista_-apoyo-_indiscutible_-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.jpg",
     "imageCaption": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
@@ -609,82 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Pasadas las 22:30 horas de este martes concluyó la reunión que el presidente José Antonio Kast sostuvo en Cerro Castillo con los timoneles de los partidos oficialistas. El vocero de Gobierno, Gonzalo Arenas , entregó los detalles del encuentro. Arenas explicó que “tuvimos reunión con el presidente, el ministro del Interior, Claudio Alvarado , y los presidentes de los partidos que apoyan al gobierno”. Sobre el desarrollo de la cita, afirmó que “fue muy interesante porque en el fondo estamos acordando acciones políticas conjuntas, de aquí a marzo ”. El vocero enumeró los temas que se abordaron en el cónclave. “Entre ellos la Ley de Presupuestos; la posible acusación constitucional contra el ministro Rabat; y también la situación en la que estamos con algunos gremios de camioneros”, precisó el secretario de Estado. Asimismo, Arenas reconoció que se trató de “una agenda bastante intensa”. Lee también... Presidente Kast reúne al oficialismo en Cerro Castillo con paro de camioneros tensionando la agenda Martes 10 Noviembre, 2026 | 20:38 Sobre la naturaleza del encuentro, el vocero sostuvo que “fueron temas tanto actuales como de proyección política de un proyecto político que queremos armar realmente con los partidos que nos apoyan”. “Quizás en un principio nos costó encontrar una forma de trabajo conjunta con los partidos de centro derecha y derecha que apoyan al gobierno. Pero yo creo que hoy día vamos a dar un paso adelante en esa organización”, señaló la autoridad. El objetivo, dijo, es “ conformarnos como un proyecto político sólido que mira más allá incluso del 2030 ”. Diálogo con los camioneros Arenas anunció que el Ejecutivo sostendrá una serie de reuniones con los dirigentes de los camioneros. Al respecto, precisó que “las agrupaciones más grandes de camioneros no están adheridas a esta movilización, están dispersos en distintas ciudades”. A renglón seguido, el vocero reconoció las dificultades logísticas del diálogo. “Va a costar un poco más, por lo tanto, reunirnos todos al mismo tiempo. Pero yo creo que ya los tenemos contactados a todos para entrar en negociaciones , o sea, conversaciones más que negociaciones”, dijo. Añadió que el objetivo es “ ver cómo solucionamos este problema ”. Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 Del mismo modo, Arenas sostuvo que la movilización se genera “entendiendo la grave crisis que surge en algunos de ellos por el alza de los combustibles; pero bueno, es una realidad que afecta a todos los chilenos ”. En esa línea, aseguró que en el Gobierno estarán “preocupados especialmente de ellos, pero también de todos los chilenos”. En cuanto a la respuesta legislativa, el vocero afirmó que “el proyecto de ley que se ha propuesto es una rebaja o un límite al alza de los combustibles , que beneficia no solamente a los camioneros, sino que también a todos los chilenos”. Acusación constitucional y decretos de Rabat Respecto de la situación del ministro de Justicia, Arenas reafirmó que “ el apoyo al ministro Rabat es indiscutible ”. Añadió que “lo que estamos hablando es cómo enfrentamos los argumentos de la posible acusación constitucional ”. El vocero expresó la confianza del Ejecutivo en sus parlamentarios. “Estamos confiados en que todos los partidos que apoyan al gobierno van a apoyar al ministro Rabat”, aseveró. Además, afirmó que “ estamos convencidos de que no hay ninguna causal que se configure en este caso ”. Lee también... Rabat confirma plazo de 7 días para entregar decretos a Fiscalía y asegura: \"No me siento presionado\" Martes 10 Noviembre, 2026 | 14:51 Durante su exposición con la prensa, el vocero de Gobierno indicó que “estamos convencidos de que los parlamentarios nuestros van a cumplir con su obligación constitucional de rechazar una acusación que se está utilizando solamente como herramienta de amenaza política ”. Según Arenas, esa acusación no responde al juicio que establece hoy la Constitución. Sobre la entrega de los decretos vinculados a las rebajas de condenas, el vocero señaló que “ tengo entendido que el Ministerio de Justicia ya tiene el trabajo hecho y los va a entregar, si no me equivoco el día mañana ”. Agenda con los gremios El vocero también detalló otras materias que el Gobierno busca abordar con los transportistas. “La tipificación en forma más precisa: robo de camiones, la seguridad de las vías, las zonas de descanso, las indexaciones por el precio de los combustibles, los contratos ”. Sobre ellas, afirmó que “hay una serie de materias que no necesitan estar en un proyecto de ley, pero que por supuesto nos podemos comprometer”. En cuanto a las reuniones con los gremios, Arenas explicó que “como son los gremios más pequeños los que están en paro, no todos los dirigentes vienen al mismo lugar. Por supuesto, no todos tienen la misma disponibilidad de viajar”. Añadió que durante el día “ vamos a tratar de convocarlos a todos ”. Consultado por un eventual cambio de gabinete, el vocero fue categórico. “ El Presidente ha sido categórico en que aquí no hay ningún cambio de gabinete y todos los ministros cuentan con su confianza”, cerró. The post Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030 appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-2216308d80ca",
-    "title": "De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello",
-    "summary": "La bancada de diputados del Partido Republicano presentó una serie de requerimientos ante la Comisión de Ética de la Cámara contra los parlamentarios Consuelo Veloso (FA), Daniel Manouchehri (PS) y Luis Cuello (PC), a quienes acusa de in...",
-    "category": "Cultura",
-    "date": "2026-11-11T02:48:31.000Z",
-    "readTime": "5 min de lectura",
-    "views": 857,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014874-republicanos-etica.jpg",
-    "imageCaption": "De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/10/de-los-gritos-a-las-denuncias-republicanos-llevan-a-etica-a-veloso-manouchehri-y-cuello.shtml",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "La bancada de diputados del Partido Republicano presentó una serie de requerimientos ante la Comisión de Ética de la Cámara contra los parlamentarios Consuelo Veloso (FA), Daniel Manouchehri (PS) y Luis Cuello (PC), a quienes acusa de incurrir en descalificaciones e imputaciones que excederían los límites de la legítima crítica política. Los documentos fueron suscritos por los diputados Benjamín Moreno, jefe de bancada; Javiera Rodríguez y Leandro Kunstmann, quienes solicitaron aplicar las máximas sanciones que correspondan, con especial énfasis en el caso de Veloso. La acción se produce luego del enfrentamiento registrado este lunes durante la discusión del Presupuesto 2027, cuando un intercambio de acusaciones entre parlamentarios oficialistas y opositores obligó a la diputada Ximena Ossandón (RN), quien presidía la sesión, a suspender temporalmente el debate. Según informó BioBioChile, la controversia comenzó durante una intervención de Veloso, quien calificó la propuesta del Ejecutivo como un “presupuesto de hambre” y cuestionó a los partidos de Gobierno por las rebajas de condenas concedidas desde el Ministerio de Justicia. Lee también... \"Estamos haciendo un show\": El ácido debate por Presupuesto en la Cámara Lunes 09 Noviembre, 2026 | 18:14 Posteriormente, el diputado republicano Diego Vergara respondió con una ironía sobre el impuesto a los alcoholes, interpretada como una alusión al procedimiento policial en que Veloso fue apercibida por conducción en estado de ebriedad en marzo de 2025. El intercambio provocó nuevas interrupciones, mientras Ossandón cuestionó el comportamiento de los parlamentarios y advirtió que las descalificaciones provenían de ambos sectores. “Estamos haciendo un show que no corresponde en la discusión de presupuesto de la nación”, sostuvo entonces la legisladora. Republicanos solicitan máximas sanciones contra Veloso En el requerimiento contra Consuelo Veloso, los republicanos cuestionaron las expresiones utilizadas por la diputada durante su intervención, particularmente las acusaciones dirigidas contra el ministro de Hacienda, Jorge Quiroz, y los parlamentarios oficialistas. Según el jefe de bancada, Benjamín Moreno, resulta especialmente grave que sus declaraciones no correspondieran a un episodio aislado, sino que se repitieran durante toda su intervención. El legislador sostuvo que Veloso comenzó con una descalificación dirigida a un diputado y terminó cuestionando al conjunto del oficialismo, intercalando acusaciones de mentiras, vínculos con empresas coludidas y responsabilidad en la liberación de delincuentes. Lee también... Manouchehri (PS) a Kast: \"Si uno de los psicópatas vuelve a tocar a un niño, lo haremos responsable\" Martes 27 Octubre, 2026 | 13:49 Moreno también cuestionó que las declaraciones fueran difundidas mediante una transmisión en vivo realizada por la parlamentaria en redes sociales, lo que, a su juicio, demostraría que no se trató de un exabrupto momentáneo. Por su parte, la diputada Javiera Rodríguez criticó que se utilizaran delitos sexuales como parte de la confrontación política y cuestionó las expresiones realizadas sin autorización para intervenir. La parlamentaria sostuvo que se trató de una expresión “reiterada, gritada sin uso de la palabra, en contravención del Reglamento de la Cámara, y lanzada en reacción a una decisión de la Mesa”. Asimismo, argumentó que la inviolabilidad parlamentaria no ampararía este tipo de conductas, al considerar que las expresiones formuladas fuera del uso reglamentario de la palabra no constituyen necesariamente opiniones protegidas por dicha garantía. Denuncias contra Manouchehri y Cuello Los requerimientos también incluyen al diputado socialista Daniel Manouchehri, a quien los republicanos cuestionaron por publicaciones en redes sociales dirigidas contra el presidente José Antonio Kast y el ministro de Justicia, Fernando Rabat. El diputado Leandro Kunstmann sostuvo que las declaraciones constituirían imputaciones sin fundamento y un trato irrespetuoso hacia ambas autoridades. “Lo que se reprocha no es la crítica, ni la fiscalización, que el diputado puede ejercer con toda la dureza que estime, sino una imputación carente de todo fundamento”, afirmó. Lee también... Exigen sanción contra Manouchehri (PS) tras sugerir que exsubsecretario negoció megarreforma drogado Miércoles 12 Agosto, 2026 | 11:13 Además, argumentó que la inviolabilidad parlamentaria se encuentra limitada a las opiniones emitidas en sesiones de sala o comisión, por lo que no se extendería a declaraciones difundidas a través de redes sociales. En tanto, la presentación contra el diputado comunista Luis Cuello apunta a una publicación realizada durante la sesión especial del pasado 28 de octubre. Según explicó Moreno, el parlamentario habría atribuido a las bancadas oficialistas una postura que, a juicio de los denunciantes, no coincide con sus declaraciones públicas ni con las intervenciones efectuadas durante aquella discusión. Con estos requerimientos, los republicanos buscan que la Comisión de Ética examine las conductas denunciadas y determine si corresponde aplicar sanciones reglamentarias. Las acusaciones, por ahora, corresponden a planteamientos de la bancada oficialista y deberán ser evaluadas por la instancia parlamentaria, sin que su presentación implique que se hayan acreditado infracciones. The post De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-e950a9b222f6",
-    "title": "\"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia",
-    "summary": "Marcela Vacarezza salió en defensa de su esposo, Rafael Araneda, tras las duras críticas que recibió de Francisca García-Huidobro por un comentado episodio con Tita Ureta durante la Teletón 2026. Sin embargo, sus declaraciones no solo es...",
-    "category": "Nacional",
-    "date": "2026-11-11T02:47:58.000Z",
-    "readTime": "3 min de lectura",
-    "views": 998,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014888-image-2026-11-10t234542-008-1200x633.png",
-    "imageCaption": "\"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/dopamina/2026/11/10/que-tenga-sangre-en-las-venas-marcela-vacarezza-arremetio-contra-eduardo-de-la-iglesia.shtml",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Marcela Vacarezza salió en defensa de su esposo, Rafael Araneda, tras las duras críticas que recibió de Francisca García-Huidobro por un comentado episodio con Tita Ureta durante la Teletón 2026. Sin embargo, sus declaraciones no solo estuvieron dirigidas a la animadora de ‘Plan Perfecto’, pues también cuestionó la actitud de los integrantes del panel, apuntando especialmente contra Eduardo de la Iglesia. Durante su participación en ‘Alfombra Roja’, de Canal 13, Vacarezza descartó que Araneda hubiera maltratado o reprendido a Ureta mientras entregaban uno de los cómputos de la cruzada solidaria. “La gente que ha ido a la Teletón durante muchos años saben cómo es. Fran García-Huidobro no ha estado en la Teletón, las 27 horas, nunca. Por lo tanto no sabe”, afirmó. Según explicó, el animador buscaba transmitir la urgencia de aumentar las donaciones, considerando que la recaudación todavía estaba lejos de alcanzar la meta. “Yo creo que lo que hizo Rafael, que lo hubiera hecho quizás cualquiera, y era adecuado en ese momento, fue decir ‘no estamos bien’, porque el próximo cómputo venía en muchas horas más”, sostuvo. En esa línea, aseguró que Araneda no tenía intención de cuestionar personalmente a Tita Ureta. “Si tampoco la reta, le dice ‘me parece tu optimismo, pero la realidad es que estamos muy mal’”, aclaró. Lee también... \"Es un tema inventado\": Marcela Vacarezza defiende a Rafa Araneda tras críticas de Fran GH Martes 10 Noviembre, 2026 | 18:13 Marcela Vacarezza criticó a Eduardo de la Iglesia y al panel de Plan Perfecto Al ser consultada por los cuestionamientos de García-Huidobro, Vacarezza marcó distancia con el estilo de la conductora. “Yo no voy a hablar de la Fran porque no estoy acostumbrada a la agresividad, ni en televisión, ni en mi casa, ni con amigos. No estoy acostumbrada a los gritos, a la rabia”, expresó. No obstante, fue especialmente crítica con los compañeros de la animadora en Chilevisión. “El panel que tiene al lado le tiene terror. Nadie le rebate nada”, aseguró. La psicóloga también mencionó a Eduardo de la Iglesia, con quien coincidió durante la Teletón, y manifestó su sorpresa por su comportamiento en el programa. “Yo estuve con Eduardo de la Iglesia toda la Teletón, es un amor, y ahí no es capaz de decir absolutamente nada. No hay eco. Hay cero eco”, cuestionó. “A mí, personalmente, no me gustaría que me tuvieran susto”, agregó. Finalmente, cuando le preguntaron si alguien del panel la había decepcionado, Vacarezza respondió directamente. “Eduardo, fíjate (…) Y es el co-conductor, poh. Que tenga sangre en las venas, que diga algo”, sentenció. The post \"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-309f3cc5973c",
-    "title": "Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín",
-    "summary": "Una sorprendente anécdota sobre Marco Antonio López Spagui , más conocido como Parived , salió a la luz en el documental de Netflix ‘Alta Gama: el Caso Relojes’ , producción que aborda el mediático escándalo judicial en el que se vio inv...",
-    "category": "Cultura",
-    "date": "2026-11-11T02:25:53.000Z",
-    "readTime": "3 min de lectura",
-    "views": 609,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014876-image-2026-11-10t232226-042-1200x633.png",
-    "imageCaption": "Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/dopamina/2026/11/10/expareja-de-parived-revelo-insolito-episodio-y-recordo-que-se-comparaba-con-rasputin.shtml",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Una sorprendente anécdota sobre Marco Antonio López Spagui , más conocido como Parived , salió a la luz en el documental de Netflix ‘Alta Gama: el Caso Relojes’ , producción que aborda el mediático escándalo judicial en el que se vio involucrado el exesposo de Tonka Tomicic. Fue Inessa Sorokina, modelo ucraniana de 56 años que mantuvo una relación sentimental con el anticuario antes de su matrimonio con la animadora, quien recordó una desconcertante situación que vivieron durante una cena. En el documental, Sorokina también describió la personalidad de su expareja y la capacidad que, según ella, tenía para cautivar a otras personas. “Parived tiene un don de mirar, hechizar, que te engatusa, te convierte y te interesa. En el sentido de crear una atmósfera en la que te sientes como si fueras otra persona, como si fueras especial”, aseguró. Lee también... Revelan detalles del estado de Parived en departamento de Tonka Tomicic: \"Se viste como vagabundo\" Martes 27 Octubre, 2026 | 19:50 El extraño episodio de Parived que recordó Inessa Sorokina La exmodelo relató que todo ocurrió mientras celebraban cinco años de relación en un restaurante, cuando un desconocido comenzó a realizar comentarios ofensivos sobre López Spagui. “Un día fuimos a un restaurante para celebrar los cinco años de relación. Nos sentamos con Parived. Y, de repente, un joven empezó a decir: ‘Qué feo el hombre de al lado’. Y empezó a decir tonterías indecentes”, recordó. Molesta por la situación, Sorokina le pidió a su entonces pareja que respondiera al hombre con algo que pudiera sorprenderlo. Según su testimonio, Parived se levantó y le habló directamente sobre una supuesta tragedia familiar. “Cuando tenías 14 años murió tu hermana, a quien amabas como a tu madre. Ya han pasado 16 años y no lo puedes aceptar. Aún no puedes aceptar que está muerta y no puedes creerlo”, habría señalado. La ucraniana aseguró que ambos no se conocían, por lo que hasta hoy recuerda el episodio con desconcierto. “Era la primera vez que él veía a ese hombre. ¿Cómo lo explicas?”, expresó. Sorokina también reveló que Parived solía compararse con Rasputín, figura histórica conocida por su cercanía con la familia imperial rusa y su reputación de místico. En tanto, la periodista Cecilia Gutiérrez entregó una mirada distinta sobre las supuestas habilidades espirituales del anticuario. A su juicio, su comportamiento estaba relacionado principalmente con la persuasión y la capacidad de generar confianza. “Tiene que ver más con un charlatán que con un real gurú o shamán”, sentenció. The post Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-ca0427f6aa44",
-    "title": "Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\"",
-    "summary": "El mediocampista inglés Declan Rice, figura del Arsenal y de la selección de Inglaterra, contó que abandonó la red social X hace tres años por el desgaste mental que le provocaba y que desde entonces no ha vuelto. Lo dijo en una entrevis...",
-    "category": "Deportes",
-    "date": "2026-11-11T02:15:35.000Z",
-    "readTime": "5 min de lectura",
-    "views": 278,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014878-declan-rice-explico-por-que-dejo-x-ataques-el-y-su-esposa.jpg",
-    "imageCaption": "Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\"",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/11/10/declan-rice-revela-que-cerro-su-cuenta-de-x-por-ataques-a-el-y-su-esposa-una-cosa-te-arruina-el-dia.shtml",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "El mediocampista inglés Declan Rice, figura del Arsenal y de la selección de Inglaterra, contó que abandonó la red social X hace tres años por el desgaste mental que le provocaba y que desde entonces no ha vuelto. Lo dijo en una entrevista con la revista GQ, que lo distinguió entre sus Hombres del Año 2026, según informa el diario británico Daily Mail. “No he vuelto a la aplicación desde entonces” , afirmó el jugador, de 27 años. Explicó que uno puede tener una mañana estupenda, leer un solo mensaje y que este le termine arruinando todo el día. Lee también... Pellegrini saca pecho por su ’pupilo’ Declan Rice tras doblete a Real Madrid: \"No me sorprende nada\" Miércoles 09 Abril, 2025 | 09:32 Bloquear el ruido, una de sus fortalezas Rice sostuvo que una de sus mayores virtudes es precisamente la capacidad de aislarse del ruido y no meterse en ese tipo de discusiones. Aunque dejó X, que antes se llamaba Twitter y es una plataforma de mensajes cortos, mantiene su cuenta de Instagram. El futbolista ya ha sido blanco de ataques en internet, y también su pareja de largo tiempo, Lauren Fryer. Según el medio, los comentarios sobre la apariencia de ella lo llevaron en 2024 a borrar todas las publicaciones de su perfil de Instagram. Nunca más la volvió a presumir en ese escenario virtual. Sobre su propio uso del teléfono, Rice dijo que el tiempo frente a la pantalla no es un tema importante para él. Su decisión, entonces, no responde a un rechazo general a la tecnología, sino a evitar el tipo de contenido que le afectaba el ánimo. Lee también... Crack inglés agradece a Pellegrini tras llegar al Arsenal por cifra récord: \"Mantuvo su fe en mí\" Sábado 15 Julio, 2023 | 11:50 Preocupación por los niños y por el dinero Rice tiene un hijo de cuatro años, Jude, con Fryer. Consultado por el efecto de las redes en las nuevas generaciones, afirmó que las redes sociales para niños son “al 100 %” un problema . Agregó que, a su juicio, hoy hay menos personalidad que hace unos años. En la misma conversación, el jugador habló del dinero en el fútbol, que calificó de “ridículo”. Pese a su situación económica, dijo que quiere dar un buen ejemplo a su hijo y enseñarle valores. En sus palabras, es importante entender cuánto cuestan las cosas, incluso cuando no hay que preocuparse por pagarlas. Ver esta publicación en Instagram Una publicación compartida por Declan Rice (@declanrice) Rice añadió que quiere que su hijo no crezca mimado y que trabaje y comprenda el valor de la vida y del dinero. Reconoció que tener dinero da comodidad para hacer cosas, pero aclaró que no se levanta pensando en lo mucho que tiene y que eso no es su meta final. El Daily Mail recuerda que, como adelantó el propio medio el mes pasado, el volante está cerca de firmar un nuevo contrato de largo plazo con el Arsenal. Se estima que ganaría unas 350.000 libras esterlinas por semana, lo que lo dejaría al mismo nivel salarial que Bukayo Saka, el jugador mejor pagado del club. Foco en la selección y buen momento en el Arsenal Ahora, la atención de Rice está en la selección. Inglaterra recibe a Croacia el jueves, por la Liga de Naciones de la UEFA, el torneo que enfrenta a las selecciones europeas durante el calendario internacional. El domingo, el equipo viaja a enfrentar a España, actual campeona del mundo. El jugador llega a la pausa de selecciones de noviembre, el período en que se detienen las ligas para que los futbolistas defiendan a sus países, en un gran momento con su club. El Arsenal lidera la Premier League, la primera división inglesa, con seis puntos de ventaja y suma 27 unidades tras diez partidos. Ver esta publicación en Instagram Una publicación compartida por Declan Rice (@declanrice) ¿Cómo hicimos esta nota? Esta nota fue redactada con la inteligencia artificial de Claude (Anthropic). El periodista investigó preliminarmente, seleccionó las fuentes y las entregó a Claude para su redacción usando como referencia el estilo de escritura del autor. Luego el periodista revisó la nota, realizó ediciones y verificó sus fuentes. The post Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\" appeared first on BioBioChile ."
     ]
   }
 ];
