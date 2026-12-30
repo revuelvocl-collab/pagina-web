@@ -4,6 +4,177 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-6ddb9d79d551",
+    "title": "Ola de calor al norte argentino causó 37 muertos durante la semana de Navidad",
+    "summary": "Una ola de calor extremo que alcanzó picos de 55 grados de sensación térmica dejó al menos 37 muertos en el norte de Argentina durante la semana de Navidad, según confirmaron fuentes oficiales. En la provincia de Jujuy, el Sistema de Ate...",
+    "category": "Internacional",
+    "date": "2026-12-30T19:07:46.000Z",
+    "readTime": "2 min de lectura",
+    "views": 368,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160746.jpg",
+    "imageCaption": "Ola de calor al norte argentino causó 37 muertos durante la semana de Navidad",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/argentina/ola-de-calor-al-norte-argentino-causo-37-muertos-durante-la-semana-de/2026-12-30/160746.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "Una ola de calor extremo que alcanzó picos de 55 grados de sensación térmica dejó al menos 37 muertos en el norte de Argentina durante la semana de Navidad, según confirmaron fuentes oficiales. En la provincia de Jujuy, el Sistema de Atención Médica de Emergencias (SAME) registró la muerte de 34 personas mayores de 60 años en sus domicilios . Los casos se produjeron entre el 24 y el 27 de diciembre y muchas de las víctimas presentaban enfermedades previas, entre ellas diabetes, hipertensión y desnutrición. El episodio se dio en medio de una alerta roja por temperaturas extremas emitida por el Servicio Meteorológico Nacional que rigió en esa provincia entre los días 23 y 26 de diciembre. \"Durante la ola de calor previa a la Navidad, el sistema de salud de Jujuy reforzó la atención con agentes sanitarios realizando visitas a los domicilios, cumpliendo con la provisión de medicación y agua y realizando los controles necesarios\", explicó el ministro de Salud, José Manzur, quien lamentó que \"en muchos de los casos con desenlace fatal, se sumaron enfermedades preexistentes\" . Además, en la provincia de Salta , donde esa semana se registraron temperaturas de hasta 40.2 grados, seis personas resultaron afectadas, tres de las cuales fallecieron. También se investigan muertes adicionales en la provincia de Tucumán , donde se registraron cortes en el suministro eléctrico y de agua potable, y en la provincia de Chaco, donde también hubo temperaturas extremas."
+    ]
+  },
+  {
+    "id": "rss-cab800be2ae2",
+    "title": "Sifup denunció \"grave incumplimiento laboral\" de Colo Colo por el pago de finiquitos",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El Sindicato de Futbolistas Profesionales (Sifup) denunció este miércoles un \"grave incumplimiento laboral\" por parte de Colo Colo , debido a irregularidades en el pago de los fini...",
+    "category": "Deportes",
+    "date": "2026-12-30T19:06:59.000Z",
+    "readTime": "2 min de lectura",
+    "views": 679,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160659.jpg",
+    "imageCaption": "Sifup denunció \"grave incumplimiento laboral\" de Colo Colo por el pago de finiquitos",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/sifup-denuncio-grave-incumplimiento-laboral-de-colo-colo-por-el-pago/2026-12-30/160659.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El Sindicato de Futbolistas Profesionales (Sifup) denunció este miércoles un \"grave incumplimiento laboral\" por parte de Colo Colo , debido a irregularidades en el pago de los finiquitos de jugadores que finalizaron su vínculo contractual con la institución. \"Venció el plazo legal para otorgar y pagar los finiquitos de los jugadores que terminaron contrato. Además, el club está omitiendo montos que deben incluirse en su cálculo\", acusó el organismo a través de sus redes sociales. El sindicato, que no individualizó a los futbolistas afectados ni precisó las cifras involucradas, emplazó a la dirigencia de Blanco y Negro : \"Exigimos a su dirigencia regularizar de inmediato esta situación y pagar todo lo adeudado . Nuestros asociados no están solos\". Grave incumplimiento laboral de Colo-Colo. Venció el plazo legal para otorgar y pagar los finiquitos de los jugadores que terminaron contrato. Además, el club está omitiendo montos que deben incluirse en su cálculo. Exigimos a su dirigencia regularizar de inmediato esta situación y pagar todo lo adeudado. Nuestros asociados no están solos. — Sifup Chile (@sifup) December 30, 2026"
+    ]
+  },
+  {
+    "id": "rss-05de7746ae4c",
+    "title": "Encapuchados intentaron quemar maquinaria en una faena forestal de Ercilla",
+    "summary": "Un grupo de sujetos encapuchados intentó quemar maquinaria al interior de una faena forestal perteneciente al empresario Gerardo Cerda , ubicado en el sector de Pailahueque, en la comuna de Ercilla (Región de La Araucanía). Según informa...",
+    "category": "Economía",
+    "date": "2026-12-30T18:58:49.000Z",
+    "readTime": "1 min de lectura",
+    "views": 783,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/imag/fotos/logo-cooperativa-cl-facebook-1200x630.jpg",
+    "imageCaption": "Encapuchados intentaron quemar maquinaria en una faena forestal de Ercilla",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/atentados/encapuchados-intentaron-quemar-maquinaria-en-una-faena-forestal-de-ercilla/2026-12-30/155849.html",
+    "tags": [
+      "Economía"
+    ],
+    "content": [
+      "Un grupo de sujetos encapuchados intentó quemar maquinaria al interior de una faena forestal perteneciente al empresario Gerardo Cerda , ubicado en el sector de Pailahueque, en la comuna de Ercilla (Región de La Araucanía). Según información policial, los individuos aplicaron líquido acelerante a los vehículos de carga que se encontraban en el lugar, pero las llamas no los alcanzaron. El incidente motivó un amplio operativo policial en la provincia de Malleco para dar con el paradero de los responsables. Sebastián Naveillán, presidente de la Asociación de Agricultores de la Provincia de Malleco, manifestó que este tipo de hechos \"demuestra una vez más que el terrorismo no está controlado, solo está contenido . Hacemos llamado al Estado a que trabaje con mayor firmeza y celeridad en poder erradicar de raíz a todos los grupos que operan en toda la macrozona sur\"."
+    ]
+  },
+  {
+    "id": "rss-2620a03e72b7",
+    "title": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
+    "summary": "El alud que cayó hace nueve días en la carretera Interoceánica , en el sureste de Perú, ha dejado 80 fallecidos y al menos 13 desaparecidos en el distrito de San Gabán, informó el ministro de Transportes y Comunicaciones, Angello Tangher...",
+    "category": "Internacional",
+    "date": "2026-12-30T18:46:09.000Z",
+    "readTime": "2 min de lectura",
+    "views": 710,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230154609.jpg",
+    "imageCaption": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/peru/suben-a-80-los-muertos-por-el-alud-en-carretera-del-sureste-de-peru/2026-12-30/154609.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "El alud que cayó hace nueve días en la carretera Interoceánica , en el sureste de Perú, ha dejado 80 fallecidos y al menos 13 desaparecidos en el distrito de San Gabán, informó el ministro de Transportes y Comunicaciones, Angello Tangherlini. El ministro declaró a la emisora RPP que \"la cantidad de fallecidos lamentablemente asciende, al día de hoy, a un número de 80\", de acuerdo con el reporte del Ejército en la vecina región amazónica de Madre de Dios, que ha desplazado a sus efectivos para ayudar en el rescate. El alud en San Gabán, en la región de Puno, fronteriza con Bolivia, se produjo la noche del lunes 21 de diciembre en un tramo de la carretera Interocéanica, cuando las intensas lluvias de ese día provocaron un enorme deslizamiento de lodo y rocas desde un cerro adyacente , que arrastró a una decena de vehículos, incluidos dos buses de pasajeros, a un río cercano. Tangherlini calculó el número de desaparecidos a partir de las familias que siguen buscando a sus parientes: \"Aún tenemos alrededor de 13 familias que están tratando de ubicar los cuerpos de sus familiares lamentablemente fallecidos, lo que nos da un indicio de que todavía quedan 13 cuerpos por ubicar\". Por la emergencia, que obstruyó un tramo de la Interoceánica, más de 10.000 habitantes de San Gabán quedaron incomunicados y sin servicios de agua y electricidad, según informó su alcalde, Antonio Escobar."
+    ]
+  },
+  {
+    "id": "rss-625dca4c6186",
+    "title": "Godoy Cruz quiere repatriar a Lucero y presentó oferta a la U",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Godoy Cruz de Mendoza quiere repatriar al delantero argentino Juan Martín Lucero y presentó una oferta a Universidad de Chile para contar con sus servicios en la temporada 2027. Se...",
+    "category": "Deportes",
+    "date": "2026-12-30T18:30:58.000Z",
+    "readTime": "1 min de lectura",
+    "views": 807,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230153058.jpg",
+    "imageCaption": "Godoy Cruz quiere repatriar a Lucero y presentó oferta a la U",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/godoy-cruz-quiere-repatriar-a-lucero-y-presento-oferta-a-la-u/2026-12-30/153058.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Godoy Cruz de Mendoza quiere repatriar al delantero argentino Juan Martín Lucero y presentó una oferta a Universidad de Chile para contar con sus servicios en la temporada 2027. Según información de Cooperativa Deportes, el conjunto trasandino puso sobre la mesa una propuesta de 250 mil dólares por el pase del futbolista, cuya salida del elenco universitario está avanzada. De concretarse la operación, el \"Gato\", oriundo de Mendoza, vivirá una segunda etapa en Godoy Cruz , club en el que militó en 2019. La eventual partida del atacante se da a pocos días del retorno a las actividades del plantel azul, que está citado para este sábado 2 de enero a los exámenes médicos y que iniciará el lunes 4 los trabajos de pretemporada."
+    ]
+  },
+  {
+    "id": "rss-087327c41ea2",
+    "title": "La U gestiona reunión presencial con Alexis Sánchez para destrabar su fichaje",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad de Chile vive momentos determinantes en su ambicioso anhelo de concretar el fichaje de Alexis Sánchez luego de las declaraciones que brindó el atacante en el aeropuerto...",
+    "category": "Deportes",
+    "date": "2026-12-30T18:29:41.000Z",
+    "readTime": "3 min de lectura",
+    "views": 867,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152941.jpg",
+    "imageCaption": "La U gestiona reunión presencial con Alexis Sánchez para destrabar su fichaje",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-gestiona-reunion-presencial-con-alexis-sanchez-para-destrabar-su/2026-12-30/152941.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad de Chile vive momentos determinantes en su ambicioso anhelo de concretar el fichaje de Alexis Sánchez luego de las declaraciones que brindó el atacante en el aeropuerto de Santiago ayer martes, donde remarcó que mantiene contrato con el CF Montreal. Es por eso que desde en el Centro Deportivo Azul realizan intensas gestiones para sostener una reunión presencial con el delantero antes de que emprenda el retorno a Norteamérica. Según informamos en Cooperativa Deportes , las conversaciones entre la cúpula estudiantil y el círculo del goleador histórico de La Roja continúan plenamente activas y bajo estricta reserva. En ese sentido, las mesuradas palabras del tocopillano en su arribo a la capital respondieron a una estrategia de precaución legal para no arriesgar eventuales conflictos o demandas con el cuadro canadiense, que vigila atentamente cada pronunciamiento público del futbolista. La fórmula que puede destrabar la operación El principal nudo que traba la operación reside en la indemnización para rescindir su vínculo con la Major League Soccer (MLS), tasada en una cifra cercana a los dos millones de dólares. Para resolver este obstáculo, ha tomado fuerza una alternativa compartida: dividir el monto en partes iguales. De esta forma, un millón de dólares sería asumido entre el jugador y su agencia de representación (Vibra), mientras que el millón restante sería cubierto por Universidad de Chile , ya sea a través de un esquema de cuotas diferidas o prorrateado dentro de la estructura de su sueldo. Este esfuerzo económico se daría en un contexto financiero que la directiva laica mira con cautela, a la espera de la tramitación de una \"ley corta\" que prorrogue los auspicios de las casas de apuestas —clave para asegurar cerca de 4,5 millones de dólares para el presupuesto 2027— y a la espera de los ingresos oficiales de la Copa Libertadores, los cuales serán solo por derecho de televisión debido al castigo internacional que pesa sobre los azules. En señal de la absoluta prioridad que tiene la operación, en la interna universitaria ya tienen reservado el dorsal para el atacante: la histórica camiseta número \"10\", vacante tras la partida de Lucas Assadi, aguarda en el camarín azul por la decisión final del goleador histórico de la Roja."
+    ]
+  },
+  {
+    "id": "rss-bc8882d44e95",
+    "title": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afecta a viviendas",
+    "summary": "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) solicitó evacuar Fundo Viña del Bosque, exsector Las Cabras, de la comuna de Villa Alemana, en la Región de Valparaíso, por un incendio forestal que afectó a tres i...",
+    "category": "Nacional",
+    "date": "2026-12-30T18:21:33.000Z",
+    "readTime": "2 min de lectura",
+    "views": 927,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152133.jpg",
+    "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afecta a viviendas",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/senapred-ordeno-evacuar-sector-de-villa-alemana-por-incendio-forestal/2026-12-30/152133.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) solicitó evacuar Fundo Viña del Bosque, exsector Las Cabras, de la comuna de Villa Alemana, en la Región de Valparaíso, por un incendio forestal que afectó a tres inmuebles. El órgano activó la mensajería SAE para reforzar la salida de la comunidad. #SENAPREDInforma ¡ATENCIÓN! Por incendio forestal SENAPRED solicita evacuar Fundo Viña del Bosque ex sector Las Cabras, comuna de #VillaAlemana, Región de Valparaíso. Para reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades. Más información en: https://t.co/Z5SN6iD3v3 — SENAPRED (@Senapred) December 30, 2026 El director regional (s) de Senapred, Felipe Estay, detalló que \"el incendio se mantiene con alerta roja y con una superficie aproximada de 0,5 hectáreas (afectadas)\". El fuego alcanzó a tres inmuebles: dos viviendas fueron destruidas por las llamas y una bodega afectada . La Corporación Nacional Forestal (Conaf) confirmó el despliegue de dos técnicos, seis brigadas, dos helicópteros, cinco aviones cisterna, un avión de observación, otro de coordinación y una compañía de Bomberos. EN COMBATE Incendio forestal Las Cabras, comuna de Villa Alemana, Región de Valparaíso. Superficie preliminar: 0,5 hectárea. Recursos: 2 técnicos, 6 brigadas, 2 helicopteros, 5 aviones cisterna, 1 avión de observación, 1 avión de coordinación y 1 compañia de Bomberos. https://t.co/FlqfRQuOQF — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026"
+    ]
+  },
+  {
+    "id": "rss-a4582b04edf3",
+    "title": "Diego Valdés y fichaje en Colo Colo: Un lindo desafío para mí",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El mediocampista nacional Diego Valdés fue presentado este miércoles como tercer refuerzo de Colo Colo para la temporada 2027 y manifestó su entusiasmo por regresar al fútbol chile...",
+    "category": "Deportes",
+    "date": "2026-12-30T18:18:37.000Z",
+    "readTime": "2 min de lectura",
+    "views": 206,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230151837.jpg",
+    "imageCaption": "Diego Valdés y fichaje en Colo Colo: Un lindo desafío para mí",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/diego-valdes-y-fichaje-en-colo-colo-un-lindo-desafio-para-mi/2026-12-30/151837.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El mediocampista nacional Diego Valdés fue presentado este miércoles como tercer refuerzo de Colo Colo para la temporada 2027 y manifestó su entusiasmo por regresar al fútbol chileno tras una extensa trayectoria en el extranjero. El futbolista señaló que \"sabemos la importancia que tiene esta camiseta, estoy preparado, sé lo que es estar acá. Es un lindo desafío para mí en lo personal\", y aseguró estar en buenas condiciones físicas para iniciar la pretemporada junto a sus compañeros. Uno de sus principales objetivos será disputar la Copa Libertadores , torneo que calificó como una competencia que todo futbolista desea jugar, además de recuperar su espacio en La Roja. \" Me ilusiona volver a la selección, la verdad. Todo jugador desea estar ahí\", expresó. Valdés también destacó la influencia de Fernando Ortiz , con quien coincidió en América de México, y reconoció que una conversación telefónica con el entrenador fue determinante para concretar su llegada. Además, recordó que le dedicó un gol cuando falleció la madre del estratega argentino. El volante aseguró que trabajará para recuperar su mejor versión futbolística y manifestó su disposición a ocupar la posición que requiera el cuerpo técnico. Asimismo, reconoció que casi toda su familia es hincha de Colo Colo y que soñaba con vestir la camiseta del \"Cacique\". Finalmente, abordó su amistad con Felipe Mora , nuevo delantero de Universidad de Chile, y la posibilidad de reencontrarse con Claudio Baez a en Macul. Sobre el primero, recalcó que \"cuando estamos dentro de la cancha somos rivales\", mientras que del segundo destacó su calidad futbolística y dejó un eventual fichaje en manos de la dirigencia."
+    ]
+  },
+  {
+    "id": "rss-2a7c8c567ea7",
+    "title": "Jaime Pizarro y futuro de Brayan Cortés: Hay una situación por resolver",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El director de Blanco y Negro y encargado del área deportiva de Colo Colo, Jaime Pizarro, reconoció que todavía deben resolver el futuro del arquero Brayan Cortés , quien durante l...",
+    "category": "Deportes",
+    "date": "2026-12-30T18:14:20.000Z",
+    "readTime": "2 min de lectura",
+    "views": 422,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230151420.jpg",
+    "imageCaption": "Jaime Pizarro y futuro de Brayan Cortés: Hay una situación por resolver",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jaime-pizarro-y-futuro-de-brayan-cortes-hay-una-situacion-por-resolver/2026-12-30/151420.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El director de Blanco y Negro y encargado del área deportiva de Colo Colo, Jaime Pizarro, reconoció que todavía deben resolver el futuro del arquero Brayan Cortés , quien durante la temporada 2026 estuvo a préstamo en Argentinos Juniors. Durante la presentación de Diego Valdés, el dirigente fue consultado sobre la eventual contratación de otro guardameta y recordó que Vozinha renovó su contrato, mientras que Fernando de Paul, Eduardo Villanueva y Gabriel Maureira mantienen vínculos vigentes con la institución. \"Hay una situación por resolver respecto de Brayan Cortés. Uno podría decir: ¿Le parece a usted que necesitamos otro arquero?\", sostuvo Pizarro, quien además destacó la condición de seleccionado sub 20 de Maureira y dejó en manos del cuerpo técnico la elección del titular. Respecto a la búsqueda de un defensa central, el exfutbolista consideró que la incorporación de Matías Catalán permitió complementar las alternativas disponibles en la zaga y sostuvo que \"es un grupo de defensores que está bastante completo\". Por otra parte, Pizarro reveló que una de las decisiones adoptadas en la planificación deportiva fue reservar al menos un cupo de extranjero para atender eventuales necesidades durante la temporada, sin que exista la obligación de utilizar todos los espacios disponibles en el actual mercado de fichajes. El dirigente evitó pronunciarse sobre las negociaciones por Bruno Barticciotto , valoró los avances alcanzados en la conformación del equipo y expresó su deseo de completar el proceso antes del inicio de la pretemporada, programada para el martes 5 de enero."
+    ]
+  },
+  {
     "id": "rss-7f89dbb94a22",
     "title": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
     "summary": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
@@ -11,7 +182,7 @@ window.INITIAL_ARTICLES = [
     "date": "2026-12-30T17:57:08.000Z",
     "readTime": "1 min de lectura",
     "views": 701,
-    "featured": true,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230145708.jpg",
     "imageCaption": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ano-nuevo-2027-en-la-torre-entel-horarios-artistas-cortes-de-transito/2026-12-30/145708.html",
@@ -137,25 +308,6 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-68ff45105256",
-    "title": "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta - BioBioChile",
-    "summary": "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta BioBioChile",
-    "category": "Tecnología",
-    "date": "2026-12-30T17:09:20.000Z",
-    "readTime": "1 min de lectura",
-    "views": 345,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYURzUGJZN1c5VlhEcjgySGowTWxmZ1N0eXFsLWc5bHI0dUVFMDNuUjdoVXI0MWo0S1BPTkREd25LUEt0ekUzVTY5akVIbFhfbm9TeDhLd0pwMjIyYlFVMHB6TExBRDRYZnlCdmMtaHpLREhRQWFvamstZ3hiczlCTDZHVGRUcFlCelNGSGtFenVaTHZ5TEEzYTJVVjdDb093aU5aamREdHQzb21BVzBlcGZuNkhFZk1tOHg5cnpRWHZPLXBzdGkyWWZMT1BJT3JRdkMwUlphRk44MzN1R1JHbzExRkl0TEJYZnpVR2hNNVo5UjZOUlg2MQ?oc=5",
-    "tags": [
-      "Tecnología"
-    ],
-    "content": [
-      "Minsal condena amenazas de muerte contra ministra Chomali tras denuncia presentada por su escolta BioBioChile"
-    ]
-  },
-  {
     "id": "rss-d8a1f859589e",
     "title": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
     "summary": "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina L...",
@@ -213,25 +365,6 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-5c5f1ea745ec",
-    "title": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II - BioBioChile",
-    "summary": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II BioBioChile",
-    "category": "Tecnología",
-    "date": "2026-12-30T16:46:10.000Z",
-    "readTime": "1 min de lectura",
-    "views": 916,
-    "featured": false,
-    "image": "",
-    "imageCaption": "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVzJneHM1akZzZ29YWGktOUpuY0E2RkQ5YnZqSEljWFZDaTFmSVJtU2dRdER5MTltWmx5UGJ3UDBfQldNSGFVN05YRmozWGd2aFN1SmlNSGYzby1tUGlPOXhxb0E1eUlTQl9GMndfazNkelNFOHJLTWhSQnQ1M3oxYm1kaW9nT3lkZVZMWG11WGFYMUxBMlgzc0hSeUl1UFVSd2xBeHNWUC1FNzVEdmR3MmRRbGlrUjhlTmpaSXdSTGhHYVBMbjNMR0I5dXJTd1JqOWZETG5KOGNzY2ZJUFI4aENoWUVkcDRxUWVZdFRXcmFlRWRsZVpj?oc=5",
-    "tags": [
-      "Tecnología"
-    ],
-    "content": [
-      "\"Cachaña a poca luz\": las escuchas que hicieron caer a Los Guatones de Colina II BioBioChile"
-    ]
-  },
-  {
     "id": "rss-8942fb104fc9",
     "title": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
     "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cum...",
@@ -267,6 +400,25 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro brasileño Neymar lamentó este miércoles el fallecimiento de Diógenes Vinicius , su compañero de equipo en Santos , quien perdió la vida a los 25 años tras sufrir un accidente náutico en el balneario de Búzios, en Río de Janeiro. El delantero compartió en sus historias de Instagram la imagen en blanco y negro con la que Santos despidió al guardameta, acompañándola con un emoticón de tristeza y un corazón negro, según consignó la revista brasileña Veja . La noche del martes, cuando todavía se desconocía el paradero del futbolista, Neymar había publicado un mensaje de esperanza en sus redes sociales: \"Aparece, compañero mío, eres fuerte\" , escribió en X, mientras que en Instagram compartió la frase \"1 por ciento de posibilidad y 99 por ciento de fe\" . La tragedia también cobró la vida de la madre del guardameta, su hijo de apenas 11 meses y la niñera del menor, situación que llevó a Santos a decretar tres días de luto oficial . Bora negão … aparece meu parceiro, tu é forte krl !!! — Neymar Jr (@neymarjr) December 30, 2026"
+    ]
+  },
+  {
+    "id": "rss-514ce18ba5ce",
+    "title": "\"Antitropical\": Película chilena sobre los cafés con piernas llega a los cines",
+    "summary": "\"Antitropical\" , la nueva película de la directora chilena Camila José Donoso, anunció su fecha de estreno en cines tras su paso por el Festival de Cine de Valdivia. La cinta cuenta la historia de Deisi , una colombiana recién llegada a...",
+    "category": "Cultura",
+    "date": "2026-12-30T16:32:00.000Z",
+    "readTime": "2 min de lectura",
+    "views": 838,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230133200.jpg",
+    "imageCaption": "\"Antitropical\": Película chilena sobre los cafés con piernas llega a los cines",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/cine/antitropical-pelicula-chilena-sobre-los-cafes-con-piernas-llega-a-los/2026-12-30/133200.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "\"Antitropical\" , la nueva película de la directora chilena Camila José Donoso, anunció su fecha de estreno en cines tras su paso por el Festival de Cine de Valdivia. La cinta cuenta la historia de Deisi , una colombiana recién llegada a Santiago que conoce a Mishell , una mujer dominicana que le enseña y la recibe en un café con piernas . \"Allí hombres solitarios y deprimidos pagan por compañía y se enamoran con facilidad. A ellas les toca escucharlos e incluso ser sus psicólogas. Lejos del trópico, se sostienen entre sí e imaginan un futuro mejor para sus familias \", agrega la sinopsis. \"La investigación realizada por Camila José Donoso para desarrollar la película la llevó a observar otro aspecto de estos lugares: l a relación que se establece entre las trabajadoras y sus clientes . Lo que a primera vista parece una búsqueda de sensualidad o satisfacción sexual también puede convertirse en una instancia de conversación y compañía\", señaló la producción de la película en un comunicado. El guión del largometraje fue escrito por Alejandra Moffat (\"1976\") y Camila José Donoso (\"Casa Roshell\", \"Naomi Campbel\"), mientras que la producción está a cargo de Roberto Doveris (\"Las plantas\"). \"Antitropical\" tendrá su estreno en los cines chilenos el próximo 28 de enero ."
     ]
   },
   {
@@ -346,165 +498,13 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-cd101c09d472",
-    "title": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
-    "summary": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile",
-    "category": "Ciencia",
-    "date": "2026-12-30T15:00:43.000Z",
-    "readTime": "1 min de lectura",
-    "views": 668,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVVIyX09zQ0F2NF9zNDNMZDUyMGJzR0VlMWVyMFhpY0FQUmVtd2VBb256SWgxRHpuR1pEOHdqSUtndk9faUxqSTV0a19TWUVTU1ZpM00wVDc4bW9zYndGaVk1YTh5WnJFa1pBdUxiZkhHZ3hXbEpQUlY1eXlFbmxra2M4NG5FeUVfRzJuM2pHT2JIUnJ6YjZOX0pkVUE5ZGcwYTQtMmNjamhzWlhmUXdzeEVwRk56cENIdXZCaEotOThPZzdQTjg4QU5pS3hXOWhCaE9jcXF2enhlSGdTVU1nb3p0NVdGVzBrdGtjNk15cDVnZWlCNFRSSV93elVpSUg3a0cwTDlPQk8?oc=5",
-    "tags": [
-      "Ciencia"
-    ],
-    "content": [
-      "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-cdf5c4d76181",
-    "title": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" - BioBioChile",
-    "summary": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" BioBioChile",
-    "category": "Ciencia",
-    "date": "2026-12-30T13:43:02.000Z",
-    "readTime": "1 min de lectura",
-    "views": 672,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSE5VVlZrUUpWT2ZmMnhDMHRVN0ZwRXk0N1hTMTgxWnBlTDVDWVI5d0dsWDhxb2ZEdWlCdWtzT3Q0MUE2QkE5SFJLUlVFdjFWNC02ZDl4NUZVZFRzVmhMUUVGcDViWWJZZGJrVWJDX0xTZUhraXF0SkVsQ0oxaUh3M2IwbGw1SDVEXzZCX1NobFdWMHBrTzNERUdHQ01ZaWVEMFRaMS1HMVpPTFZGR1dNVmdKMVJHY0l5aUJEcVBkWGd3RHNXZ1k4aDVZQ1loM1N6WEtjVm1xNEw4VFNDeW1NcS1mdlRfbWVyZ1VNMXJlTkd6dUU?oc=5",
-    "tags": [
-      "Ciencia"
-    ],
-    "content": [
-      "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-56516dc35289",
-    "title": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
-    "summary": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile",
-    "category": "Tecnología",
-    "date": "2026-12-30T12:29:02.000Z",
-    "readTime": "1 min de lectura",
-    "views": 337,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdk8zc21hYzZkNnVqN2d5b0lNNDdMU0UyVlZFMU5weExNeXN3cHJFMUdKOHhiTmgtSzNrQ290dTlBZkljZUNiQ3NCc2hTd1hYZ0RuYmJhcng3YnlQeXVEdzhvZDhIN0ZqbmVJa09aLVctaHhnTVI1Tl9EU3BGU2dVdG1DRkJkNlJFMTY3VW80SFpPSkM2MktET2owWk42dV9iU0l3TGJZcUNCUXdGeEFMODRqUWw2aVdsNWloYjlBRUJFb2xGRlF0blBETzAzcmpiWENuNG1QN3FMeWdZSWRSMzk4QTBWQjBRSzhQYXdpdE4wbU1tem5qNTVPWFpFNV9vRkE?oc=5",
-    "tags": [
-      "Tecnología"
-    ],
-    "content": [
-      "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-7d53ed8cf98a",
-    "title": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
-    "summary": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile",
-    "category": "Ciencia",
-    "date": "2026-12-30T12:27:29.000Z",
-    "readTime": "1 min de lectura",
-    "views": 401,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnhiZGRzY1M0TFVReUljUDREYXpzS3JES3VEMFc2VVFxRVlFWGM5QlFadU1Pa1N3Mzdnci1iN1VqZXJPWVAxdGdkZkw0OHlPb29SWHp5ZG1lTWJOeFRSX1ZnbnVFdWVIcC1Pd2tVaDZoY3U4bnIzcWw5X1l2aVRVRVl4aFhHbnF6RXM3LVowNVNpT2VoaFRCY0JuYk1vSzkwdGxSVTRmeGZnNEFuS2EwLUxHeFpJV2RmZ2VqNUxqSUNwaWtEX21BQzRhYTB3VUNFRG1XZE56MmVGTUJwNE1sVTN4SlprTmxpS0ZveWRGZVJVLU1saGR2a2tQdThBQlFxaFR1X0pBNkc?oc=5",
-    "tags": [
-      "Ciencia"
-    ],
-    "content": [
-      "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-26e35dc4841b",
-    "title": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
-    "summary": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile",
-    "category": "Tecnología",
-    "date": "2026-12-30T10:57:51.000Z",
-    "readTime": "1 min de lectura",
-    "views": 153,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaUpQVHJZTDJXc3pWdUhyUko1UHVnMTBTSVVJakFzRHFhWEI2cWtrcUNWakZRZ3FOT2c3cEg5TmdPMnUxWEpkN3pETEltZWUyaWd4elVtcXh0QU13MnE4MHVjcWdaei1uSk95cVg3VXpxR095WVR0VjBPOGNVLTA1dk9nMThNOFhLcnctc1FnamVSZ3h2TGlsUDZLY3NEY19TWWJuNzZILXBBM0NJOF9JOUc0WGxzVkpHR2pHN3VyN1ZFRFVoVTVibTFZc2NzUldmTDYtcXJrNlhaMnk5aVFqd3lqSHVBZ3NKRkNqWHVlRUlBVGl1ZmdIRnFxQmozcF9fS3dmTFFMMlpoMUhfeFE?oc=5",
-    "tags": [
-      "Tecnología"
-    ],
-    "content": [
-      "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile"
-    ]
-  },
-  {
-    "id": "rss-066c9e72f43b",
-    "title": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente - Mega.cl",
-    "summary": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente Mega.cl Así se grabó el impactante accidente automovilístico de Gaspar en Prohibida Obsesión Mega.cl Tras grave accidente: Pablo no da tregua y deja a Gaspar contra...",
-    "category": "Cultura",
-    "date": "2026-12-30T01:54:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 337,
-    "featured": false,
-    "image": "",
-    "imageCaption": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente - Mega.cl",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlR5eUpnVTBNQmctNTZTWUoxY3NQWDRSbTJtTjVNQUk5NWtZS2pINXVheF9xaHR3V0IzcGdSZDZDWGNabVRTYnEyamh0ZVoySm5HUEFBaUJhTnB5SmFFemxZOWJGQjVQT2gtRXZHMXBDOXIzXzRuUFBiR2s3SHRsM3F3N0hzLTJwZlpsU2V2cko1aWxJX3Rmay1BbGFsSlVzd3pzSDNQakdMdlRoQXQyejlJVFF6eEMwX01mWHFWcWhDN2vSAcgBQVVfeXFMTUdmQldxUHlERDdVa3BmREFzRmdsdkR3Y0NYMk1VeHZfOV9kQVdsNmVoQ0pNaVJmOGpkS1l4V1ZBNllyc1U5ZWxXQVgyZklQWDdhZW56ZHprc0UyZ3U3c2N2TVhPRjljNTZWY0ZfbXVja0dobmdsQmc4UlJKSDEwVGhoenhKeUpoeURPRFJUWWdQOU92cDloYVlmdGhGTXN0OWh0MlpXdU9OUG0wUUVPNllTOWVVLUhfQ01jWGlvbG16c1hSdzQxT0E?oc=5",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente Mega.cl Así se grabó el impactante accidente automovilístico de Gaspar en Prohibida Obsesión Mega.cl Tras grave accidente: Pablo no da tregua y deja a Gaspar contra las cuerdas en ‘Prohibida obsesión’ Página 7 \"Te dije que era la última vez\": Pablo no tendrá piedad con Gaspar y concretará otro duro golpe en \"Prohibida Obsesión\" Fotech.cl Pablo hablará con Vivi luego del accidente de Gaspar en el capítulo 44 de Prohibida Obsesión Mega.cl"
-    ]
-  },
-  {
-    "id": "rss-8c6782cc8602",
-    "title": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol - Cooperativa",
-    "summary": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de...",
-    "category": "Deportes",
-    "date": "2026-12-30T01:24:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 813,
-    "featured": false,
-    "image": "",
-    "imageCaption": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol - Cooperativa",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWNhRi1GeW5PakNwNW9JeUp5WjN6UUJUbnlGeDhiUWJHa1FEbWx0bjE5bmxOZkxYcUdMdkxUb05DU1pYdmxLS2ZYRnFmY280elItR0pvcWtBV1ctTEZNVnRZbUVpQk52Y1lYeko4MHNweUtjVTF0VmgyTnMxUEc3VFIyUjJrVVJFTFNILUNBaDRCRVRlTkh2X2hJZ09QRThYREJpRWdwdnlMVS1OYXdJaGFCRDFJV0RGRmphbUdfWXlaWjlKWEpLQXRNdlotdXlCM2VEM0xsWmFTLU95bHB2dGE1a01iZV9YalZOQV9pRdIBjAFBVV95cUxQVTBkeWp3WlVmZF9RUU5KNUFaZ20zaWpEcm52SU92TFQ1dThNQlp6OEQyd3RSNEJXTjdqbzQ0QjRXQnJhdWF4NnY5ZjcyNVNMaUVwVHdZeXNUMk9KUGJBaThMZGNKc1IxbmsxWjFPXzNGZXhLR3A0cFpPZ3BFZllOWDdDSG01azlSQVZ4aQ?oc=5",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de Quilpué: horario y dónde ver EN VIVO la final del básquetbol chileno TVN Revive la final entre Valdivia y Los Leones de Quilpué que consagró a los sureños como campeones de la LNB La Tercera En un Coliseo lleno el CDV sale a buscar el título ante Leones de Quilpué SoyChile.cl"
-    ]
-  },
-  {
-    "id": "rss-eea527ad8957",
-    "title": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
-    "summary": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al...",
-    "category": "Cultura",
-    "date": "2026-12-30T01:15:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 380,
-    "featured": false,
-    "image": "",
-    "imageCaption": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzV2OGJrTEhTZkh3MklPVkFYRmU1V1N6YnRUcmxUM2V4R0NjbmJWbmloRFV1dlhUQTJ6MHIwOGFmQlRrbHR5RnRvWE5vUzROY3pTbHZnUnB4a2dwb1FGSkFiOEROTzFfSFhoa09nR1g0cEtPU2tidTJpcVQyNm9vcm0weDlfT01EQkdRSXY1NlI0NFJ6QjZKREdpWWl3WWdpTHB2ZTFtcXRWd9IBrwFBVV95cUxQUll4N1g4eHJwVjRmNmRsbHBuTGdUM05YYkl4b3BfakU2YURsblRJSGEwd0hOZ3c4ODhVbUdzSXlMRk9fVGY3a05BR2FtczJvZjBlZVhWMnprdWlFSEsydkJBUE1OQVktUWp5WjVQcEVTZFJKZUloOXJvQkRMelRqcXRIeW9IMzJqSnIwUlRNc3kwUEZ0dERlMXJRZmhjb3BEbk1yU0xHRUFCRzVZem1J?oc=5",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al enterarse de que se convertirá en padre con Pilar Página 7 Jaime se desmayará de la impresión al saber que Pili está embarazada en el capítulo 245 de RDS Mega.cl ¿Por qué Pili no quiere contar nada de su embarazo? Estas son sus razones en Reunión de Superados Mega.cl"
-    ]
-  },
-  {
     "id": "rss-48919fd7e9fb",
     "title": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
     "summary": "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados...",
     "category": "Internacional",
     "date": "2026-11-11T05:17:22.000Z",
     "readTime": "4 min de lectura",
-    "views": 441,
+    "views": 610,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
     "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
@@ -523,7 +523,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T04:23:19.000Z",
     "readTime": "2 min de lectura",
-    "views": 177,
+    "views": 871,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
     "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
@@ -542,7 +542,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T04:14:24.000Z",
     "readTime": "2 min de lectura",
-    "views": 981,
+    "views": 887,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
     "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
@@ -561,7 +561,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T04:03:40.000Z",
     "readTime": "2 min de lectura",
-    "views": 224,
+    "views": 284,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
     "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
@@ -580,7 +580,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T02:58:00.000Z",
     "readTime": "5 min de lectura",
-    "views": 549,
+    "views": 449,
     "featured": false,
     "image": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f972.png",
     "imageCaption": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
@@ -599,7 +599,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:54:09.000Z",
     "readTime": "5 min de lectura",
-    "views": 930,
+    "views": 907,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014875-conclave-oficialista_-apoyo-_indiscutible_-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.jpg",
     "imageCaption": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
@@ -618,7 +618,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:48:31.000Z",
     "readTime": "5 min de lectura",
-    "views": 124,
+    "views": 857,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014874-republicanos-etica.jpg",
     "imageCaption": "De los gritos a las denuncias: Republicanos llevan a Ética a Veloso, Manouchehri y Cuello",
@@ -637,7 +637,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T02:47:58.000Z",
     "readTime": "3 min de lectura",
-    "views": 141,
+    "views": 998,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014888-image-2026-11-10t234542-008-1200x633.png",
     "imageCaption": "\"Que tenga sangre en las venas\": Marcela Vacarezza arremetió contra Eduardo de la Iglesia",
@@ -656,7 +656,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T02:25:53.000Z",
     "readTime": "3 min de lectura",
-    "views": 281,
+    "views": 609,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014876-image-2026-11-10t232226-042-1200x633.png",
     "imageCaption": "Expareja de Parived reveló insólito episodio y recordó que se comparaba con Rasputín",
@@ -675,7 +675,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-11-11T02:15:35.000Z",
     "readTime": "5 min de lectura",
-    "views": 470,
+    "views": 278,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014878-declan-rice-explico-por-que-dejo-x-ataques-el-y-su-esposa.jpg",
     "imageCaption": "Declan Rice revela que cerró su cuenta de X por ataques a él y su esposa: \"Una cosa te arruina el día\"",
