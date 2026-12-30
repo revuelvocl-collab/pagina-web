@@ -4,14 +4,90 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-fc543df5ec84",
+    "title": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
+    "summary": "En 2019, en la primera administración de Donald Trump, Twin Metals Minnesota LLC -propiedad de Antofagasta Minerals- fue autorizada para iniciar un proyecto de cobre, níquel y cobalto junto a Boundary Waters Canoe Area Wilderness, un áre...",
+    "category": "Economía",
+    "date": "2026-12-30T22:16:47.000Z",
+    "readTime": "2 min de lectura",
+    "views": 250,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230191647.jpg",
+    "imageCaption": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/gobierno-de-trump-vuele-a-aprobar-la-minera-de-luksic-en-minnesota/2026-12-30/191647.html",
+    "tags": [
+      "Economía"
+    ],
+    "content": [
+      "En 2019, en la primera administración de Donald Trump, Twin Metals Minnesota LLC -propiedad de Antofagasta Minerals- fue autorizada para iniciar un proyecto de cobre, níquel y cobalto junto a Boundary Waters Canoe Area Wilderness, un área de 450.000 kilómetros cuadrados de lagos y bosques en el norte de Minnesota , cerca de la frontera con Canadá, y protegida desde 1926. Luego, en 2021, la administración de Joe Biden revocó el permiso e incluso la empresa del grupo Luksic anunció acciones legales contra el entonces gobierno demócrata; pero ahora nuevamente es la Casa Blanca republicana la que da luz verde al cuestionado proyecto chileno . En su portal , el Departamento del Interior de Estados Unidos detalló que se restituyeron dos concesiones mineras de la empresa Twin Metals Minnesota LLC en el Superior National Forest, en el noreste de Minnesota. La subsecretaria del Interior, Kate MacGregor, afirmó que la acción libera recursos necesarios para la manufactura, la seguridad nacional y la creación de oportunidades económicas , tras la votación del Congreso que desaprobó la Orden de Tierras Públicas 7917, normativa que había retirado 225.504 acres del régimen de arrendamiento minero por 20 años. Los yacimientos de Twin Metals se ubican sobre el Complejo Duluth, depósito que contiene reservas de cobre, níquel, cobalto y metales del grupo del platino. La restitución de arrendamientos no autoriza por sí misma actividades de intervención en el terreno, y si Twin Metals busca iniciar operaciones mineras mediante la presentación de un plan de explotación, la Oficina de Administración de Tierras deberá ejecutar una nueva revisión ambiental , abrir un periodo de comentarios públicos y efectuar consultas tribales conforme a la legislación vigente. \"Sabíamos que este día se acercaba y nos hemos estado preparando para ello. Vamos a luchar contra esto con uñas y dientes\" , reaccionó Julie Goodwin, abogada de Earthjustice, grupo dedicado al derecho ambiental en defensa del interés público y que ha litigado contra Twin Metals por casi una década."
+    ]
+  },
+  {
+    "id": "rss-92af11276b4c",
+    "title": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
+    "summary": "En duda quedó la amistad entre Pato Torres y Juan Pablo Sáez luego de la polémica que se generó por una supuesta broma sobre una deuda de dinero, situación que el primero calificó como de muy mal gusto y que abrió interrogantes sobre cóm...",
+    "category": "Cultura",
+    "date": "2026-12-30T22:05:28.000Z",
+    "readTime": "2 min de lectura",
+    "views": 953,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230190528.jpg",
+    "imageCaption": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/no-se-como-seguira-pato-torres-puso-en-duda-su-amistad-con-juan-pablo/2026-12-30/190528.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "En duda quedó la amistad entre Pato Torres y Juan Pablo Sáez luego de la polémica que se generó por una supuesta broma sobre una deuda de dinero, situación que el primero calificó como de muy mal gusto y que abrió interrogantes sobre cómo continuará su relación. En conversación telefónica con el programa \"Plan Perfecto\", el ex \"Teatro en CHV\" fue consultado por Pato Sotomayor sobre su vínculo con Sáez y reconoció que, si bien han sido amigos y han trabajado juntos en distintas oportunidades, no mantienen una relación de contacto frecuente. \"Hemos sido amigos, pero amigos de estar llamando todos los días y saber cómo estás, no. Hemos trabajado muchas veces juntos; yo le he dado consejos, él también a mí\", explicó, antes de agregar: \" Ahí, no sé cómo irá a seguir\". La polémica por la supuesta broma El conflicto comenzó luego de que Sáez asegurara en el podcast \"La Conecta\" que Torres le debía dinero, comentario que posteriormente explicó como una broma por el Día de los Inocentes que, según su versión, habría sido acordada entre ambos. Sin embargo, el ex de Titi García-Huidobro rechazó esa explicación y, en su programa de Radio Corazón, reprodujo tres audios de WhatsApp que le había enviado su colega: \"Juan Pablo Sáez me mandó un WhatsApp de audio que explicaba estúpidamente la situación\". \"Según él había sido una broma. Broma que considero de muy mal gusto, en todo caso. Primero, porque ni siquiera dice si es o no broma en aquella entrevista\", manifestó el actor. Uno de los aspectos que más molestó al intérprete fue que Sáez planteara que ambos habían coordinado la humorada: \" Dice que es una broma en conjunto, cosa que jamás yo hubiera permitido. Nunca, nunca, nunca nos pusimos de acuerdo para una situación de este tipo. Jamás conversamos esto\". Finalmente, Torres descartó la existencia de una deuda pendiente con su colega y fue categórico: \"Jamás le he debido un peso a nadie\"."
+    ]
+  },
+  {
+    "id": "rss-4d790ff7dff0",
+    "title": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
+    "summary": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
+    "category": "Deportes",
+    "date": "2026-12-30T21:54:09.000Z",
+    "readTime": "1 min de lectura",
+    "views": 556,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230185409.jpg",
+    "imageCaption": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/manchester-united-volvio-a-celebrar-con-un-triunfo-ante-sunderland-en-su/2026-12-30/185409.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año"
+    ]
+  },
+  {
+    "id": "rss-dcc0c4071d1c",
+    "title": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
+    "summary": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
+    "category": "Deportes",
+    "date": "2026-12-30T21:45:25.000Z",
+    "readTime": "1 min de lectura",
+    "views": 722,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230184525.jpg",
+    "imageCaption": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/arsenal-cerro-su-2026-como-firme-lider-de-la-premier-tras-remontar-ante/2026-12-30/184525.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham"
+    ]
+  },
+  {
     "id": "rss-01570df4351b",
     "title": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
-    "summary": "Más información en instantes Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa)",
+    "summary": "La comuna de Lampa , perteneciente a la Provincia de Chacabuco , en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno e...",
     "category": "Nacional",
     "date": "2026-12-30T21:43:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 651,
-    "featured": true,
+    "readTime": "2 min de lectura",
+    "views": 947,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230184300.png",
     "imageCaption": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/alerta-roja-en-lampa-por-incendio-forestal-que-ha-consumido-180-hectareas/2026-12-30/184300.html",
@@ -19,7 +95,7 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "Más información en instantes Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa)"
+      "La comuna de Lampa , perteneciente a la Provincia de Chacabuco , en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno en apenas un par de horas. El fuego se inició alrededor de las 16:30, avanza cerca de sectores habitados y hay al menos seis brigadas, dos compañías de bomberos y ocho aeronaves participando en su monitoreo y combate. ACTUALIZACIÓN Incendio forestal Lamparaiso, comuna de Lampa, Región de Metropolitano. 🔴 Alerta Roja Comunal. Superficie preliminar: 180 hectáreas Recursos: 1 Puesto de Mando, 6 brigadas, 6 técnicos, 2 camiones cisterna, 2 maquinas pesada, 4 helicopteros, 2 aviones cisterna, 1 avión de observación, 1 avión de coordinación y 2 compañías de Bomberos. — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026 Francisco Valdivieso, técnico de Conaf , contó a Cooperativa que el fuego ha afectado hasta el momento a \"tres estructuras\" y \"está en una zona de interfaz\". \" La labor, hoy día, es la contención , para mañana llegar al control. Por la magnitud (del siniestro) y la topografía de la zona, se prevé que tengamos dos días de trabajo para la liquidación total \", detalló Valdivieso. Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa) Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa)"
     ]
   },
   {
@@ -29,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:31:35.000Z",
     "readTime": "2 min de lectura",
-    "views": 879,
+    "views": 495,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230183135.jpg",
     "imageCaption": "Crystal Palace se desmoronó ante Bournemouth tras la salida de Darío Osorio",
@@ -48,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T21:04:21.000Z",
     "readTime": "2 min de lectura",
-    "views": 331,
+    "views": 388,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230180421.jpg",
     "imageCaption": "Trabajadores sufrieron paro cardiorrespiratorio al intoxicarse en sala de bombas de un edificio",
@@ -67,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T20:34:05.000Z",
     "readTime": "1 min de lectura",
-    "views": 244,
+    "views": 338,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230173405.jpg",
     "imageCaption": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
@@ -115,6 +191,25 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Diego Taveira , representante del fallecido arquero de Santos Diógenes Vinicius , entregó detalles de la tragedia ocurrida en el balneario brasileño de Búzios y reveló que el futbolista perdió la vida cuando intentaba salvar a su hijo de 11 meses, pese a que no sabía nadar. En declaraciones a Globo News , el agente explicó que el pequeño cayó al mar producto del fuerte oleaje y que tanto su niñera como el guardameta se lanzaron al agua para intentar rescatarlo. \"Fue un acto de desesperación, un acto paternal, de amor paternal\" , expresó Taveira, quien precisó que el futbolista no sabía nadar y tampoco llevaba chaleco salvavidas. El cuerpo del arquero de 25 años fue encontrado durante la mañana de este miércoles, tras un operativo de búsqueda. En el accidente también fallecieron su madre, su hijo y la niñera del menor. Por otro lado, Taveira señaló que María Clara Coutinho, esposa del futbolista y sobreviviente de la tragedia , presentó una denuncia contra el conductor de la embarcación por una presunta falta de auxilio a las víctimas, situación que fue desmentida por el abogado del implicado. El velatorio del guardameta, su madre y su hijo está previsto para este jueves 31 de diciembre en el Estadio Vila Belmiro, recinto de Santos."
+    ]
+  },
+  {
+    "id": "rss-9eb616ac6d44",
+    "title": "\"Me devolvió 30 años atrás en el tiempo\": Mónica Rincón causó furor con fotografías de su juventud",
+    "summary": "Mónica Rincón sorprendió a sus seguidores luego de compartir una serie de fotografías de su juventud , registros que la llevaron a recordar distintas experiencias de aquella etapa de su vida. \"Recuerdos de juventud, gracias a quien me la...",
+    "category": "Cultura",
+    "date": "2026-12-30T19:32:48.000Z",
+    "readTime": "1 min de lectura",
+    "views": 178,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230163248.jpg",
+    "imageCaption": "\"Me devolvió 30 años atrás en el tiempo\": Mónica Rincón causó furor con fotografías de su juventud",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/me-devolvio-30-anos-atras-en-el-tiempo-monica-rincon-causo-furor-con/2026-12-30/163248.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "Mónica Rincón sorprendió a sus seguidores luego de compartir una serie de fotografías de su juventud , registros que la llevaron a recordar distintas experiencias de aquella etapa de su vida. \"Recuerdos de juventud, gracias a quien me las envió, me devolvió 30 años atrás en el tiemp o\", escribió la conductora de CNN Chile junto a las imágenes, donde también aparece con una polera de Periodismo de la Universidad Católica. En la publicación, la comunicadora recordó las idas a la playa, los trabajos voluntarios, los viajes y las risas que marcaron esos años, además de agradecer a quienes han sido parte de su camino. Las fotografías no tardaron en generar reacciones y una serie de elogios de sus seguidores , entre ellos figuras como María Luisa Godoy, Claudia Conserva y Millaray Viera. Una de las usuarias destacó tanto su apariencia como su trayectoria profesional con un comentario que resumió varias de las reacciones: \"Hermosa, inteligente y la mejor periodista chilena\". Ver esta publicación en Instagram Una publicación compartida por Mónica Rincón González (@monicarincon2017)"
     ]
   },
   {
@@ -295,7 +390,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T18:21:33.000Z",
     "readTime": "2 min de lectura",
-    "views": 833,
+    "views": 669,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152133.jpg",
     "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afectó a viviendas",
@@ -590,101 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "\"Antitropical\" , la nueva película de la directora chilena Camila José Donoso, anunció su fecha de estreno en cines tras su paso por el Festival de Cine de Valdivia. La cinta cuenta la historia de Deisi , una colombiana recién llegada a Santiago que conoce a Mishell , una mujer dominicana que le enseña y la recibe en un café con piernas . \"Allí hombres solitarios y deprimidos pagan por compañía y se enamoran con facilidad. A ellas les toca escucharlos e incluso ser sus psicólogas. Lejos del trópico, se sostienen entre sí e imaginan un futuro mejor para sus familias \", agrega la sinopsis. \"La investigación realizada por Camila José Donoso para desarrollar la película la llevó a observar otro aspecto de estos lugares: l a relación que se establece entre las trabajadoras y sus clientes . Lo que a primera vista parece una búsqueda de sensualidad o satisfacción sexual también puede convertirse en una instancia de conversación y compañía\", señaló la producción de la película en un comunicado. El guión del largometraje fue escrito por Alejandra Moffat (\"1976\") y Camila José Donoso (\"Casa Roshell\", \"Naomi Campbel\"), mientras que la producción está a cargo de Roberto Doveris (\"Las plantas\"). \"Antitropical\" tendrá su estreno en los cines chilenos el próximo 28 de enero ."
-    ]
-  },
-  {
-    "id": "rss-28c0e0d9707c",
-    "title": "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso",
-    "summary": "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso",
-    "category": "Nacional",
-    "date": "2026-12-30T16:20:57.000Z",
-    "readTime": "1 min de lectura",
-    "views": 448,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230132057.jpg",
-    "imageCaption": "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/greenpeace-anglo-american-utilizo-el-tranque-perez-caldera-para/2026-12-30/132057.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Greenpeace: Anglo American utilizó el tranque Pérez Caldera para botadero sin permiso"
-    ]
-  },
-  {
-    "id": "rss-d78a8dc41d3b",
-    "title": "Con saludos de fin de año, Putin y Trump hablaron de Ucrania y Cuba",
-    "summary": "Los presidentes de Estados Unidos, Donald Trump ; y Rusia, Vladímir Putin , conversaron por teléfono este 30 de diciembre, y abordaron la situación en Ucrania y Cuba , al tiempo que compartieron saludos por las fiestas de Navidad y Año N...",
-    "category": "Internacional",
-    "date": "2026-12-30T16:16:27.000Z",
-    "readTime": "3 min de lectura",
-    "views": 296,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131627.jpg",
-    "imageCaption": "Con saludos de fin de año, Putin y Trump hablaron de Ucrania y Cuba",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/con-saludos-de-fin-de-ano-putin-y-trump-hablaron-de-ucrania-y-cuba/2026-12-30/131627.html",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "Los presidentes de Estados Unidos, Donald Trump ; y Rusia, Vladímir Putin , conversaron por teléfono este 30 de diciembre, y abordaron la situación en Ucrania y Cuba , al tiempo que compartieron saludos por las fiestas de Navidad y Año Nuevo, según informó el Kremlin. \"Es la octava conversación en 2026 (entre ambos líderes)\" , dijo el asesor presidencial ruso Yuri Ushakov, quien detalló que la llamada telefónica, solicitada por Moscú, duró 40 minutos y fue constructiva. Los líderes intercambiaron felicitaciones y desearon a los pueblos de ambos países \"prosperidad y todo lo mejor\", agregó el portavoz moscovita, quien reveló que durante la conversación Putin \"elogió los esfuerzos personales de Donald Trump y de su equipo para encontrar soluciones al conflicto ucraniano\". Trump, por su parte, \"hizo hincapié en su interés por una pronta resolución del conflicto ucraniano \" y la elaboración de un acuerdo que garantice la seguridad de Rusia y Ucrania: \"Estados Unidos mantiene un estrecho contacto con europeos y ucranianos sobre este asunto\", señaló el asesor. Ambos líderes, agregó, también abordaron \"la implementación del acuerdo para un intercambio masivo de prisioneros de guerra entre Rusia y Ucrania\". \"Se señaló que la segunda fase, que implica el intercambio de 700 personas de cada bando, se lleva a cabo hoy y mañana\", declaró Ushakov, quien precisó que \"teniendo en cuenta el intercambio anterior, realizado los días 15 y 16 de diciembre, según la fórmula de 1.002 por 1.002, un total de 3.404 personas celebrarán el Año Nuevo en su tierra\". El caso de Cuba y el posteo de Trump en redes Durante la conversación con Trump, Putin le traspasó al mandatario de EE.UU. la posición del presidente cubano, Miguel Díaz-Canel , sobre posibles soluciones a la crisis entre Washington y La Habana, y que el lunes derivó en un ataque militar contra un puerto de la isla . \"El presidente ruso, como es lógico, expuso sus valoraciones en relación con los ataques aéreos estadounidenses contra el puerto de La Habana\", dijo el asesor ruso, añadiendo en el diálogo las reflexiones del mandatario cubano \"sobre posibles soluciones para evitar una escalada\" . Trump dijo que conversó con su homólogo ruso sobre la guerra en Ucrania: \"Acabo de hablar con el presidente Vladímir Putin sobre la guerra entre Rusia y Ucrania. Él acaba de liberar a 1.000 prisioneros y, además, llevará a cabo un intercambio de 1.404 prisioneros: 702 por cada bando\", escribió en su red social, Truth Social. Advirtió también que tiene \" la firme impresión de que al presidente Putin le gustaría poner fin a la guerra y ver la paz (...) del mismo modo, los líderes europeos desean ver la paz, ¡es una combinación poderosa!\"."
-    ]
-  },
-  {
-    "id": "rss-5c74f9a87e79",
-    "title": "Obra sobre el caso de Gisele Pelicot será transmitida en televisión",
-    "summary": "La obra documental \"El juicio Pelicot\" , la cual aborda el conocido caso de la francesa Gisele Pelicot, será emitido en televisión abierta en el mes de enero. El montaje calificado como \"obra documental\" fue creado por Milo Rau y Servane...",
-    "category": "Cultura",
-    "date": "2026-12-30T16:12:01.000Z",
-    "readTime": "2 min de lectura",
-    "views": 588,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131201.jpg",
-    "imageCaption": "Obra sobre el caso de Gisele Pelicot será transmitida en televisión",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/television/obra-sobre-el-caso-de-gisele-pelicot-sera-transmitida-en-television/2026-12-30/131201.html",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "La obra documental \"El juicio Pelicot\" , la cual aborda el conocido caso de la francesa Gisele Pelicot, será emitido en televisión abierta en el mes de enero. El montaje calificado como \"obra documental\" fue creado por Milo Rau y Servane Dècle y tendrá su debut en Chile con un amplio y multidisciplinario elenco de más de 30 destacadas personalidades. Amparo Noguera, Paulina García y Paulina Urrutia darán voz a Gisele Pelicot, junto a participantes como Carolina Tohá, Elisa Loncon, Rosa Devés, Alfredo Castro, Blanca Lewin, Mariana Loyola, Mario Horton, Natalia Valdebenito y Paula Luchsinger, entre otros. Creada a partir de documentos, testimonios y registros del proceso judicial contra Dominique Pelicot y los hombres que participaron en las agresiones contra su esposa, la obra reconstruye un caso que adquirió relevancia internacional luego de que Gisèle decidiera renunciar al anonimato y hacer público el juicio. La función, enmarcada dentro del Festival Teatro a Mil y cuyas entradas están agotadas, se realizará el viernes 8 de enero a las 18:00 horas en el Centro Cultural CEINA. Su transmisión en TV se realizará el sábado 9 de enero a las 21:00 horas en UChile TV (señal 11.2). Ver esta publicación en Instagram Una publicación compartida por UCHILETV (@uchiletv)"
-    ]
-  },
-  {
-    "id": "rss-6187d8df0e0c",
-    "title": "Kast designó a Cristián Loewe como su tercer subsecretario general de Gobierno",
-    "summary": "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la Presidencia en un comunicado que precisó que el...",
-    "category": "Nacional",
-    "date": "2026-12-30T16:03:29.000Z",
-    "readTime": "2 min de lectura",
-    "views": 821,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130329.jpg",
-    "imageCaption": "Kast designó a Cristián Loewe como su tercer subsecretario general de Gobierno",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-designo-a-cristian-loewe-como-su-tercer-subsecretario-general-de/2026-12-30/130329.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la Presidencia en un comunicado que precisó que el abogado iniciará sus funciones el próximo lunes 4 de enero . Con su llegada, Loewe ocupará la vacante dejada por Gonzalo Arenas , quien había asumido como subsecretario el 21 de octubre -en reemplazo de José Francisco Lagos- y el pasado 9 de diciembre pasó a encabezar el Ministerio Secretaría General de Gobierno tras un cambio de gabinete . Hasta su nombramiento, la nueva autoridad se desempeñaba como jefe de la División de Coordinación Interministerial del Ministerio del Interior . En cuanto a su trayectoria académica, el próximo subsecretario es abogado de la Pontificia Universidad Católica de Chile, posee un Master of Business Administration (MBA) de la Universidad de Chile y un Master of Public Administration (MPA) de la Universidad de Leiden, en los Países Bajos. Entre 2018 y 2022 fue coordinador de la División de Coordinación Interministerial del Ministerio Secretaría General de la Presidencia; y luego asumió como vicepresidente ejecutivo del directorio de IdeaPaís, centro de estudios de centroderecha e inspiración socialcristiana."
-    ]
-  },
-  {
-    "id": "rss-48919fd7e9fb",
-    "title": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
-    "summary": "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados...",
-    "category": "Internacional",
-    "date": "2026-11-11T05:17:22.000Z",
-    "readTime": "4 min de lectura",
-    "views": 778,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
-    "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/11/fracasa-mocion-de-censura-contra-jefe-del-pentagono-pete-hegseth-en-eeuu.shtml",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados de su partido en las elecciones de mitad de mandato. La Cámara de Representantes, dominada por los republicanos, rechazó por 211 votos, frente 204, enviar la moción de censura al Comité Judicial y con ello impidió una votación prevista para el miércoles sobre la presentación de cargos formales contra el asediado jefe del Pentágono. “ EXONERACIÓN de un Gran Patriota Estadounidense “, celebró Trump en una publicación en su plataforma Truth Social. Hegseth fue acusado de mala gestión de la guerra en Irán, de extralimitarse en sus poderes a la hora de realizar cambios de personal y de realizar ejecuciones extrajudiciales con los polémicos ataques contra presuntas narcolanchas en el Caribe y el Pacífico que han causado más de 200 muertes. El legislador republicano disidente Thomas Massie presentó la moción contra Hegseth una semana después de las catastróficas elecciones legislativas de medio mandato, que le entregaron a los demócratas la mayoría en el Congreso. El portavoz del Pentágono, Sean Parnell , calificó este martes la votación como una “¡VICTORIA TOTAL!”. “Esperamos poner fin a este falso juicio político en la sala de la comisión, donde los hechos seguirán prevaleciendo y esta distracción podrá quedar zanjada”, escribió en X. “Espectáculo político” Más temprano, Hegseth había calificado de “espectáculo político” la moción de censura para destituirlo, en medio de insistentes reclamos para que Washington ponga fin a la guerra en Irán. Lee también... Jefe del Pentágono califica juicio político de \"espectáculo\" y defiende operaciones militares en Irán Martes 10 Noviembre, 2026 | 11:19 La moción no entra a examinar “delitos graves, ni delitos menores, ni traición, o soborno” sino “desacuerdo sobre políticas”, contraatacó Hegseth en una inusual rueda de prensa. “Los soldados, los verdaderos soldados (…) adoran a Pete Hegseth”, declaró el lunes por la noche el presidente Donald Trump para apoyar a su secretario, que según él ha hecho un “muy buen trabajo”. La alianza militar contra el crimen organizado en América Latina y el Caribe impulsada por Trump, conocida en inglés como “Triple C” es “mutuamente beneficiosa”, aseguró Hegseth. Ajustar cuentas Los demócratas arrasaron en las elecciones del pasado 3 de noviembre, en ambas cámaras del Congreso, y los expertos lo ven como un voto de castigo por la guerra en Irán y el aumento de los precios del combustible. Los republicanos conservarán el control del Congreso hasta que los legisladores recién elegidos asuman sus cargos el 3 de enero, pero su derrota abrumadora ha alimentado las recriminaciones y debilitado la disciplina del partido. Algunos legisladores que perdieron la reelección ya se han mostrado dispuestos a ajustarle cuentas a Hegseth, y de forma indirecta, al presidente republicano, que se prepara también para enfrentar toda clase de investigaciones de los demócratas en la segunda mitad de su mandato. “El remedio adecuado para un desacuerdo sobre políticas es la legislación, es el debate, es la próxima elección presidencial. No es entregarle el pleno de la Cámara y del Senado a los demócratas para que puedan montar un juicio espectáculo contra el presidente y el secretario de Guerra”, dijo Hegseth. Lee también... Presentan moción de juicio político contra el secretario de Guerra de EEUU: la ingresó un republicano Lunes 09 Noviembre, 2026 | 16:30 Una de las primeras medidas de Trump y Hegseth al asumir sus cargos fue la idea de rebautizar el Departamento de Defensa como Departamento de Guerra. Esa propuesta no provocó entusiasmo entre los republicanos en el Congreso, que no se movilizaron para aprobarla, como se debe desde el punto de vista legal. En poco menos de dos años, Hegseth, exsoldado de fuerzas especiales y expresentador televisivo, se ha mostrado más proclive a realizar ejercicios con los soldados que a protagonizar reuniones con los altos mandos. Hegseth fue el impulsor de una restrictiva política de comunicación en el Pentágono. Intentó limitar la movilidad de los medios de comunicación dentro del edificio, y en consecuencia, medios como la AFP decidieron abandonar la sala de prensa. The post Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU appeared first on BioBioChile ."
     ]
   }
 ];
