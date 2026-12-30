@@ -4,14 +4,71 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-e5e4b4b0b1fb",
+    "title": "Cuba descarta que haya negociación o diálogo con EE.UU.",
+    "summary": "El gobierno de Cuba aseguró que en estos momentos \"no hay negociación, ni proceso de diálogo\" con Estados Unidos , país con el que rompió las relaciones diplomáticas el pasado lunes, tras el ataque aéreo estadounidense contra instalacion...",
+    "category": "Internacional",
+    "date": "2026-12-30T22:44:07.000Z",
+    "readTime": "2 min de lectura",
+    "views": 694,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230194407.jpg",
+    "imageCaption": "Cuba descarta que haya negociación o diálogo con EE.UU.",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/cuba/cuba-descarta-que-haya-negociacion-o-dialogo-con-ee-uu/2026-12-30/194407.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "El gobierno de Cuba aseguró que en estos momentos \"no hay negociación, ni proceso de diálogo\" con Estados Unidos , país con el que rompió las relaciones diplomáticas el pasado lunes, tras el ataque aéreo estadounidense contra instalaciones militares ubicadas en el puerto de La Habana. \"No hay en estos momentos negociación, ni proceso de diálogo estructurado entre Cuba y EE.UU.\", afirmó el viceministro cubano de Relaciones Exteriores, Carlos Fernández de Cossío, en la red social X. Asimismo, el funcionario reconoció en su mensaje que \"ha existido comunicación entre ambas partes, como ha habido siempre y es natural que la haya, pues Cuba tiene disposición a resolver las diferencias por vía del diálogo \". \" Lo importante hoy es que Cuba rechaza la agresión militar y cobarde del pasado 28 de diciembre , que se suma al cerco energético, el bloqueo económico y el castigo colectivo al que se somete al pueblo cubano\", agregó. Lo importante hoy es que Cuba rechaza la agresión militar y cobarde del pasado 28 de diciembre, que se suma al cerco energético, el bloqueo económico y el castigo colectivo al que se somete al pueblo cubano. — Carlos F. de Cossio (@CarlosFdeCossio) December 30, 2026"
+    ]
+  },
+  {
+    "id": "rss-7dc1930ac236",
+    "title": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
+    "summary": "Un juez de la Corte Suprema de Brasil rechazó este miércoles rebajar la condena del expresidente Jair Bolsonaro por golpismo y la mantuvo en 27 años y 3 meses al considerar que no cumple los requisitos para aplicarle la ley que reduce la...",
+    "category": "Internacional",
+    "date": "2026-12-30T22:35:50.000Z",
+    "readTime": "4 min de lectura",
+    "views": 845,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230193550.jpg",
+    "imageCaption": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/brasil/jair-bolsonaro/supremo-de-brasil-rechazo-rebajar-condena-de-bolsonaro-por-golpismo-y-la/2026-12-30/193550.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "Un juez de la Corte Suprema de Brasil rechazó este miércoles rebajar la condena del expresidente Jair Bolsonaro por golpismo y la mantuvo en 27 años y 3 meses al considerar que no cumple los requisitos para aplicarle la ley que reduce las penas a los involucrados en la trama . La decisión fue tomada por el magistrado Alexandre de Moraes , encargado del caso, quien alegó que el líder ultraderechista no cumple \"los requisitos legales exigidos\" para reducir su pena al amparo de una ley aprobada por el Parlamento que beneficiaba a los condenados por el complot golpista. \"Mantengo íntegramente la pena impuesta al condenado Jair Messias Bolsonaro en la sentencia condenatoria, es decir, 27 años y 3 meses\" , indicó De Moraes en su decisión. La defensa del exmandatario dijo que recibió con \"indignada sorpresa\" el fallo y adelantó que lo recurrirá. \"La decisión, que parece hecha a medida, invita a reflexionar sobre la máxima 'orwelliana' de que 'todos son iguales, pero algunos son más iguales que otros' (en este caso, menos iguales)\" , declaró el abogado Paulo Cunha Bueno en una nota. Bolsonaro, de 71 años, fue condenado por la Primera Sala del Supremo en septiembre de 2025 por \"liderar\" una trama golpista que intentó anular las elecciones de 2022, en las que resultó vencedor el actual gobernante, Luiz Inácio Lula da Silva , para mantenerse en el poder. El exjefe de Estado (2019-2022) cumple su sentencia en arresto domiciliario por motivos de salud . Sus abogados habían solicitado que se le aplicase la llamada ' Ley de la Dosimetría' , ideada para los condenados por la trama golpista, aprobada por el Congreso, de mayoría conservadora, y convalidada por el propio Supremo. Esa ley agrupa los tipos penales cometidos a partir de un mismo acto, prevaleciendo solo la pena correspondiente al delito más grave. Asimismo, excluye los delitos contra la democracia de la lista de crímenes cometidos con violencia y grave amenaza , establece una serie de atenuantes, como cuando el delito se comete en un contexto de multitud, y cambia los criterios para progresar de régimen penitenciario de manera más rápida. Sin embargo, De Moraes consideró que Bolsonaro solo puede ser beneficiado por la progresión célere de régimen cerrado a semiabierto y remarcó que el dirigente ultra fue \"el líder máximo de la organización criminal\" que intentó revertir la victoria electoral de Lula. También justificó la suma de las penas impuestas por todos los delitos cometidos por Bolsonaro, alegando que ocurrieron en momentos distintos. Se mantienen las penas de los aliados de Bolsonaro El juez mantuvo, además, las penas de otros autores intelectuales de la conspiración, entre ellos los exministros Walter Braga Netto, Anderson Torres, Paulo Sérgio Nogueira y Augusto Heleno ; el excomandante de la Marina Almir Garnier , y el exdirector de los servicios de Inteligencia Alexandre Ramagem. De acuerdo con los datos oficiales, cerca de 1.500 personas han sido condenadas por los actos golpistas que ocurrieron entre finales de 2022 y el 8 de enero de 2023, cuando miles de bolsonaristas invadieron y destrozaron las sedes de los tres poderes en Brasilia. De ese total, unas 450 personas fueron sentenciadas a penas de cárcel, incluido Bolsonaro. En función de la 'Ley de la Dosimetría', que Lula intentó tumbar sin éxito, el Supremo ha revisado las penas de todos ellos y en 378 casos ha optado por disminuir los años de cárcel, según informó este miércoles la corte."
+    ]
+  },
+  {
+    "id": "rss-608254ae2e67",
+    "title": "Marcelino Núñez entró en la paliza que sufrió Ipswich ante Chelsea",
+    "summary": "El chileno Marcelino Núñez ingresó este miércoles en la dura goleada por 0-4 que sufrió su equipo Ipswich Town ante Chelsea , por la fecha 18 de la Premier, en el penúltimo día del 2026. Núñez fue suplente y entró en el segundo tiempo po...",
+    "category": "Deportes",
+    "date": "2026-12-30T22:27:29.000Z",
+    "readTime": "1 min de lectura",
+    "views": 417,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230192729.jpg",
+    "imageCaption": "Marcelino Núñez entró en la paliza que sufrió Ipswich ante Chelsea",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/marcelino-nunez-entro-en-la-paliza-que-sufrio-ipswich-ante-chelsea/2026-12-30/192729.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El chileno Marcelino Núñez ingresó este miércoles en la dura goleada por 0-4 que sufrió su equipo Ipswich Town ante Chelsea , por la fecha 18 de la Premier, en el penúltimo día del 2026. Núñez fue suplente y entró en el segundo tiempo por Julio Enciso (71') , cuando Ipswich ya estaba perdiendo gracias al doblete de Moisés Caicedo para los londinenses (37' y 50'). Después de su entrada, Ipswich no mejoró y sufrió dos goles más, anotados por Morgan Rogers (78') y Joao Pedro (83'). Con la derrota, Ipswich Town quedó en el último lugar de la Premier League , con 13 puntos e igualado con Crystal Palace y Fulham, aunque con peor diferencia de gol. Chelsea, en cambio, hiló su segunda victoria y marcha séptimo, con 29 positivos, 12 del líder Arsenal. En la siguiente fecha, que se disputará este fin de semana, Chelsea recibirá a Newcastle e Ipswich visitará al líder Arsenal."
+    ]
+  },
+  {
     "id": "rss-fc543df5ec84",
     "title": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
     "summary": "En 2019, en la primera administración de Donald Trump, Twin Metals Minnesota LLC -propiedad de Antofagasta Minerals- fue autorizada para iniciar un proyecto de cobre, níquel y cobalto junto a Boundary Waters Canoe Area Wilderness, un áre...",
     "category": "Economía",
     "date": "2026-12-30T22:16:47.000Z",
     "readTime": "2 min de lectura",
-    "views": 250,
-    "featured": true,
+    "views": 540,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230191647.jpg",
     "imageCaption": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
     "sourceUrl": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/gobierno-de-trump-vuele-a-aprobar-la-minera-de-luksic-en-minnesota/2026-12-30/191647.html",
@@ -29,7 +86,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-12-30T22:05:28.000Z",
     "readTime": "2 min de lectura",
-    "views": 953,
+    "views": 332,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230190528.jpg",
     "imageCaption": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
@@ -48,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:54:09.000Z",
     "readTime": "1 min de lectura",
-    "views": 556,
+    "views": 536,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230185409.jpg",
     "imageCaption": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
@@ -67,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:45:25.000Z",
     "readTime": "1 min de lectura",
-    "views": 722,
+    "views": 130,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230184525.jpg",
     "imageCaption": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
@@ -86,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T21:43:00.000Z",
     "readTime": "2 min de lectura",
-    "views": 947,
+    "views": 280,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230184300.png",
     "imageCaption": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
@@ -105,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:31:35.000Z",
     "readTime": "2 min de lectura",
-    "views": 495,
+    "views": 796,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230183135.jpg",
     "imageCaption": "Crystal Palace se desmoronó ante Bournemouth tras la salida de Darío Osorio",
@@ -200,7 +257,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-12-30T19:32:48.000Z",
     "readTime": "1 min de lectura",
-    "views": 178,
+    "views": 776,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230163248.jpg",
     "imageCaption": "\"Me devolvió 30 años atrás en el tiempo\": Mónica Rincón causó furor con fotografías de su juventud",
@@ -628,63 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "El Gobierno defendió la continuidad del embajador de Chile en Estados Unidos, Andrés Ergas , luego de la polémica generada por sus elogios al presidente Donald Trump durante una cena del Escudo de las Américas , en Mar-a-Lago, donde le deseó \"una larga vida para que pueda seguir liderando el camino\". \"Las palabras del embajador Ergas fueron palabras a título personal\" , explicó el ministro de la Secretaría General de Gobierno, Gonzalo Arenas , quien ratificó que \"se mantiene el embajador mientras tenga la confianza del Presidente de la República\". El vocero de La Moneda también respondió a las críticas del expresidente Gabriel Boric (2022-2026), quien había reaccionado a los dichos del embajador con un \"qué vergüenza\" en su cuenta de X . Que vergüenza. — Gabriel Boric Font (@GabrielBoric) December 30, 2026 Al respecto, Arenas recordó las declaraciones del exembajador del Mandatario frenteamplista en EE.UU., Juan Gabriel Valdés , durante la Convención Demócrata de 2024 : \"Hizo una manifestación casi vergonzosa del apoyo a un sector político en medio de una campaña presidencial. Entonces, si aplicamos el mismo criterio, no sé por qué el expresidente Boric no removió al embajador Juan Gabriel Valdés\". En paralelo, Cancillería defendió la participación de Chile en el Escudo de las Américas como una herramienta para combatir el crimen organizado transnacional . Sin embargo, el país fue el único integrante de la instancia que no suscribió la declaración que respaldaba las preocupaciones de Washington sobre el supuesto desarrollo de drones y misiles en Cuba."
-    ]
-  },
-  {
-    "id": "rss-8942fb104fc9",
-    "title": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cum...",
-    "category": "Deportes",
-    "date": "2026-12-30T16:42:05.000Z",
-    "readTime": "1 min de lectura",
-    "views": 827,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230134205.jpg",
-    "imageCaption": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-sigue-armandose-para-2027-con-la-incorporacion-de-diego-valdes/2026-12-30/134205.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cumplir con los exámenes médicos y finalizar su vínculo con Vélez Sarsfield de Argentina. El futbolista de 32 años, formado en Audax Italiano , llega a Macul tras una extensa trayectoria en el extranjero, que incluyó pasos por Monarcas Morelia, Santos Laguna y América de México , club en el que conquistó cinco títulos y coincidió con el técnico Fernando Ortiz . De esta manera, Valdés se suma al delantero Arnaldo Castillo y al defensor Matías Catalán como las nuevas incorporaciones del campeón del fútbol chileno, que comenzará su pretemporada el lunes 4 de enero con miras a los desafíos nacionales y su participación en la fase de grupos de la Copa Libertadores . Una publicación compartida de Colo-Colo (@colocolooficial)"
-    ]
-  },
-  {
-    "id": "rss-ba16f7aff7d2",
-    "title": "El dolor de Neymar por la muerte de su compañero Diógenes",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro brasileño Neymar lamentó este miércoles el fallecimiento de Diógenes Vinicius , su compañero de equipo en Santos , quien perdió la vida a los 25 años tras sufrir un accide...",
-    "category": "Deportes",
-    "date": "2026-12-30T16:39:44.000Z",
-    "readTime": "2 min de lectura",
-    "views": 405,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230133944.jpg",
-    "imageCaption": "El dolor de Neymar por la muerte de su compañero Diógenes",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/neymar/el-dolor-de-neymar-por-la-muerte-de-su-companero-diogenes/2026-12-30/133944.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro brasileño Neymar lamentó este miércoles el fallecimiento de Diógenes Vinicius , su compañero de equipo en Santos , quien perdió la vida a los 25 años tras sufrir un accidente náutico en el balneario de Búzios, en Río de Janeiro. El delantero compartió en sus historias de Instagram la imagen en blanco y negro con la que Santos despidió al guardameta, acompañándola con un emoticón de tristeza y un corazón negro, según consignó la revista brasileña Veja . La noche del martes, cuando todavía se desconocía el paradero del futbolista, Neymar había publicado un mensaje de esperanza en sus redes sociales: \"Aparece, compañero mío, eres fuerte\" , escribió en X, mientras que en Instagram compartió la frase \"1 por ciento de posibilidad y 99 por ciento de fe\" . La tragedia también cobró la vida de la madre del guardameta, su hijo de apenas 11 meses y la niñera del menor, situación que llevó a Santos a decretar tres días de luto oficial . Bora negão … aparece meu parceiro, tu é forte krl !!! — Neymar Jr (@neymarjr) December 30, 2026"
-    ]
-  },
-  {
-    "id": "rss-514ce18ba5ce",
-    "title": "\"Antitropical\": Película chilena sobre los cafés con piernas llega a los cines",
-    "summary": "\"Antitropical\" , la nueva película de la directora chilena Camila José Donoso, anunció su fecha de estreno en cines tras su paso por el Festival de Cine de Valdivia. La cinta cuenta la historia de Deisi , una colombiana recién llegada a...",
-    "category": "Cultura",
-    "date": "2026-12-30T16:32:00.000Z",
-    "readTime": "2 min de lectura",
-    "views": 838,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230133200.jpg",
-    "imageCaption": "\"Antitropical\": Película chilena sobre los cafés con piernas llega a los cines",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/cine/antitropical-pelicula-chilena-sobre-los-cafes-con-piernas-llega-a-los/2026-12-30/133200.html",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "\"Antitropical\" , la nueva película de la directora chilena Camila José Donoso, anunció su fecha de estreno en cines tras su paso por el Festival de Cine de Valdivia. La cinta cuenta la historia de Deisi , una colombiana recién llegada a Santiago que conoce a Mishell , una mujer dominicana que le enseña y la recibe en un café con piernas . \"Allí hombres solitarios y deprimidos pagan por compañía y se enamoran con facilidad. A ellas les toca escucharlos e incluso ser sus psicólogas. Lejos del trópico, se sostienen entre sí e imaginan un futuro mejor para sus familias \", agrega la sinopsis. \"La investigación realizada por Camila José Donoso para desarrollar la película la llevó a observar otro aspecto de estos lugares: l a relación que se establece entre las trabajadoras y sus clientes . Lo que a primera vista parece una búsqueda de sensualidad o satisfacción sexual también puede convertirse en una instancia de conversación y compañía\", señaló la producción de la película en un comunicado. El guión del largometraje fue escrito por Alejandra Moffat (\"1976\") y Camila José Donoso (\"Casa Roshell\", \"Naomi Campbel\"), mientras que la producción está a cargo de Roberto Doveris (\"Las plantas\"). \"Antitropical\" tendrá su estreno en los cines chilenos el próximo 28 de enero ."
     ]
   }
 ];
