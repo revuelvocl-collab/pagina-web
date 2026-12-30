@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Meridiano — Portal de Noticias, Actualidad y Análisis</title>
+  <meta name="description" content="El Meridiano: portal de noticias independiente con cobertura en tiempo real sobre actualidad nacional, economía, tecnología, ciencia, cultura y deportes.">
+  <meta property="og:title" content="El Meridiano — Portal de Noticias">
+  <meta property="og:description" content="Periodismo riguroso, análisis y noticias de última hora.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23b91c1c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='38' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Newsreader (Editorial Serif) & Inter (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Barra superior de utilidad y última hora -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span id="current-date" class="utility-date">Miércoles, 30 de diciembre de 2026</span>
+        <span class="utility-divider" aria-hidden="true">|</span>
+        <span class="utility-edition">Edición Chile &amp; Mundo</span>
+      </div>
+      <div class="utility-right">
+        <button id="btn-saved-toggle" class="utility-btn" type="button" aria-label="Ver artículos guardados">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+          <span>Guardados (<span id="saved-count">0</span>)</span>
+        </button>
+        <button id="btn-theme-toggle" class="utility-btn" type="button" aria-label="Cambiar tema claro u oscuro">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-label">Modo oscuro</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabecera principal (Masthead) -->
+  <header class="site-header">
+    <div class="container masthead">
+      <div class="masthead-left">
+        <button id="btn-search-toggle" class="icon-btn" type="button" aria-label="Buscar noticias" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span class="btn-label-desktop">Buscar</span>
+        </button>
+      </div>
+
+      <a href="#portada" id="brand-logo" class="masthead-brand" aria-label="El Meridiano - Inicio">
+        <span class="brand-name">El Meridiano</span>
+        <span class="brand-tagline">Periodismo independiente · Edición Digital</span>
+      </a>
+
+      <div class="masthead-actions">
+        <button id="btn-publish-toggle" class="btn btn-secondary btn-sm" type="button">
+          + Publicar nota
+        </button>
+        <button id="btn-newsletter-open" class="btn btn-primary btn-sm" type="button">
+          Suscribirse
+        </button>
+      </div>
+    </div>
+
+    <!-- Barra de búsqueda desplegable -->
+    <div id="search-panel" class="search-panel" hidden>
+      <div class="container search-panel-inner">
+        <form id="search-form" class="search-form" role="search">
+          <label for="search-input" class="sr-only">Buscar noticias por título, tema o autor</label>
+          <input id="search-input" class="search-input" type="search" placeholder="Buscar noticias, temas, autores o etiquetas..." autocomplete="off">
+          <button id="btn-search-clear" class="btn btn-ghost btn-sm" type="button" hidden>Limpiar</button>
+          <button class="btn btn-primary btn-sm" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Navegación por secciones -->
+    <nav class="category-nav-wrapper" aria-label="Secciones de noticias">
+      <div class="container">
+        <ul id="category-nav" class="category-nav">
+          <li><button class="cat-link active" data-category="todas" type="button">Portada</button></li>
+          <li><button class="cat-link" data-category="Nacional" type="button">Nacional</button></li>
+          <li><button class="cat-link" data-category="Economía" type="button">Economía</button></li>
+          <li><button class="cat-link" data-category="Tecnología" type="button">Tecnología</button></li>
+          <li><button class="cat-link" data-category="Ciencia" type="button">Ciencia</button></li>
+          <li><button class="cat-link" data-category="Cultura" type="button">Cultura</button></li>
+          <li><button class="cat-link" data-category="Deportes" type="button">Deportes</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Cinta de Última Hora -->
+  <div class="breaking-bar" role="region" aria-label="Noticias de última hora">
+    <div class="container breaking-inner">
+      <span class="breaking-badge">Última hora</span>
+      <div class="breaking-ticker-viewport">
+        <div id="breaking-ticker" class="breaking-ticker">
+          <!-- Generado dinámicamente -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <main id="main-content" class="container main-layout">
+    <!-- Estado de filtros o búsqueda activa -->
+    <div id="filter-status" class="filter-status" hidden>
+      <p id="filter-status-text"></p>
+      <button id="btn-reset-filters" class="btn btn-ghost btn-sm" type="button">Volver a Portada</button>
+    </div>
+
+    <!-- Sección Hero (Portada destacada) -->
+    <section id="hero-section" class="hero-section" aria-label="Noticias principales">
+      <article id="hero-lead" class="hero-lead">
+        <!-- Generado dinámicamente -->
+      </article>
+
+      <aside class="hero-sidebar" aria-label="Lo más reciente y leído">
+        <div class="sidebar-header">
+          <h2 class="section-kicker">En desarrollo · Minuto a minuto</h2>
+        </div>
+        <div id="timeline-feed" class="timeline-feed">
+          <!-- Generado dinámicamente -->
+        </div>
+      </aside>
+    </section>
+
+    <!-- Barra de herramientas del listado -->
+    <section class="feed-controls" aria-label="Opciones de visualización">
+      <div class="feed-controls-left">
+        <h2 id="feed-heading" class="section-title">Todas las noticias</h2>
+        <span id="results-count" class="results-count"></span>
+      </div>
+      <div class="feed-controls-right">
+        <label for="sort-select" class="sort-label">Ordenar por:</label>
+        <select id="sort-select" class="sort-select">
+          <option value="recent">Más recientes</option>
+          <option value="popular">Más leídas</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Grilla principal de noticias + columna lateral -->
+    <div class="editorial-columns">
+      <section class="news-feed-column" aria-label="Listado de artículos">
+        <div id="news-grid" class="news-grid">
+          <!-- Tarjetas generadas dinámicamente -->
+        </div>
+        <div id="empty-state" class="empty-state" hidden>
+          <h3>No se encontraron noticias</h3>
+          <p>Intenta con otros términos de búsqueda o explora otra sección.</p>
+          <button id="btn-empty-reset" class="btn btn-primary" type="button">Ver todas las noticias</button>
+        </div>
+      </section>
+
+      <aside class="secondary-sidebar" aria-label="Lo más leído y boletín">
+        <div class="widget-card">
+          <h2 class="widget-title">Lo más leído hoy</h2>
+          <ol id="most-read-list" class="most-read-list">
+            <!-- Generado dinámicamente -->
+          </ol>
+        </div>
+
+        <div class="widget-card widget-newsletter">
+          <h2 class="widget-title">Resumen matinal</h2>
+          <p class="widget-desc">Recibe cada mañana las cinco claves informativas del día seleccionadas por nuestra redacción.</p>
+          <form id="sidebar-newsletter-form" class="inline-newsletter-form">
+            <label for="sidebar-email" class="sr-only">Correo electrónico</label>
+            <input id="sidebar-email" type="email" required placeholder="tu@correo.com">
+            <button class="btn btn-primary" type="submit">Suscribirme</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="brand-name footer-logo">El Meridiano</p>
+        <p class="footer-desc">Medio digital independiente dedicado a la cobertura rigurosa de la actualidad nacional, económica, científica y cultural.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Secciones</h3>
+        <ul>
+          <li><a href="#Nacional" data-footer-cat="Nacional">Nacional</a></li>
+          <li><a href="#Economía" data-footer-cat="Economía">Economía</a></li>
+          <li><a href="#Tecnología" data-footer-cat="Tecnología">Tecnología</a></li>
+          <li><a href="#Ciencia" data-footer-cat="Ciencia">Ciencia</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Redacción</h3>
+        <ul>
+          <li><a href="#Cultura" data-footer-cat="Cultura">Cultura</a></li>
+          <li><a href="#Deportes" data-footer-cat="Deportes">Deportes</a></li>
+          <li><button id="footer-publish-btn" class="link-btn" type="button">Publicar artículo</button></li>
+          <li><button id="footer-newsletter-btn" class="link-btn" type="button">Boletín diario</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 El Meridiano. Todos los derechos reservados.</p>
+      <p>Portal web interactivo construido con HTML5, CSS3 y JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de lectura de artículo completo -->
+  <div id="article-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-article-title" hidden>
+    <div class="modal-dialog modal-article">
+      <div class="modal-sticky-bar">
+        <span id="modal-article-cat" class="badge"></span>
+        <div class="modal-bar-actions">
+          <button id="modal-bookmark-btn" class="btn btn-ghost btn-sm" type="button">Guardar</button>
+          <button id="modal-share-btn" class="btn btn-ghost btn-sm" type="button">Compartir</button>
+          <button id="modal-close-btn" class="icon-close-btn" type="button" aria-label="Cerrar artículo">&times;</button>
+        </div>
+      </div>
+
+      <article class="modal-article-body">
+        <header class="article-header">
+          <h2 id="modal-article-title" class="article-title"></h2>
+          <p id="modal-article-summary" class="article-deck"></p>
+          <div class="article-meta">
+            <span id="modal-article-author" class="meta-author"></span>
+            <span aria-hidden="true">·</span>
+            <time id="modal-article-date"></time>
+            <span aria-hidden="true">·</span>
+            <span id="modal-article-readtime"></span>
+          </div>
+        </header>
+
+        <figure class="article-figure">
+          <img id="modal-article-img" src="" alt="">
+          <figcaption id="modal-article-caption"></figcaption>
+        </figure>
+
+        <div id="modal-article-content" class="article-prose">
+          <!-- Párrafos generados dinámicamente -->
+        </div>
+
+        <div id="modal-article-tags" class="article-tags"></div>
+
+        <!-- Sección de comentarios -->
+        <section class="comments-section" aria-label="Comentarios de lectores">
+          <h3 class="comments-title">Comentarios (<span id="comments-count">0</span>)</h3>
+          <form id="comment-form" class="comment-form">
+            <div class="form-row">
+              <label for="comment-author" class="sr-only">Tu nombre</label>
+              <input id="comment-author" type="text" required placeholder="Tu nombre" maxlength="50">
+            </div>
+            <div class="form-row">
+              <label for="comment-text" class="sr-only">Escribe un comentario</label>
+              <textarea id="comment-text" rows="3" required placeholder="Comparte tu opinión con respeto..." maxlength="500"></textarea>
+            </div>
+            <button class="btn btn-primary btn-sm" type="submit">Publicar comentario</button>
+          </form>
+          <ul id="comments-list" class="comments-list">
+            <!-- Comentarios dinámicos -->
+          </ul>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <!-- Panel lateral de artículos guardados -->
+  <aside id="saved-drawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="saved-drawer-title" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 id="saved-drawer-title">Artículos guardados</h2>
+        <button id="saved-close-btn" class="icon-close-btn" type="button" aria-label="Cerrar panel de guardados">&times;</button>
+      </div>
+      <div id="saved-list" class="drawer-body">
+        <!-- Lista de guardados -->
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal para publicar nueva noticia (Redacción) -->
+  <div id="publish-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="publish-modal-title" hidden>
+    <div class="modal-dialog modal-form">
+      <div class="modal-sticky-bar">
+        <h2 id="publish-modal-title" class="modal-form-title">Redacción: Publicar nueva noticia</h2>
+        <button id="publish-close-btn" class="icon-close-btn" type="button" aria-label="Cerrar formulario">&times;</button>
+      </div>
+      <form id="publish-form" class="editorial-form">
+        <div class="form-group">
+          <label for="pub-title">Titular</label>
+          <input id="pub-title" type="text" required placeholder="Ej: Nuevo observatorio astronómico inicia operaciones en el norte" maxlength="140">
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="pub-category">Sección</label>
+            <select id="pub-category" required>
+              <option value="Nacional">Nacional</option>
+              <option value="Economía">Economía</option>
+              <option value="Tecnología">Tecnología</option>
+              <option value="Ciencia">Ciencia</option>
+              <option value="Cultura">Cultura</option>
+              <option value="Deportes">Deportes</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pub-author">Autor / Periodista</label>
+            <input id="pub-author" type="text" required placeholder="Ej: Camila Rojas" maxlength="60">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="pub-image">Fotografía de portada</label>
+          <select id="pub-image" required>
+            <option value="assets/images/hero-city.jpg">Ciudad y arquitectura moderna</option>
+            <option value="assets/images/economy-andes.jpg">Economía y energía solar</option>
+            <option value="assets/images/tech-lab.jpg">Laboratorio de tecnología y robótica</option>
+            <option value="assets/images/science-atacama.jpg">Observatorio astronómico en Atacama</option>
+            <option value="assets/images/culture-museum.jpg">Museo y arte contemporáneo</option>
+            <option value="assets/images/sports-stadium.jpg">Estadio y deportes</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="pub-summary">Bajada / Resumen</label>
+          <textarea id="pub-summary" rows="2" required placeholder="Breve síntesis informativa que aparecerá en la portada..." maxlength="260"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="pub-content">Cuerpo de la noticia</label>
+          <textarea id="pub-content" rows="5" required placeholder="Redacta el desarrollo completo de la noticia. Separa los párrafos con una línea en blanco."></textarea>
+        </div>
+        <div class="form-actions">
+          <button id="publish-cancel-btn" class="btn btn-ghost" type="button">Cancelar</button>
+          <button class="btn btn-primary" type="submit">Publicar en portada</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal de suscripción al boletín -->
+  <div id="newsletter-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="newsletter-modal-title" hidden>
+    <div class="modal-dialog modal-form modal-sm">
+      <div class="modal-sticky-bar">
+        <h2 id="newsletter-modal-title" class="modal-form-title">Suscríbete a El Meridiano</h2>
+        <button id="newsletter-close-btn" class="icon-close-btn" type="button" aria-label="Cerrar suscripción">&times;</button>
+      </div>
+      <form id="modal-newsletter-form" class="editorial-form">
+        <p class="form-intro">Recibe alertas de última hora y nuestro resumen editorial cada mañana sin costo.</p>
+        <div class="form-group">
+          <label for="sub-name">Nombre</label>
+          <input id="sub-name" type="text" required placeholder="Tu nombre">
+        </div>
+        <div class="form-group">
+          <label for="sub-email">Correo electrónico</label>
+          <input id="sub-email" type="email" required placeholder="nombre@ejemplo.com">
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary full-width" type="submit">Confirmar suscripción</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notificación Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
