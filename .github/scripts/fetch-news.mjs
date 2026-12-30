@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
+import crypto from 'node:crypto';
 
 const FALLBACK_IMAGES = {
   Nacional: 'assets/images/hero-city.jpg',
@@ -83,8 +84,9 @@ function parseRssItems(xml, feed) {
       if (atomLink) link = atomLink[1];
     }
 
-    const rawDesc = extractTag(block, 'description') || extractTag(block, 'summary') || extractTag(block, 'content:encoded') || '';
-    let summary = stripHtml(rawDesc);
+    const rawDesc = extractTag(block, 'content:encoded') || extractTag(block, 'description') || extractTag(block, 'summary') || '';
+    const fullText = stripHtml(rawDesc);
+    let summary = fullText;
     if (summary.length > 240) {
       summary = `${summary.slice(0, 237).trim()}...`;
     }
@@ -100,24 +102,26 @@ function parseRssItems(xml, feed) {
     const extractedImg = extractImage(block, rawDesc);
     const image = extractedImg || FALLBACK_IMAGES[category] || FALLBACK_IMAGES.Nacional;
 
+    const uid = crypto.createHash('sha1').update(link || title).digest('hex').slice(0, 12);
+    const contentParagraphs = fullText && fullText.length > 20
+      ? [fullText]
+      : [summary];
+
     items.push({
-      id: `rss-${Buffer.from(link || title).toString('base64url').slice(0, 14)}`,
+      id: `rss-${uid}`,
       title,
       summary,
       category,
       author: feed.name,
       date: isoDate,
-      readTime: '2 min de lectura',
+      readTime: `${Math.max(1, Math.ceil((fullText || summary).split(/\s+/).length / 180))} min de lectura`,
       views: Math.floor(Math.random() * 900) + 120,
       featured: false,
       image,
       imageCaption: `Fuente: ${feed.name}`,
       sourceUrl: link,
       tags: [category, feed.name],
-      content: [
-        summary,
-        `Cobertura informativa recopilada desde ${feed.name}.`
-      ]
+      content: contentParagraphs
     });
   }
   return items;
