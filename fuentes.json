@@ -14,22 +14,40 @@
       "limit": 10
     },
     {
-      "name": "BBC Mundo",
-      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-      "category": "Nacional",
-      "limit": 8
-    },
-    {
-      "name": "Xataka",
-      "url": "https://www.xataka.com/feedburner.xml",
-      "category": "Tecnología",
-      "limit": 6
-    },
-    {
       "name": "Google News Chile",
       "url": "https://news.google.com/rss?hl=es-419&gl=CL&ceid=CL:es-419",
       "category": "Nacional",
       "limit": 8
+    },
+    {
+      "name": "Economía Chile",
+      "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=CL&ceid=CL:es-419",
+      "category": "Economía",
+      "limit": 6
+    },
+    {
+      "name": "Tecnología Chile",
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=CL&ceid=CL:es-419",
+      "category": "Tecnología",
+      "limit": 6
+    },
+    {
+      "name": "Ciencia Chile",
+      "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=es-419&gl=CL&ceid=CL:es-419",
+      "category": "Ciencia",
+      "limit": 6
+    },
+    {
+      "name": "Cultura Chile",
+      "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=CL&ceid=CL:es-419",
+      "category": "Cultura",
+      "limit": 6
+    },
+    {
+      "name": "Deportes Chile",
+      "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=CL&ceid=CL:es-419",
+      "category": "Deportes",
+      "limit": 6
     }
   ],
   "enlaces": []

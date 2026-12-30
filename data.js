@@ -11,7 +11,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:20:57.000Z",
     "readTime": "2 min de lectura",
-    "views": 339,
+    "views": 230,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -22,7 +22,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Cobertura informativa publicada originalmente por Cooperativa.",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -33,7 +33,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:16:27.000Z",
     "readTime": "2 min de lectura",
-    "views": 784,
+    "views": 543,
     "featured": true,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131627.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -44,7 +44,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Los presidentes de Estados Unidos, Donald Trump ; y Rusia, Vladímir Putin , conversaron por teléfono este 30 de diciembre, y abordaron la situación en Ucrania y Cuba , al tiempo que compartieron saludos por las fiestas de Navidad y Año N...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -55,7 +55,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:12:01.000Z",
     "readTime": "2 min de lectura",
-    "views": 568,
+    "views": 988,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131201.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -66,7 +66,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "La obra documental \"El juicio Pelicot\" , la cual aborda el conocido caso de la francesa Gisele Pelicot, será emitido en televisión abierta en el mes de enero. El montaje calificado como \"obra documental\" fue creado por Milo Rau y Servane...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -77,7 +77,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:05:14.000Z",
     "readTime": "2 min de lectura",
-    "views": 618,
+    "views": 342,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130514.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -88,7 +88,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad Católica concretó este miércoles el fichaje del lateral derecho Francisco Salinas , quien llega procedente de Coquimbo Unido en calidad de préstamo por toda la temporad...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -99,7 +99,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:03:29.000Z",
     "readTime": "2 min de lectura",
-    "views": 562,
+    "views": 491,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130329.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -110,7 +110,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la Presidencia en un comunicado que precisó que el...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -121,7 +121,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:02:57.000Z",
     "readTime": "2 min de lectura",
-    "views": 978,
+    "views": 306,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130257.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -132,29 +132,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "El avance de las inundaciones provocadas por las intensas lluvias asociadas al fenómeno climático de El Niño mantiene aisladas a varias poblaciones de Argentina , donde más de 20.000 personas han debido abandonar sus hogares en seis prov...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Si asaltas la nevera de madrugada y te saltas el desayuno, la ciencia tiene malas noticias para tu hígado",
-    "summary": "Asaltar la nevera a medianoche, picar algo frente al televisor cuando ya debería estar todo recogido o comer cualquier cosa de madrugada antes de volver a la cama son escenas bastante habituales en el día a día. Durante años, la medicina...",
-    "category": "Ciencia",
-    "author": "Xataka",
-    "date": "2026-12-30T16:00:53.000Z",
-    "readTime": "2 min de lectura",
-    "views": 190,
-    "featured": false,
-    "image": "https://i.blogs.es/9d7358/comer-nevera/1024_2000.jpeg",
-    "imageCaption": "Fuente: Xataka",
-    "sourceUrl": "https://www.xataka.com/medicina-y-salud/asaltas-nevera-madrugada-te-saltas-desayuno-ciencia-tiene-malas-noticias-para-tu-higado",
-    "tags": [
-      "Ciencia",
-      "Xataka"
-    ],
-    "content": [
-      "Asaltar la nevera a medianoche, picar algo frente al televisor cuando ya debería estar todo recogido o comer cualquier cosa de madrugada antes de volver a la cama son escenas bastante habituales en el día a día. Durante años, la medicina...",
-      "Nota recopilada automáticamente desde Xataka. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -165,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T15:57:15.000Z",
     "readTime": "2 min de lectura",
-    "views": 643,
+    "views": 254,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230125715.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -176,7 +154,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo , actual campeón de la Liga de Primera, ya tiene rival y agenda para el torneo amistoso Serie Río de La Plata , evento que congrega a diversos clubes del continente y en...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -187,7 +165,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T15:54:20.000Z",
     "readTime": "2 min de lectura",
-    "views": 1009,
+    "views": 445,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230125420.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -198,7 +176,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal sumó este miércoles al defensor Pedro Navarro como nuevo integrante de su plantel para la temporada 2027, mediante una publicación en sus redes sociales. El futbolista de...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -209,7 +187,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T15:39:24.000Z",
     "readTime": "2 min de lectura",
-    "views": 961,
+    "views": 977,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230123924.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -220,7 +198,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "La diputada Francisca Bello (FA) se encuentra nuevamente hospitalizada en un recinto asistencial de San Felipe, en la Región de Valparaíso. La situación fue informada por el equipo de la parlamentaria, que detalló que no \"entregarán deta...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
@@ -231,7 +209,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T15:29:49.000Z",
     "readTime": "2 min de lectura",
-    "views": 490,
+    "views": 332,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230122949.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -242,371 +220,359 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Ñublense informó este miércoles que la FIFA levantó definitivamente la prohibición de inscribir nuevos jugadores que pesaba sobre la institución desde el pasado 30 de noviembre, qu...",
-      "Nota recopilada automáticamente desde Cooperativa. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Cooperativa."
     ]
   },
   {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
-    "summary": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día del cierre, y la...",
-    "category": "Tecnología",
-    "author": "Xataka",
-    "date": "2026-12-30T15:13:48.000Z",
-    "readTime": "2 min de lectura",
-    "views": 255,
-    "featured": false,
-    "image": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg",
-    "imageCaption": "Fuente: Xataka",
-    "sourceUrl": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
-    "tags": [
-      "Tecnología",
-      "Xataka"
-    ],
-    "content": [
-      "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día del cierre, y la...",
-      "Nota recopilada automáticamente desde Xataka. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "La FCC modifica las normas de Starmind para complacer a SpaceX y desoye las protestas por riesgo ambiental",
-    "summary": "Hace poco más de un mes que SpaceX recibió luz verde de la Comisión Federal de Comunicaciones (FCC) de Estados Unidos para desplegar su constelación Starmind y ya está pidiendo algunas modificaciones. Las condiciones de la autorización i...",
-    "category": "Tecnología",
-    "author": "Xataka",
-    "date": "2026-12-30T15:00:49.000Z",
-    "readTime": "2 min de lectura",
-    "views": 385,
-    "featured": false,
-    "image": "https://i.blogs.es/9f8651/satelites-spacex/1024_2000.jpeg",
-    "imageCaption": "Fuente: Xataka",
-    "sourceUrl": "https://www.xataka.com/espacio/fcc-modifica-normas-starmind-para-complacer-a-spacex-desoye-protestas-riesgo-ambiental",
-    "tags": [
-      "Tecnología",
-      "Xataka"
-    ],
-    "content": [
-      "Hace poco más de un mes que SpaceX recibió luz verde de la Comisión Federal de Comunicaciones (FCC) de Estados Unidos para desplegar su constelación Starmind y ya está pidiendo algunas modificaciones. Las condiciones de la autorización i...",
-      "Nota recopilada automáticamente desde Xataka. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "España ya compite con China y Alemania: es el cuarto mayor exportador de aerogeneradores del mundo",
-    "summary": "Nuestro país se ha convertido en una potencia industrial capaz de fabricar y exportar tecnología puntera al resto del mundo. Tanto es así que hemos acabado siendo el cuarto proveedor global de aerogeneradores, solo superados por China ,...",
-    "category": "Tecnología",
-    "author": "Xataka",
-    "date": "2026-12-30T13:30:49.000Z",
-    "readTime": "2 min de lectura",
-    "views": 446,
-    "featured": false,
-    "image": "https://i.blogs.es/cb444f/john-cameron-2f0x4cdjseo-unsplash/1024_2000.jpeg",
-    "imageCaption": "Fuente: Xataka",
-    "sourceUrl": "https://www.xataka.com/energia/espana-compite-china-alemania-cuarto-mayor-exportador-aerogeneradores-mundo",
-    "tags": [
-      "Tecnología",
-      "Xataka"
-    ],
-    "content": [
-      "Nuestro país se ha convertido en una potencia industrial capaz de fabricar y exportar tecnología puntera al resto del mundo. Tanto es así que hemos acabado siendo el cuarto proveedor global de aerogeneradores, solo superados por China ,...",
-      "Nota recopilada automáticamente desde Xataka. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
-    "summary": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
-    "category": "Nacional",
-    "author": "BBC Mundo",
-    "date": "2026-12-30T13:26:31.000Z",
-    "readTime": "2 min de lectura",
-    "views": 613,
-    "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d10e/live/58dfb2a0-0440-11f2-867a-3f6d23f2a099.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "Nacional",
-      "BBC Mundo"
-    ],
-    "content": [
-      "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "La NASA ha tenido que salir al espacio tres veces en plena Navidad para arreglar la refrigeración de la EEI. Por suerte, todo se ha solucionado por completo",
-    "summary": "Ya lo avisábamos . La NASA necesitaría poner a dos astronautas de la Estación Espacial Internacional (EEI) a trabajar en el exterior en plena Navidad si querían arreglar el problema en el sistema de refrigeración que les había obligado a...",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
+    "summary": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile",
     "category": "Ciencia",
-    "author": "Xataka",
-    "date": "2026-12-30T13:00:54.000Z",
+    "author": "Ciencia Chile",
+    "date": "2026-12-30T15:00:43.000Z",
     "readTime": "2 min de lectura",
-    "views": 517,
+    "views": 410,
     "featured": false,
-    "image": "https://i.blogs.es/bd3cae/caminata-espacial-anil-menon/1024_2000.jpeg",
-    "imageCaption": "Fuente: Xataka",
-    "sourceUrl": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
+    "image": "assets/images/science-atacama.jpg",
+    "imageCaption": "Fuente: Ciencia Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVVIyX09zQ0F2NF9zNDNMZDUyMGJzR0VlMWVyMFhpY0FQUmVtd2VBb256SWgxRHpuR1pEOHdqSUtndk9faUxqSTV0a19TWUVTU1ZpM00wVDc4bW9zYndGaVk1YTh5WnJFa1pBdUxiZkhHZ3hXbEpQUlY1eXlFbmxra2M4NG5FeUVfRzJuM2pHT2JIUnJ6YjZOX0pkVUE5ZGcwYTQtMmNjamhzWlhmUXdzeEVwRk56cENIdXZCaEotOThPZzdQTjg4QU5pS3hXOWhCaE9jcXF2enhlSGdTVU1nb3p0NVdGVzBrdGtjNk15cDVnZWlCNFRSSV93elVpSUg3a0cwTDlPQk8?oc=5",
     "tags": [
       "Ciencia",
-      "Xataka"
+      "Ciencia Chile"
     ],
     "content": [
-      "Ya lo avisábamos . La NASA necesitaría poner a dos astronautas de la Estación Espacial Internacional (EEI) a trabajar en el exterior en plena Navidad si querían arreglar el problema en el sistema de refrigeración que les había obligado a...",
-      "Nota recopilada automáticamente desde Xataka. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile",
+      "Cobertura informativa recopilada desde Ciencia Chile."
     ]
   },
   {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-    "summary": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-    "category": "Nacional",
-    "author": "BBC Mundo",
-    "date": "2026-12-30T12:14:47.000Z",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" - BioBioChile",
+    "summary": "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" BioBioChile",
+    "category": "Ciencia",
+    "author": "Ciencia Chile",
+    "date": "2026-12-30T13:43:02.000Z",
     "readTime": "2 min de lectura",
-    "views": 197,
+    "views": 876,
     "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f703/live/91e57f40-0453-11f2-b858-7d969661e661.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+    "image": "assets/images/science-atacama.jpg",
+    "imageCaption": "Fuente: Ciencia Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSE5VVlZrUUpWT2ZmMnhDMHRVN0ZwRXk0N1hTMTgxWnBlTDVDWVI5d0dsWDhxb2ZEdWlCdWtzT3Q0MUE2QkE5SFJLUlVFdjFWNC02ZDl4NUZVZFRzVmhMUUVGcDViWWJZZGJrVWJDX0xTZUhraXF0SkVsQ0oxaUh3M2IwbGw1SDVEXzZCX1NobFdWMHBrTzNERUdHQ01ZaWVEMFRaMS1HMVpPTFZGR1dNVmdKMVJHY0l5aUJEcVBkWGd3RHNXZ1k4aDVZQ1loM1N6WEtjVm1xNEw4VFNDeW1NcS1mdlRfbWVyZ1VNMXJlTkd6dUU?oc=5",
     "tags": [
-      "Nacional",
-      "BBC Mundo"
+      "Ciencia",
+      "Ciencia Chile"
     ],
     "content": [
-      "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Observan un aterrador comportamiento del hongo zombi que inspiró \"The Last Of Us\" BioBioChile",
+      "Cobertura informativa recopilada desde Ciencia Chile."
     ]
   },
   {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Unos científicos querían entender el ronroneo de los gatos, así que lo han convertido en matemáticas",
-    "summary": "El ronroneo de los gatos es un sonido tan relajante como enigmático . Normalmente, los felinos lo emiten como respuesta a un estímulo agradable , como una caricia, o incómodo, como algo que les genera dolor, pero cuando este termina tard...",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
+    "summary": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile",
     "category": "Tecnología",
-    "author": "Xataka",
-    "date": "2026-12-30T12:00:51.000Z",
+    "author": "Tecnología Chile",
+    "date": "2026-12-30T12:29:02.000Z",
+    "readTime": "2 min de lectura",
+    "views": 488,
+    "featured": false,
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdk8zc21hYzZkNnVqN2d5b0lNNDdMU0UyVlZFMU5weExNeXN3cHJFMUdKOHhiTmgtSzNrQ290dTlBZkljZUNiQ3NCc2hTd1hYZ0RuYmJhcng3YnlQeXVEdzhvZDhIN0ZqbmVJa09aLVctaHhnTVI1Tl9EU3BGU2dVdG1DRkJkNlJFMTY3VW80SFpPSkM2MktET2owWk42dV9iU0l3TGJZcUNCUXdGeEFMODRqUWw2aVdsNWloYjlBRUJFb2xGRlF0blBETzAzcmpiWENuNG1QN3FMeWdZSWRSMzk4QTBWQjBRSzhQYXdpdE4wbU1tem5qNTVPWFpFNV9vRkE?oc=5",
+    "tags": [
+      "Tecnología",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile",
+      "Cobertura informativa recopilada desde Tecnología Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
+    "summary": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile",
+    "category": "Ciencia",
+    "author": "Ciencia Chile",
+    "date": "2026-12-30T12:27:29.000Z",
     "readTime": "2 min de lectura",
     "views": 281,
     "featured": false,
-    "image": "https://i.blogs.es/221dd6/maullido-gatos/1024_2000.jpeg",
-    "imageCaption": "Fuente: Xataka",
-    "sourceUrl": "https://www.xataka.com/magnet/unos-cientificos-querian-entender-ronroneo-gatos-asi-que-han-convertido-matematicas",
+    "image": "assets/images/science-atacama.jpg",
+    "imageCaption": "Fuente: Ciencia Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnhiZGRzY1M0TFVReUljUDREYXpzS3JES3VEMFc2VVFxRVlFWGM5QlFadU1Pa1N3Mzdnci1iN1VqZXJPWVAxdGdkZkw0OHlPb29SWHp5ZG1lTWJOeFRSX1ZnbnVFdWVIcC1Pd2tVaDZoY3U4bnIzcWw5X1l2aVRVRVl4aFhHbnF6RXM3LVowNVNpT2VoaFRCY0JuYk1vSzkwdGxSVTRmeGZnNEFuS2EwLUxHeFpJV2RmZ2VqNUxqSUNwaWtEX21BQzRhYTB3VUNFRG1XZE56MmVGTUJwNE1sVTN4SlprTmxpS0ZveWRGZVJVLU1saGR2a2tQdThBQlFxaFR1X0pBNkc?oc=5",
     "tags": [
-      "Tecnología",
-      "Xataka"
+      "Ciencia",
+      "Ciencia Chile"
     ],
     "content": [
-      "El ronroneo de los gatos es un sonido tan relajante como enigmático . Normalmente, los felinos lo emiten como respuesta a un estímulo agradable , como una caricia, o incómodo, como algo que les genera dolor, pero cuando este termina tard...",
-      "Nota recopilada automáticamente desde Xataka. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile",
+      "Cobertura informativa recopilada desde Ciencia Chile."
     ]
   },
   {
-    "id": "art-1",
-    "title": "Plan maestro de infraestructura verde transformará seis ejes urbanos en 2027",
-    "summary": "El proyecto contempla corredores peatonales arbolados, transporte eléctrico integrado y recuperación de espacios públicos en zonas de alta densidad.",
-    "category": "Nacional",
-    "author": "Valentina Morales",
-    "date": "2026-12-30T11:30:00",
-    "timeLabel": "Hace 1 hora",
-    "readTime": "5 min de lectura",
-    "views": 4820,
-    "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Vista panorámica de los nuevos corredores urbanos y áreas verdes proyectadas.",
-    "tags": [
-      "Urbanismo",
-      "Sustentabilidad",
-      "Transporte",
-      "Ciudades"
-    ],
-    "content": [
-      "Las autoridades de planificación urbana presentaron esta mañana el detalle técnico del nuevo plan de infraestructura verde, una iniciativa que intervendrá más de 42 kilómetros de avenidas principales durante los próximos dieciocho meses.",
-      "El diseño busca reducir las islas de calor urbano hasta en 3,5 grados durante los meses de verano mediante la plantación de especies nativas de bajo consumo hídrico y la ampliación de veredas con pavimentos permeables.",
-      "Además, el proyecto incorpora pistas exclusivas para buses eléctricos de alta capacidad y una red continua de ciclovías conectadas con estaciones intermodales, priorizando la seguridad vial en cruces de alto flujo.",
-      "Especialistas en arquitectura sustentable destacaron que la participación vecinal en las etapas tempranas permitirá adaptar cada tramo a las necesidades comerciales y residenciales de cada barrio."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
-    "summary": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto.",
-    "category": "Cultura",
-    "author": "BBC Mundo",
-    "date": "2026-12-30T11:23:58.000Z",
-    "readTime": "2 min de lectura",
-    "views": 759,
-    "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5746/live/61784aa0-0443-11f2-b2f2-99ab563de293.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "Cultura",
-      "BBC Mundo"
-    ],
-    "content": [
-      "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto.",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
-    "summary": "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
-    "category": "Nacional",
-    "author": "BBC Mundo",
-    "date": "2026-12-30T10:38:40.000Z",
-    "readTime": "2 min de lectura",
-    "views": 754,
-    "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1e36/live/1ec46410-043d-11f2-867a-3f6d23f2a099.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "Nacional",
-      "BBC Mundo"
-    ],
-    "content": [
-      "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "art-2",
-    "title": "Energía solar andina impulsa nuevo récord de exportación eléctrica regional",
-    "summary": "Las plantas fotovoltaicas de alta eficiencia superaron las proyecciones anuales y consolidan la transición hacia una matriz limpia.",
-    "category": "Economía",
-    "author": "Rodrigo Fuentes",
-    "date": "2026-12-30T10:15:00",
-    "timeLabel": "Hace 2 horas",
-    "readTime": "4 min de lectura",
-    "views": 3910,
-    "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Parques fotovoltaicos instalados en la precordillera abastecen a centros urbanos e industriales.",
-    "tags": [
-      "Energía",
-      "Mercados",
-      "Renovables",
-      "Inversión"
-    ],
-    "content": [
-      "El sector energético cerró el último trimestre con cifras históricas gracias a la entrada en operación de tres nuevos parques solares equipados con sistemas de almacenamiento en baterías de larga duración.",
-      "Según el informe del coordinador eléctrico, la generación renovable cubrió más del 68 % de la demanda diurna, reduciendo los costos marginales del sistema y estabilizando las tarifas para pequeñas y medianas industrias.",
-      "Analistas financieros señalan que la certidumbre regulatoria y la mejora en las líneas de transmisión han atraído capital institucional enfocado en proyectos de hidrógeno verde y descarbonización."
-    ]
-  },
-  {
-    "id": "art-3",
-    "title": "Laboratorio local desarrolla brazos robóticos de precisión para cirugía asistida",
-    "summary": "El prototipo combina sensores hápticos e inteligencia artificial para asistir intervenciones mínimamente invasivas con menor tiempo de recuperación.",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA - BioBioChile",
+    "summary": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA BioBioChile",
     "category": "Tecnología",
-    "author": "Camila Sepúlveda",
-    "date": "2026-12-30T09:05:00",
-    "timeLabel": "Hace 3 horas",
-    "readTime": "6 min de lectura",
-    "views": 4250,
+    "author": "Tecnología Chile",
+    "date": "2026-12-30T11:07:19.000Z",
+    "readTime": "2 min de lectura",
+    "views": 556,
     "featured": false,
     "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Ingenieros calibrando actuadores robóticos durante las pruebas de laboratorio.",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOXV6cjVYSDhyV2pfTjlmLXRYd0tvSlZFTFBNZkhZSzgyT1pUeXQwaGp3Nm9qdUZIU2IwS2xzMnlsbzBXTWRIalhscUZjNXcwbC0zWWZ1MmRjRkttQ0tEbWs3WmJEWHZWZldjTklDbzJNVnkxWlVBTVpoaGVia3RSVDN5T0tqM3NPR3ViNVJDMFREOWFCT2dvM3IxaEF4MG1lUEhoOXJfM3pKNXcxOWFnQ2t5VzM4dnROcjN5V1ZYdGZ5VFhTYmlhWTRyc2FNTjBHbl9YcVA2TjhsQ1BNcS0weVJZM2tha0xlN05GZGI2ckp1a05iaWV0Uno5TW45RndKNWxWUC02M3hRZHhzR3Y4?oc=5",
     "tags": [
-      "Robótica",
-      "Salud",
-      "Innovación",
-      "Inteligencia Artificial"
+      "Tecnología",
+      "Tecnología Chile"
     ],
     "content": [
-      "Un equipo multidisciplinario de ingenieros mecánicos y especialistas en visión computacional presentó la tercera generación de su asistente robótico quirúrgico, diseñado íntegramente en centros de investigación locales.",
-      "A diferencia de los sistemas importados de alto costo, la nueva plataforma utiliza componentes modulares y algoritmos de compensación en tiempo real que filtran microtemblores con precisión submilimétrica.",
-      "Las pruebas preclínicas comenzarán en marzo en colaboración con hospitales universitarios, con el objetivo de democratizar procedimientos complejos en regiones fuera de la capital."
+      "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA BioBioChile",
+      "Cobertura informativa recopilada desde Tecnología Chile."
     ]
   },
   {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
-    "summary": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.",
-    "category": "Nacional",
-    "author": "BBC Mundo",
-    "date": "2026-12-30T04:58:22.000Z",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
+    "summary": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile",
+    "category": "Tecnología",
+    "author": "Tecnología Chile",
+    "date": "2026-12-30T10:57:51.000Z",
     "readTime": "2 min de lectura",
-    "views": 880,
+    "views": 358,
     "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a2/live/e06c2d60-03b0-11f2-83aa-1be806eb3ef7.png",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaUpQVHJZTDJXc3pWdUhyUko1UHVnMTBTSVVJakFzRHFhWEI2cWtrcUNWakZRZ3FOT2c3cEg5TmdPMnUxWEpkN3pETEltZWUyaWd4elVtcXh0QU13MnE4MHVjcWdaei1uSk95cVg3VXpxR095WVR0VjBPOGNVLTA1dk9nMThNOFhLcnctc1FnamVSZ3h2TGlsUDZLY3NEY19TWWJuNzZILXBBM0NJOF9JOUc0WGxzVkpHR2pHN3VyN1ZFRFVoVTVibTFZc2NzUldmTDYtcXJrNlhaMnk5aVFqd3lqSHVBZ3NKRkNqWHVlRUlBVGl1ZmdIRnFxQmozcF9fS3dmTFFMMlpoMUhfeFE?oc=5",
     "tags": [
-      "Nacional",
-      "BBC Mundo"
+      "Tecnología",
+      "Tecnología Chile"
     ],
     "content": [
-      "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile",
+      "Cobertura informativa recopilada desde Tecnología Chile."
     ]
   },
   {
-    "id": "art-6",
-    "title": "Clásico nocturno define al líder del torneo tras vibrante empate en el estadio",
-    "summary": "Más de cuarenta mil espectadores presenciaron un encuentro de alta intensidad táctica que se resolvió en los minutos finales.",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente - Mega.cl",
+    "summary": "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente Mega.cl Así se grabó el impactante accidente automovilístico de Gaspar en Prohibida Obsesión Mega.cl Tras grave accidente: Pablo no da tregua y deja a Gaspar contra...",
+    "category": "Cultura",
+    "author": "Cultura Chile",
+    "date": "2026-12-30T01:54:00.000Z",
+    "readTime": "2 min de lectura",
+    "views": 247,
+    "featured": false,
+    "image": "assets/images/culture-museum.jpg",
+    "imageCaption": "Fuente: Cultura Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlR5eUpnVTBNQmctNTZTWUoxY3NQWDRSbTJtTjVNQUk5NWtZS2pINXVheF9xaHR3V0IzcGdSZDZDWGNabVRTYnEyamh0ZVoySm5HUEFBaUJhTnB5SmFFemxZOWJGQjVQT2gtRXZHMXBDOXIzXzRuUFBiR2s3SHRsM3F3N0hzLTJwZlpsU2V2cko1aWxJX3Rmay1BbGFsSlVzd3pzSDNQakdMdlRoQXQyejlJVFF6eEMwX01mWHFWcWhDN2vSAcgBQVVfeXFMTUdmQldxUHlERDdVa3BmREFzRmdsdkR3Y0NYMk1VeHZfOV9kQVdsNmVoQ0pNaVJmOGpkS1l4V1ZBNllyc1U5ZWxXQVgyZklQWDdhZW56ZHprc0UyZ3U3c2N2TVhPRjljNTZWY0ZfbXVja0dobmdsQmc4UlJKSDEwVGhoenhKeUpoeURPRFJUWWdQOU92cDloYVlmdGhGTXN0OWh0MlpXdU9OUG0wUUVPNllTOWVVLUhfQ01jWGlvbG16c1hSdzQxT0E?oc=5",
+    "tags": [
+      "Cultura",
+      "Cultura Chile"
+    ],
+    "content": [
+      "Prohibida Obsesión - Capítulo 44: La teoría de Gaspar sobre su accidente Mega.cl Así se grabó el impactante accidente automovilístico de Gaspar en Prohibida Obsesión Mega.cl Tras grave accidente: Pablo no da tregua y deja a Gaspar contra...",
+      "Cobertura informativa recopilada desde Cultura Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol - Cooperativa",
+    "summary": "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de...",
     "category": "Deportes",
-    "author": "Diego Arancibia",
-    "date": "2026-12-29T22:50:00",
-    "timeLabel": "Anoche",
-    "readTime": "3 min de lectura",
-    "views": 5190,
+    "author": "Deportes Chile",
+    "date": "2026-12-30T01:24:00.000Z",
+    "readTime": "2 min de lectura",
+    "views": 685,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
-    "imageCaption": "El estadio lució un lleno total bajo las luminarias en la jornada decisiva.",
-    "tags": [
-      "Fútbol",
-      "Torneo Nacional",
-      "Estadios"
-    ],
-    "content": [
-      "En una noche marcada por el ritmo frenético y las transiciones rápidas, ambos elencos repartieron puntos en un empate 2-2 que mantiene abierta la lucha por el campeonato.",
-      "El conjunto visitante abrió el marcador tras una jugada colectiva por la banda izquierda, pero el cuadro local reaccionó en el complemento mediante presión alta y pelota detenida.",
-      "Con este resultado, la tabla de posiciones queda separada por apenas un punto de cara a las últimas tres fechas del certamen."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-    "summary": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban...",
-    "category": "Nacional",
-    "author": "BBC Mundo",
-    "date": "2026-12-29T21:48:51.000Z",
-    "readTime": "2 min de lectura",
-    "views": 729,
-    "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c165/live/3d9e8d10-045c-11f2-b858-7d969661e661.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
-    "tags": [
-      "Nacional",
-      "BBC Mundo"
-    ],
-    "content": [
-      "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban...",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-    "summary": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
-    "category": "Deportes",
-    "author": "BBC Mundo",
-    "date": "2026-12-29T21:44:30.000Z",
-    "readTime": "2 min de lectura",
-    "views": 925,
-    "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+    "imageCaption": "Fuente: Deportes Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORWNhRi1GeW5PakNwNW9JeUp5WjN6UUJUbnlGeDhiUWJHa1FEbWx0bjE5bmxOZkxYcUdMdkxUb05DU1pYdmxLS2ZYRnFmY280elItR0pvcWtBV1ctTEZNVnRZbUVpQk52Y1lYeko4MHNweUtjVTF0VmgyTnMxUEc3VFIyUjJrVVJFTFNILUNBaDRCRVRlTkh2X2hJZ09QRThYREJpRWdwdnlMVS1OYXdJaGFCRDFJV0RGRmphbUdfWXlaWjlKWEpLQXRNdlotdXlCM2VEM0xsWmFTLU95bHB2dGE1a01iZV9YalZOQV9pRdIBjAFBVV95cUxQVTBkeWp3WlVmZF9RUU5KNUFaZ20zaWpEcm52SU92TFQ1dThNQlp6OEQyd3RSNEJXTjdqbzQ0QjRXQnJhdWF4NnY5ZjcyNVNMaUVwVHdZeXNUMk9KUGJBaThMZGNKc1IxbmsxWjFPXzNGZXhLR3A0cFpPZ3BFZllOWDdDSG01azlSQVZ4aQ?oc=5",
     "tags": [
       "Deportes",
-      "BBC Mundo"
+      "Deportes Chile"
     ],
     "content": [
-      "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "CD Valdivia tumbó a Los Leones de Quilpué y es campeón de la Liga Nacional de Básquetbol Cooperativa Ante un repleto Coliseo: Valdivia remonta histórica final de LNB y grita campeón ante Los Leones BioBioChile Valdivia vs. Los Leones de...",
+      "Cobertura informativa recopilada desde Deportes Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS - Mega.cl",
+    "summary": "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al...",
+    "category": "Cultura",
+    "author": "Cultura Chile",
+    "date": "2026-12-30T01:15:00.000Z",
+    "readTime": "2 min de lectura",
+    "views": 798,
+    "featured": false,
+    "image": "assets/images/culture-museum.jpg",
+    "imageCaption": "Fuente: Cultura Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzV2OGJrTEhTZkh3MklPVkFYRmU1V1N6YnRUcmxUM2V4R0NjbmJWbmloRFV1dlhUQTJ6MHIwOGFmQlRrbHR5RnRvWE5vUzROY3pTbHZnUnB4a2dwb1FGSkFiOEROTzFfSFhoa09nR1g0cEtPU2tidTJpcVQyNm9vcm0weDlfT01EQkdRSXY1NlI0NFJ6QjZKREdpWWl3WWdpTHB2ZTFtcXRWd9IBrwFBVV95cUxQUll4N1g4eHJwVjRmNmRsbHBuTGdUM05YYkl4b3BfakU2YURsblRJSGEwd0hOZ3c4ODhVbUdzSXlMRk9fVGY3a05BR2FtczJvZjBlZVhWMnprdWlFSEsydkJBUE1OQVktUWp5WjVQcEVTZFJKZUloOXJvQkRMelRqcXRIeW9IMzJqSnIwUlRNc3kwUEZ0dERlMXJRZmhjb3BEbk1yU0xHRUFCRzVZem1J?oc=5",
+    "tags": [
+      "Cultura",
+      "Cultura Chile"
+    ],
+    "content": [
+      "\"Si le pasa algo...\": Pili se sentirá culpable por la descompensación de Jaime en el capítulo 246 de RDS Mega.cl Reunión de Superados - Capítulo 245: El corazón de Jaime no resiste Mega.cl Reunión de superados: Jaime quedará en shock al...",
+      "Cobertura informativa recopilada desde Cultura Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara - BioBioChile",
+    "summary": "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara BioBioChile “Crisis total” en el Festival de Viña 2027: aseguran que ningún humorista ha firmado contrato y revelan el motivo ADN Radio L...",
+    "category": "Cultura",
+    "author": "Cultura Chile",
+    "date": "2026-12-30T00:52:53.000Z",
+    "readTime": "2 min de lectura",
+    "views": 579,
+    "featured": false,
+    "image": "assets/images/culture-museum.jpg",
+    "imageCaption": "Fuente: Cultura Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmZWV0MtQ2RQc2JlcUFIdjNaNk9CT0JsOXdJZXB1Z282RzFWWlJKUTFiM3ZlOTBkbElBRlBLN1dnUW1fSWlTVWR1dlNxdVJacGJGSU9taHgyMXlBRHgzTmk1R1diaFhHTUJ2cm1xbmFLODBBQng4ajlJbHpjeEFfS211T09QaTJvcXFjM0pGRFdENE1JV01EdW9HZDZ5bVhzS3NoZExBQUhOU3V4RlljNHdtdnNrY2xCeTNPUlc1cFNZY3VydHJzd1RWWFJvV25DUXpXZWxkNHloUGdsNUhSX0M3YmdUeGVYU0ZUa3VqNkZpdw?oc=5",
+    "tags": [
+      "Cultura",
+      "Cultura Chile"
+    ],
+    "content": [
+      "Viña 2027: Cecilia Gutiérrez revela nombre del segundo humorista que se subiría a la Quinta Vergara BioBioChile “Crisis total” en el Festival de Viña 2027: aseguran que ningún humorista ha firmado contrato y revelan el motivo ADN Radio L...",
+      "Cobertura informativa recopilada desde Cultura Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial - BioBioChile",
+    "summary": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile",
+    "category": "Tecnología",
+    "author": "Tecnología Chile",
+    "date": "2026-12-29T23:45:33.000Z",
+    "readTime": "2 min de lectura",
+    "views": 491,
+    "featured": false,
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOGQ1R3p3V1FFUm8xekxJeXdkNXo5M1BEZjZzTzJWbF9SLTV0bjVVM2RQTExZYkFGNkdwRTJxd1dBVzlsZWFEd0VOdEZrcEp4UHVCbk1FTmVnei1VVVNlUkpIUktzejIyS2FaOHhLMUtoMndkNHQyM1dScmlfM1lDZUpJcHFybTdTWFU0d1duSklMLVlMZkxMYXRHOTQ2OFRQcEJoOWQxMnd1Qnl6ZTQ3MnNYV0VrdzVFdnpVVUpOUnRLdHpVUUpmN09DX056NExjZlB0a2d6dDJPQ0hkS21HamM4cmNMOVNKRmI1c1F0NFluTUZheXREcGpNdUxTTzFSakZoeUltYjYtaFdyU3oxZ0c1NXRuV0U?oc=5",
+    "tags": [
+      "Tecnología",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile",
+      "Cobertura informativa recopilada desde Tecnología Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Giro en el mercado de Colo Colo: “Tengo que volver al club, luego se verá qué pasa con mi futuro” - AS Chile",
+    "summary": "Giro en el mercado de Colo Colo: “Tengo que volver al club, luego se verá qué pasa con mi futuro” AS Chile Salomón Rodríguez aborda su futuro y genera inquietud: “Tengo que volver a Colo Colo” RedGol El olvidado goleador que podría reemp...",
+    "category": "Deportes",
+    "author": "Deportes Chile",
+    "date": "2026-12-29T22:44:09.000Z",
+    "readTime": "2 min de lectura",
+    "views": 551,
+    "featured": false,
+    "image": "assets/images/sports-stadium.jpg",
+    "imageCaption": "Fuente: Deportes Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFlzeWRSR1pxMmk3aUwzOHUyVnR4b3pGNzAzajFxVTZ5RTl0emZ0T0ZqR2FMcXN4dEU2aGx2YkZGUHFORFg4MUdLT2c4Ry1wam54S0FNOW0wS0NWUW5JQVkxaEFISnBlam5NNndmbk5vOFQzNUw5ek0taTI5WWRSU000YkxXMkI5UHFsV1RQdVI0eGhOOHQ3eEhtWWNydms4VHgtTnhBaDJVRW5YYkN1ejlwY3JfNGhjcnpkZmU2Yk5SbWtCVUJDQ1dNczXSAeABQVVfeXFMT0szQUswUENCTk1STDNvclNteWVIdXpVOUFQdFgwVHpybVphSGtCRVR5QndFTFFiUlhzSFJBbDJjWWlJclp3bXBIYkQwUlRaVWZ6NDRrcU1rMm9LdjBLVFRkc1NhTmJNUUZqcU45cEpEaWx5SnFTT3lDM0FnbDFrRTl4dnJlVVVLem1MeG9vNWJLQm1DWFMwanJBZjktVTdFZTUxcndlci1zbVF4bm94aTlSYlN1bnRjYVFhd1pLenJhaTcza1N2alZVZzNScWZBMWV4XzU0RmNxdjF0UnFsdUc?oc=5",
+    "tags": [
+      "Deportes",
+      "Deportes Chile"
+    ],
+    "content": [
+      "Giro en el mercado de Colo Colo: “Tengo que volver al club, luego se verá qué pasa con mi futuro” AS Chile Salomón Rodríguez aborda su futuro y genera inquietud: “Tengo que volver a Colo Colo” RedGol El olvidado goleador que podría reemp...",
+      "Cobertura informativa recopilada desde Deportes Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" - BioBioChile",
+    "summary": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodrígue...",
+    "category": "Cultura",
+    "author": "Cultura Chile",
+    "date": "2026-12-29T22:34:22.000Z",
+    "readTime": "2 min de lectura",
+    "views": 463,
+    "featured": false,
+    "image": "assets/images/culture-museum.jpg",
+    "imageCaption": "Fuente: Cultura Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaW5mX1FDY0x0Zkw3QU9wMHhMOUVBZTE2djRPbE1aMWR6dmxJTTRMZkVqWElPMnFvQS0zeWFDTVF6M2loMjZ3eGNPRE8wdzlFZzRPM19qRzFIX1dxb2NKdHRRSmozeWlybmpQTXZDeVpkcDBobDRZSXVScnZRRTlZWjBuRERIbHkzc0gyRzZseHVld0VzdUl4dXBoNExpdFBOZ0JNUW1jemk0RUkzdzlYMG1SVkhaV0lRa2YwYnp0R3ZzVU5zQUR1cC05WEFKaHdCTEhmYVRldnZLRmZzakFNU0hiV2lZM0U?oc=5",
+    "tags": [
+      "Cultura",
+      "Cultura Chile"
+    ],
+    "content": [
+      "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodrígue...",
+      "Cobertura informativa recopilada desde Cultura Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Así fue la llegada de Matías Catalán a Colo Colo: revisa sus primeras imágenes en el Monumental - Dale Albo",
+    "summary": "Así fue la llegada de Matías Catalán a Colo Colo: revisa sus primeras imágenes en el Monumental Dale Albo Matías Catalán: \"Desde el primer día que me llamaron de Colo Colo ni lo dudé\" ESPN Chile “A todo el mundo le gusta jugar en estas i...",
+    "category": "Deportes",
+    "author": "Deportes Chile",
+    "date": "2026-12-29T22:30:41.000Z",
+    "readTime": "2 min de lectura",
+    "views": 869,
+    "featured": false,
+    "image": "assets/images/sports-stadium.jpg",
+    "imageCaption": "Fuente: Deportes Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0k0eDVOcGVudjdCd1lESUhpcHFSWVprMnBVWmJraTg0ZlRFOENBZmkzUUhPUTNyU1pFQTExVzNfaGdBcll1Nlo4WGY3Y0gwZ3ZTRWwwTjFnS2RGeGZDOF92MVJZazJESE5KYkNKaWx2TVFsdV8yb0phWldVb0Q0XzBSWmJRTnJvTUlyWE5INFRlNTVjTm9lNi10eVE3WWVzc0RMaWtfTkhwZkcwcjg5Z01MNTNnYTFhYWFlVEstajDSAcYBQVVfeXFMTlVJSDB1Tk5jRDRzWXJSd3kzd3pUeVZpeGVXWWtJRFMtWXU3NkJaSEhrOG5pMGRKU0FITGJpaTRxZUlXdElzWXc4VXZIVlI2bHJrQXVoV014UGgyWENfUEdZaGVMVnBQQXZ6N0plcmVWc29hZnlsMHlUYmxCLUNvQlBkbUdsajRvUnJTejhzQ1JSUHI3TVVsbElNbnJOZWhoUXlieURjb3ViSmNEYkVzbUQ5X3Yxb0pRdnNUS2JhckRRMVgydV93?oc=5",
+    "tags": [
+      "Deportes",
+      "Deportes Chile"
+    ],
+    "content": [
+      "Así fue la llegada de Matías Catalán a Colo Colo: revisa sus primeras imágenes en el Monumental Dale Albo Matías Catalán: \"Desde el primer día que me llamaron de Colo Colo ni lo dudé\" ESPN Chile “A todo el mundo le gusta jugar en estas i...",
+      "Cobertura informativa recopilada desde Deportes Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb - BioBioChile",
+    "summary": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile",
+    "category": "Tecnología",
+    "author": "Tecnología Chile",
+    "date": "2026-12-29T21:55:45.000Z",
+    "readTime": "2 min de lectura",
+    "views": 339,
+    "featured": false,
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWmlCQXI1NW80VjFaZHA1UE1XWjRBNFdEdnZjRGVTN29NUlgyMEpDWl85MS1HRFM2ajVxT0xnSk9pUW1lMkRnVXpPY1ZCZk5WQUZYcV9jZDREcGhJT0tldmt3Nzk0bGtDbEszN29mV1BhS0NHX3E3VDlGYXdHazlSZGx5ejcwUWJCSnNMYWhiNERmYksyTUdXS0lwNVFHRlNLT0ZoN2UyZHA3TzFZc280NFZFRFowVDRwM2dQNFFLZ1FVeVNVaVcyMVRBbHRMdUcwREdVMVVvUGVsejRYYzE5NFZlam5Xc1k?oc=5",
+    "tags": [
+      "Tecnología",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile",
+      "Cobertura informativa recopilada desde Tecnología Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial - AS Chile",
+    "summary": "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial AS Chile Santiago Wanderers sigue agitando el mercado chileno: defensor con pasos en la U y la UC arriba al puerto ADN Radio Felipe Gutiérr...",
+    "category": "Economía",
+    "author": "Deportes Chile",
+    "date": "2026-12-29T21:31:07.000Z",
+    "readTime": "2 min de lectura",
+    "views": 500,
+    "featured": false,
+    "image": "assets/images/economy-andes.jpg",
+    "imageCaption": "Fuente: Deportes Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdW9feUFEUkVXdVBHZjlVR2F0T3lCVzlhbnZGaEZoM2RPcjdlV1ZNSm1ZYmpTUGdBY19uTUQyeG1FT3FRVUhBWWZ0WGlXSXd0bUNqQ2V3eWdKYmVOUlpEZTk1VTNaVEJYZWl5bUNPREoydmhRX01lRGJiWTNaemQxNnZGb0hvVHRyYmdkUWxfdEdNaDFiN3JhVkl1cERNOFRnTXZ4VDEwX3hQUndHakZQQTd3TFMxQk5ld1ZCRnhmMWpJRnV4dlJLaUI0bDcxMXJk0gHkAUFVX3lxTE93MmsyTDRsWGo3OVd2Wi0wbVpmc1BLbVczYjRXNDZ3dzA3Tk9lV1I0cEllTkNhRXAwQkZuVmVoeEdOMUJvYnpkR1YzeG12NHNueFgzTFBqNFVzX1hPTmRVWGlkazVmZlQycHRFcHJEcEstVFNHaVFYM29nY0xSM2h3bFJmMVJISjRyRUhaV0UxSHYxZC1aUFpHNkIxY3ZTXzlYU1hucXZJQm5WNUJsZ3RrMmJfVHA4eFROcHQ2ZC16enl5RndLNUpQc25hRkJ5ZzJCX2VTUHRBS2ZSQ1M1QUVyM3Z2QQ?oc=5",
+    "tags": [
+      "Economía",
+      "Deportes Chile"
+    ],
+    "content": [
+      "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial AS Chile Santiago Wanderers sigue agitando el mercado chileno: defensor con pasos en la U y la UC arriba al puerto ADN Radio Felipe Gutiérr...",
+      "Cobertura informativa recopilada desde Deportes Chile."
     ]
   },
   {
@@ -617,7 +583,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T21:10:22.000Z",
     "readTime": "2 min de lectura",
-    "views": 848,
+    "views": 248,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Google News Chile",
@@ -628,7 +594,29 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "El Mapocho salpica a Quiroz: jefe de la SMA admite efectos de los recortes en fiscalización El Mostrador CEI por Los Bronces: las contradicciones entre la SMA, Sernageomin y la ministra del Medio Ambiente Universidad de Chile “Nos recort...",
-      "Nota recopilada automáticamente desde Google News Chile. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Google News Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Remezón en el mercado: un goleador del fútbol chileno cruza la vereda y ficha por su archirrival - ADN Radio",
+    "summary": "Remezón en el mercado: un goleador del fútbol chileno cruza la vereda y ficha por su archirrival ADN Radio Se confirma una gran “traición” en el fútbol chileno: Diego Bielkiewicz cambia a Osorno por Puerto Montt RedGol \"El Polaco\" Diego...",
+    "category": "Deportes",
+    "author": "Deportes Chile",
+    "date": "2026-12-29T21:00:25.000Z",
+    "readTime": "2 min de lectura",
+    "views": 864,
+    "featured": false,
+    "image": "assets/images/sports-stadium.jpg",
+    "imageCaption": "Fuente: Deportes Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdUhUUmVZbGVKU0Q2SjdtSWtKUzdGTTFVSURsVTNuY0JtVTBtS080Tjl5bHoxRzNkSlJhaThaMGFEVy1zUUFTVDRUU0Y1c1dlRFM1U0I1ZDlVTFVFM2hKcEVRMlRPTFg5UnMyekJaNUFTTEs2TnV3NzlYWm9pSjdaMV9SWWZHREtNcTQtWkZNbWJZV09qZW1yWDhRNjFEVU5xX0doallERUxRS0lwa3VNOUcyYVdBZ1RCSVpDbTh0ZXlyb0c3ZFRoXzVHONIB3wFBVV95cUxQREtUbXpyZ2dON1hQWFpBX3RrZTJJaEwtTm90SUpNaGpkNnM2REV4QUlkSUtCa013M0h3VFJZU0JqQVBRazNLZHpXbkNtWVk0QVFpV2oxV2Y5UnhkSG1abkpQNXU0X3FrSkxvakxfbmU4a3hLUVFUeUxkWWMxM3BCWTVSR045R3VycjkxSEQ1WW9RWjlCRm5XOGhIRmtXWG1BRGZwaV9Wa2pJSHhHWWttTDhpT1RMNXhtMmozZFhwOWNWQjYxd0s0QUZjQnpuWFhEU3dyWF9HOUJlWHBSX2lJ?oc=5",
+    "tags": [
+      "Deportes",
+      "Deportes Chile"
+    ],
+    "content": [
+      "Remezón en el mercado: un goleador del fútbol chileno cruza la vereda y ficha por su archirrival ADN Radio Se confirma una gran “traición” en el fútbol chileno: Diego Bielkiewicz cambia a Osorno por Puerto Montt RedGol \"El Polaco\" Diego...",
+      "Cobertura informativa recopilada desde Deportes Chile."
     ]
   },
   {
@@ -639,7 +627,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T20:44:34.000Z",
     "readTime": "2 min de lectura",
-    "views": 794,
+    "views": 610,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Google News Chile",
@@ -650,32 +638,29 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "20 años de cárcel para hombre que apuñaló y asesinó a madre de sus hijos en plena calle de Cerrillos BioBioChile Fiscal Cruces logra condena de 20 años de presidio para sujeto que asesinó a su exconviviente en la vía pública Fiscalía de...",
-      "Nota recopilada automáticamente desde Google News Chile. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Google News Chile."
     ]
   },
   {
-    "id": "art-4",
-    "title": "Observatorios de Atacama captan señales inéditas de formación planetaria temprana",
-    "summary": "El conjunto de radiotelescopios obtuvo imágenes de alta resolución de un disco protoplanetario ubicado a 450 años luz.",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» - RadioActiva 92.5",
+    "summary": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pabl...",
     "category": "Ciencia",
-    "author": "Matías Herrera",
-    "date": "2026-12-29T19:40:00",
-    "timeLabel": "Ayer",
-    "readTime": "5 min de lectura",
-    "views": 3640,
+    "author": "Cultura Chile",
+    "date": "2026-12-29T20:20:45.000Z",
+    "readTime": "2 min de lectura",
+    "views": 266,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
-    "imageCaption": "Antenas de interferometría en el desierto de Atacama al caer la tarde.",
+    "imageCaption": "Fuente: Cultura Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPblFkMDI3MFR4enN3VjlRUnhKMUhJeXpHUGM3NXpSQ05PSkNMUlhjNXNaSDFOX0FBRll1VjVLbkswVFN4TDl3SWg3WURuTnBCbURVYnNFeTJlZGtORlBRT0xrQmJQVkRnMEdGcGNvUC01UzRhdkVmLVFnV1ExWjItekZqTjhCUDJRdlpnbl9rLXo1RmotZmk1ZnJIRFVHZFRNTnRBLUdoSkdZNXVScVkxekMxR19sMFFic2lyWFk0bVJnZG5aX0wtMmI3TnhMSXpnZFdTckdINWQzcmRybm1xTHkwMS05VTZr0gHuAUFVX3lxTE5LS2s4T2NtcnhqdURCSmRCRkhmbnBIU2ZDRWdDUU9CX1JrcGhNYXkyT3dvUF9QWU11U1FYYVRiYmY4andrQXl6NThsREUwOEdnY1pPcExIX3lIWUpZUkRLNEZ1WVppdzZxX3MxTWhPMTVJOGlNVkc2RmNxQjdqaG0xTEhuX1kyRHZRekVnVGZZLUtGMTdRMlFvT1VjZDFFdm9mWmlFbkJIbWRfXzZzVVZmS1N0d2tlZjZIOUlGNHpfZmF0TTNMaFlaeWUxMTdrcFhGbno2TzNxSlFmSHd4OTFsLTU5YnBZTHZMREhkbmc?oc=5",
     "tags": [
-      "Astronomía",
-      "Atacama",
-      "Espacio",
-      "Investigación"
+      "Ciencia",
+      "Cultura Chile"
     ],
     "content": [
-      "Astrónomos internacionales que operan desde el desierto de Atacama publicaron esta semana un estudio que revela cómo el polvo cósmico se agrupa en anillos concéntricos mucho antes de lo que predecían los modelos clásicos.",
-      "Las observaciones, realizadas gracias a la excepcional sequedad atmosférica del altiplano, permiten observar moléculas orgánicas complejas en regiones donde nacen planetas similares a la Tierra.",
-      "Los investigadores adelantaron que la próxima actualización de receptores duplicará la sensibilidad del arreglo durante el próximo año."
+      "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pabl...",
+      "Cobertura informativa recopilada desde Cultura Chile."
     ]
   },
   {
@@ -686,7 +671,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T19:27:32.000Z",
     "readTime": "2 min de lectura",
-    "views": 316,
+    "views": 833,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Google News Chile",
@@ -697,54 +682,95 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cu...",
-      "Nota recopilada automáticamente desde Google News Chile. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Google News Chile."
     ]
   },
   {
-    "id": "art-5",
-    "title": "Retrospectiva de escultura contemporánea supera los cien mil visitantes en su primer mes",
-    "summary": "La muestra reúne obras en acero, piedra volcánica y madera nativa de treinta artistas latinoamericanos.",
-    "category": "Cultura",
-    "author": "Sofía Valdivia",
-    "date": "2026-12-29T16:20:00",
-    "timeLabel": "Ayer",
-    "readTime": "4 min de lectura",
-    "views": 2180,
-    "featured": false,
-    "image": "assets/images/culture-museum.jpg",
-    "imageCaption": "Salas iluminadas con luz natural albergan piezas de gran formato.",
-    "tags": [
-      "Arte",
-      "Museos",
-      "Exposiciones",
-      "Cultura"
-    ],
-    "content": [
-      "Con horarios extendidos los fines de semana y recorridos mediados gratuitos, la exhibición principal de escultura contemporánea se convirtió en uno de los hitos culturales de la temporada.",
-      "La curaduría propone un diálogo entre materiales industriales y técnicas artesanales ancestrales, invitando al público a recorrer las salas sin barreras visuales.",
-      "El museo anunció que la muestra permanecerá abierta hasta finales de marzo e incluirá talleres abiertos para estudiantes de escuelas públicas."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly93d3",
-    "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-    "summary": "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en...",
-    "category": "Nacional",
-    "author": "BBC Mundo",
-    "date": "2026-12-29T13:11:33.000Z",
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon - BioBioChile",
+    "summary": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon BioBioChile",
+    "category": "Economía",
+    "author": "Tecnología Chile",
+    "date": "2026-12-29T19:21:29.000Z",
     "readTime": "2 min de lectura",
-    "views": 647,
+    "views": 814,
     "featured": false,
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
-    "imageCaption": "Fuente: BBC Mundo",
-    "sourceUrl": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
+    "image": "assets/images/economy-andes.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTFUzN3VqaUdMVmJhRWs2ZXE1bF9IalhVaDJQX3hEMUQ2RGNRT1JUaGF1WHM1R0pQZ29OTGNNajZhTDl4elFRTWg1R3ljdUs4a2pNc3dhZG1VZFlESThXd2RCMi1XNGxWMmVLWFdQamNaM1ExOV9wVkhpUUhrUm53Vl9GdGxqLW1jcGJ2SWkyVkY0NDU4b1o4LWtTXzFObVltWUVGWndETk1ISXozUWpZRlZrVWFBN25OTkZhNUQyOTNXckFLWHhHd1NocGl3WjR5bE9HMlYyVEhvNWRFbWs0dm5CSUt4VXVTaWROVWZxOXNVejQyWVFTZm5CYkxJOG9JSmJsUQ?oc=5",
     "tags": [
-      "Nacional",
-      "BBC Mundo"
+      "Economía",
+      "Tecnología Chile"
     ],
     "content": [
-      "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en...",
-      "Nota recopilada automáticamente desde BBC Mundo. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon BioBioChile",
+      "Cobertura informativa recopilada desde Tecnología Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\" - TVN",
+    "summary": "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\" TVN Alexis Sánchez: Tengo que volver a Montreal y cumplir el contrato Cooperativa Alexis Sánchez fijó la fecha para su fichaje en Universidad de Chile...",
+    "category": "Deportes",
+    "author": "Deportes Chile",
+    "date": "2026-12-29T19:10:00.000Z",
+    "readTime": "2 min de lectura",
+    "views": 304,
+    "featured": false,
+    "image": "assets/images/sports-stadium.jpg",
+    "imageCaption": "Fuente: Deportes Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0hUbHltY1F0QWNaenBwdmxuMUd2MkFuTThzRTU5MTlocHpPVFVDTGZSczAzSXdvMDY2QWdieVVuZTkyZkJ5eUF5RHc4eUd2SF9Db2RvTjdrTUZ0RVZRZzlkTmVFZjM1Z012RV9oR2xqV2NXVkVadmxMWkQ2RklvMmhPUFJYR2hlZkdsWHhTVUxJOTZTQ3VXQ0JoV1EwMVZiUmlrZ0pfYUFuWlNyLVZkd0FzVUxJZ9IBuwFBVV95cUxPUDVoNDVUVjlmUXc1Y2k3VmttY3J1WVJjTmhBVW5yb3BpRFhXdFhCMlFURnBmdE14TlY1Z0xFS3ZjcG04S2R3dWluSkM0SDNDRmtHaDFlTEtyZThZSlJQWTlka0l0ZUxIVzUtc3VQMFh5Z0hiVE5UNXF1WXltY0lzcl9XSDl4UU5rbldEZll1eGtRUVZqeVJGTklxaDRUOUM1NzNyem9pTXhiOWRIbEs2RjR4MWs4SkxVRTJr?oc=5",
+    "tags": [
+      "Deportes",
+      "Deportes Chile"
+    ],
+    "content": [
+      "Alexis Sánchez rompe el silencio: \"Es un sueño familiar jugar en Universidad de Chile\" TVN Alexis Sánchez: Tengo que volver a Montreal y cumplir el contrato Cooperativa Alexis Sánchez fijó la fecha para su fichaje en Universidad de Chile...",
+      "Cobertura informativa recopilada desde Deportes Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "Descubren por primera vez un sistema de dos \"supertierras\" que orbitan una misma estrella joven - BioBioChile",
+    "summary": "Descubren por primera vez un sistema de dos \"supertierras\" que orbitan una misma estrella joven BioBioChile",
+    "category": "Ciencia",
+    "author": "Ciencia Chile",
+    "date": "2026-12-29T17:27:47.000Z",
+    "readTime": "2 min de lectura",
+    "views": 771,
+    "featured": false,
+    "image": "assets/images/science-atacama.jpg",
+    "imageCaption": "Fuente: Ciencia Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZXNRWTByXzd4Znh2VTBMdXpsX2JDejVUdjFOZVFYcHh6bS1PeGJULWg4RElEd2dnR2ZNdXNfZjVnVm1HLWxzNDMyNmZObVZTX1pMU1g4Q005NU9UY212VGU0ZWN0R0NtVmhGTnlvWUJGLWZzQnFCUGlmdXJHS3N4ZGMtQ0t6Sm5WYzJQUnlaT3VQaWpyUVB0V2stRWVvWU5xY0lsUm5pSm9vLXBudy1TTW9tSFlnQkhlODBKMkp5RXprR2lXN3hKOXZvaVlobXpoQndJVlByT3hHeDN5ZXN6YWZLT1I5LXBkT3BESktkQnBjekd5Q3RYUzMxdGFsWXlzeVNqWnpqZ1Bpdw?oc=5",
+    "tags": [
+      "Ciencia",
+      "Ciencia Chile"
+    ],
+    "content": [
+      "Descubren por primera vez un sistema de dos \"supertierras\" que orbitan una misma estrella joven BioBioChile",
+      "Cobertura informativa recopilada desde Ciencia Chile."
+    ]
+  },
+  {
+    "id": "rss-aHR0cHM6Ly9uZX",
+    "title": "María José Quiroz denuncia a empresa y a vendedor por presunto acoso: \"Se quiso meter en mi casa\" - BioBioChile",
+    "summary": "María José Quiroz denuncia a empresa y a vendedor por presunto acoso: \"Se quiso meter en mi casa\" BioBioChile María José Quiroz se desahoga y denuncia humillante episodio de acoso y maltrato: dejó a todos marcando ocupado La Cuarta María...",
+    "category": "Economía",
+    "author": "Cultura Chile",
+    "date": "2026-12-29T16:47:23.000Z",
+    "readTime": "2 min de lectura",
+    "views": 584,
+    "featured": false,
+    "image": "assets/images/economy-andes.jpg",
+    "imageCaption": "Fuente: Cultura Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYmdSenhRcFhGdldUTVRTOF9qRTJRZXRlSjN0ZEtpT2Rzb0FleGRvSjEycE1zWDJzVTlrSlM2M2IyVGI5OEgySGlDTFllUGV6bUJwZUwwdVlpUTBDT3pFMjU1Y1d1YmJENmZjLUpzcE5vWngtWEZUekN4VEs5b3NGNDlQNVVwR0tiODZkd2I1dmZDQmJidzR4T3RfQ0FiLWlLLUZvVmJXZlRXdnVCeUN5aWVrd2ZBWkNUSEZfcWhSMkVKQmJxcmQ1VGhzZGN4TjBKeXlRUDJRcXh0Y0hKaThaa3J6TjlPQ2RXdTYzeg?oc=5",
+    "tags": [
+      "Economía",
+      "Cultura Chile"
+    ],
+    "content": [
+      "María José Quiroz denuncia a empresa y a vendedor por presunto acoso: \"Se quiso meter en mi casa\" BioBioChile María José Quiroz se desahoga y denuncia humillante episodio de acoso y maltrato: dejó a todos marcando ocupado La Cuarta María...",
+      "Cobertura informativa recopilada desde Cultura Chile."
     ]
   },
   {
@@ -755,7 +781,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T12:19:16.000Z",
     "readTime": "2 min de lectura",
-    "views": 816,
+    "views": 306,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Google News Chile",
@@ -766,51 +792,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro” ADN Radio Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\" Bio...",
-      "Nota recopilada automáticamente desde Google News Chile. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly9uZX",
-    "title": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces - Cooperativa",
-    "summary": "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces Cooperativa Las razones de La Moneda para no decretar estado de catástrofe por la emergencia en Los Bronces La Tercera \"No nos damos cuenta que tenemos...",
-    "category": "Nacional",
-    "author": "Google News Chile",
-    "date": "2026-12-29T12:12:00.000Z",
-    "readTime": "2 min de lectura",
-    "views": 392,
-    "featured": false,
-    "image": "assets/images/hero-city.jpg",
-    "imageCaption": "Fuente: Google News Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnllTFRidWo1VnltSmVUalNrbWpsMFM0dXRPOHJuME4tVlAzU2VLWThUbWN1Q001cEJNLVMzNEc1cUd2OUM5SFlObTdZZDE3ZWFaWDAyT0o3RnlINjgzbFpBYW4zVU1UV1RBdjRrUHhMYjk2Z3JEMl84cFY0UUJUSkdPMzduT29yYTJvS01GT1VBX2tpT0NmN2RUVnFZSVBJUWdRTjNZVlhMNlFFZjllVFo5THFzMElnMGxodG9EVmc4R29nYjdhbUh6bFhWS3llLW1qdDl3LUJ0VUdXYmFLRkJaZDV1ZkFiSXdJdmZRVlhDcmvSAYwBQVVfeXFMT3RTWkhFcWZsR3duZ3laVW5EOGVDdDV0LUZiMl95MWNkM2NjUFNveUZQbzhSaExMOTJQN1FnR3lnUTRfMGNJSzRKZ0FpY2dOaWZ2TUJpLXZ2ODZQTXRBWDlZNDUzYUpfMTVDR0FjajVGRlVIM3FKUGJRN0JpWlZ6Y1NaYS1vMEY4eEd0LXc?oc=5",
-    "tags": [
-      "Nacional",
-      "Google News Chile"
-    ],
-    "content": [
-      "Ramírez: No me compro que Anglo American no pudo prever lo que ocurrió en Los Bronces Cooperativa Las razones de La Moneda para no decretar estado de catástrofe por la emergencia en Los Bronces La Tercera \"No nos damos cuenta que tenemos...",
-      "Nota recopilada automáticamente desde Google News Chile. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
-    ]
-  },
-  {
-    "id": "rss-aHR0cHM6Ly9uZX",
-    "title": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo - La Tercera",
-    "summary": "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo La Tercera Los destinos chilenos más buscados en Google para ver shows de fuegos artificiales en Año Nuevo BioBioChile Nubosidad en la costa y has...",
-    "category": "Tecnología",
-    "author": "Google News Chile",
-    "date": "2026-12-29T09:03:00.000Z",
-    "readTime": "2 min de lectura",
-    "views": 435,
-    "featured": false,
-    "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Google News Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ1pXcWpqYkd2VW5fUko2d2hlOGFMZTRTazg4TnJ0U3Z5UlFCSmpiWnE5cDdjSW5aWndubkN3Mi00RG94blBKcDBQdEN6Y21ta0JDa294QThrM05SOVRlazdLQzgzM0NXMG5NVXU0VmJycDg5cDVhS3JmSHVXTUVsdzQwRTFna0hnTTh2YnpzSHZwQjg4LU9lUUVfUnJFVGdxWWlHUXM1R2V4U0VVSzdBQlRFMm44cHIyLThXS3ctdXAwV0tkTkg1U28zdVRoNjM50gHyAUFVX3lxTFAwaHFmS0ZsSGZMb2VBZld3YUdzZXRRT1B2VTdVTXkzeVR3Ym0wdlZPS0Ixc1F3T2lRVDh4MWxSSXdnU2VyZnY0WjVhXzhHUkZlMVFsRkk4S09CTl9tX3AwNlpKVlFtc3FVMDA5Q3NEREtzZUl1S1MwMHhZZWxNVmEzWEQzWDJ6WVdQeXl1YXZWZkhzeUxzcjNISW5KdDUteGhjcnlRSmZqTUgybFAwME5zSnVNcG5JZ1Jkdld6ZVVWNFJ1WUdCcndmWlZxRnZQR1JPNzljSmw1Tkl2TGR6OWFqRlNOOEdWZDBqaTdJb3hqb2pn?oc=5",
-    "tags": [
-      "Tecnología",
-      "Google News Chile"
-    ],
-    "content": [
-      "Llega la vaguada costera: cómo estará el tiempo en Santiago y Valparaíso durante Año Nuevo La Tercera Los destinos chilenos más buscados en Google para ver shows de fuegos artificiales en Año Nuevo BioBioChile Nubosidad en la costa y has...",
-      "Nota recopilada automáticamente desde Google News Chile. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo."
+      "Cobertura informativa recopilada desde Google News Chile."
     ]
   }
 ];
