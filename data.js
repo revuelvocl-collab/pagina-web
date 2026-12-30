@@ -4,14 +4,33 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-7726742dfafe",
+    "title": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
+    "summary": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
+    "category": "Nacional",
+    "date": "2026-12-30T20:34:05.000Z",
+    "readTime": "1 min de lectura",
+    "views": 358,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230173405.jpg",
+    "imageCaption": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/hay-riesgo-de-que-las-nubes-oculten-los-fuegos-artificiales-en/2026-12-30/173405.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña"
+    ]
+  },
+  {
     "id": "rss-b1e9561f396b",
     "title": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
     "summary": "Mauricio Brito, director del Hub Providencia , presentó Studio Lab, el primer estudio municipal gratuito pensado para que emprendedores y vecinos graben podcast, vodcast y fotografías profesionales con el fin de visibilizar sus marcas. E...",
     "category": "Economía",
     "date": "2026-12-30T19:54:12.000Z",
     "readTime": "2 min de lectura",
-    "views": 972,
-    "featured": true,
+    "views": 659,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230165412.jpg",
     "imageCaption": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
     "sourceUrl": "https://www.cooperativa.cl/noticias/economia/pymes/studio-lab-providencia-abre-estudio-municipal-gratuito-de-podcast/2026-12-30/165412.html",
@@ -29,7 +48,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:44:50.000Z",
     "readTime": "2 min de lectura",
-    "views": 171,
+    "views": 698,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230164450.jpg",
     "imageCaption": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
@@ -48,7 +67,7 @@ window.INITIAL_ARTICLES = [
     "category": "Tecnología",
     "date": "2026-12-30T19:21:40.000Z",
     "readTime": "3 min de lectura",
-    "views": 769,
+    "views": 321,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230162140.jpg",
     "imageCaption": "El jefe de IA de Meta se disculpó por llamar \"retrasados\" a los humanos",
@@ -67,7 +86,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:18:01.000Z",
     "readTime": "1 min de lectura",
-    "views": 791,
+    "views": 902,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161801.jpg",
     "imageCaption": "Angelo Araos dejó Unión Española y fichó en Ñublense para 2027",
@@ -86,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:12:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 621,
+    "views": 387,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161243.jpg",
     "imageCaption": "Matías Palavecino dejará Universidad Católica y partirá al fútbol colombiano",
@@ -105,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T19:07:46.000Z",
     "readTime": "2 min de lectura",
-    "views": 776,
+    "views": 217,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160746.jpg",
     "imageCaption": "Ola de calor al norte argentino causó 37 muertos durante la semana de Navidad",
@@ -124,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:06:59.000Z",
     "readTime": "2 min de lectura",
-    "views": 325,
+    "views": 864,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160659.jpg",
     "imageCaption": "Sifup denunció \"grave incumplimiento laboral\" de Colo Colo por el pago de finiquitos",
@@ -143,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Economía",
     "date": "2026-12-30T18:58:49.000Z",
     "readTime": "1 min de lectura",
-    "views": 896,
+    "views": 291,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/imag/fotos/logo-cooperativa-cl-facebook-1200x630.jpg",
     "imageCaption": "Encapuchados intentaron quemar maquinaria en una faena forestal de Ercilla",
@@ -162,7 +181,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T18:46:09.000Z",
     "readTime": "2 min de lectura",
-    "views": 884,
+    "views": 1018,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230154609.jpg",
     "imageCaption": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
@@ -599,7 +618,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T05:17:22.000Z",
     "readTime": "4 min de lectura",
-    "views": 408,
+    "views": 492,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
     "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
@@ -618,7 +637,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T04:23:19.000Z",
     "readTime": "2 min de lectura",
-    "views": 498,
+    "views": 164,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
     "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
@@ -637,7 +656,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T04:14:24.000Z",
     "readTime": "2 min de lectura",
-    "views": 445,
+    "views": 777,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
     "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
@@ -656,7 +675,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T04:03:40.000Z",
     "readTime": "2 min de lectura",
-    "views": 260,
+    "views": 853,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
     "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
@@ -666,25 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Camioneros y colectiveros de San Antonio se sumaron la noche de este martes al paro nacional ante el alza de combustibles , interrumpiendo el tránsito en le Ruta 78 . En específico, la manifestación tiene lugar a la altura del Cruce Malvilla. Según información de Radio Bío Bío , los camioneros movilizados se encuentran ubicados en el sentido hacia San Antonio, mientras que los colectiveros hacia la provincia de Valparaíso. Lee también... VIDEOS | Camioneros independientes mantienen cortes en Ruta 68 en Valparaíso ante alza de combustibles Martes 10 Noviembre, 2026 | 22:19 Se trata de un nuevo grupo de transportistas que se ha adherido a la movilización, que se mantiene a nivel nacional en distintos puntos del país. El martes, unos 15 camioneros independientes iniciaron cortes de tránsito en la Ruta 68 en Valparaíso ante el alza de combustibles. La movilización, que tiene lugar en el kilómetro 100 de dicha carretera, a la altura del enlace La Pólvora, se extenderá durante la madrugada de este miércoles . Con el paso de los minutos, otro grupo de camioneros se sumó al corte en la Ruta 68 en otro punto: específicamente, a la altura del kilómetro 66 en Casablanca, en el enlace hacia la Ruta F-90 que conecta con Algarrobo . Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 The post Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-4edbf70ac350",
-    "title": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
-    "summary": "El presidente de El Salvador, Nayib Bukele , aseguró este martes que fueron destruidos la casa de Wilson Joseph, líder de la pandilla armada de Haití 400 Mawozo, y el cuartel general del grupo . A través de una publicación en X, mostró u...",
-    "category": "Internacional",
-    "date": "2026-11-11T02:58:00.000Z",
-    "readTime": "5 min de lectura",
-    "views": 329,
-    "featured": false,
-    "image": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f972.png",
-    "imageCaption": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/10/cumplimos-bukele-comparte-video-de-tropas-de-el-salvador-destruyendo-cuartel-de-pandilla-en-haiti.shtml",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "El presidente de El Salvador, Nayib Bukele , aseguró este martes que fueron destruidos la casa de Wilson Joseph, líder de la pandilla armada de Haití 400 Mawozo, y el cuartel general del grupo . A través de una publicación en X, mostró un video del ataque llevado a cabo con helicópteros. El mensaje se limita a informar del supuesto operativo, sin dar una fecha de cuándo ocurrió ni si dejó heridos o muertos. “Cumplimos nuestra promesa” , expresó el mandatario, en un tuit en criollo haitiano (idioma en el que lleva varias semanas publicando sobre el tema). En la publicación asegura que fue destruida “la sede del gang (el cuartel general de la pandilla) 400 Mawozo” y agrega que “la mayoría de ellos huyeron sin siquiera intentar pelear. ¡Qué cobardes son!” . En el video se ve a dos pequeños helicópteros artillados blancos, con la bandera de El Salvador que, según las imágenes, son los encargados del ataque. La ofensiva destruyó parte de un complejo en tierra. Las tomas también muestran a personas huyendo del lugar. Según Miami Herald , la operación tuvo lugar el domingo 8 de noviembre , dejó al menos 20 muertos y fue realizada por la policía haitiana con respaldo de las tropas salvadoreñas . Nou kenbe pwomès nou… Nou detwi kay Lanmò San Jou ak katye jeneral gang 400 Mawozo a. Pifò ladan yo kouri ale san yo pa menm eseye goumen. Ala lach yo lach! https://t.co/0AVIOJRKhn &mdash; Nayib Bukele (@nayibbukele) November 10, 2026 El 6 de noviembre, Bukele preguntó a un usuario, cuyo mensaje aparece ahora como eliminado, la dirección de la supuesta casa de Lanmò San Jou. “¿Dónde está esta casa?” , preguntó el mandatario, que agregó: “Dinos la dirección exacta y la destruiremos” . Lee también... Amnistía insta a Haití y El Salvador a garantizar respeto a DD.HH. en lucha contra bandas Martes 10 Noviembre, 2026 | 08:44 Más de 2.000 soldados desplegados Las bandas armadas, que controlan la mayor parte de Puerto Príncipe, son combatidas por la Policía Nacional Haitiana (PNH) y por la Fuerza de Supresión de Pandillas (GSF, por sus siglas en inglés), cuya creación fue autorizada en septiembre de 2025 por el Consejo de Seguridad de la ONU. A esa campaña se sumó el mes pasado un contingente de más de 2.000 soldados de El Salvador, enviados por Bukele . Ello, tras la desaparición el 18 de octubre de cuatro militares salvadoreños que formaban parte de la GSF, tras ser emboscados por bandas armadas en la zona de Santo, en el distrito capitalino de Croix-des-Bouquets (noreste de la capital). Lee también... Bukele contra ONG que denunció presunto ataque salvadoreño en Haití: \"Mienten con total impunidad\" Sábado 31 Octubre, 2026 | 22:01 El ataque contra el presunto “cuartel general” de 400 Mazowo sería el primero contra un objetivo desde que el despliegue salvadoreño . El oficialista Diario El Salvador reveló que Joseph “no se encontraba en la vivienda al momento del operativo”. La ONU confirmó el pasado 2 de noviembre que recibió una carta de Joseph , quien pidió la mediación internacional para un diálogo de paz, tras la llegada a Puerto Príncipe del contingente salvadoreño. Primer ministro de Haití valora y agradece apoyo de El Salvador En tanto, esta jornada el primer ministro de Haití, Alix Didier Fils-Aimé, agradeció el apoyo de las tropas salvadoreñas y de la Fuerza de Supresión de Pandillas en la lucha contra las bandas armadas que, según dijo, está ayudando a su Gobierno a “recuperar el control del territorio”. “ Saludo el compromiso de las fuerzas salvadoreñas en la lucha contra las pandillas . La contribución de la Fuerza de Supresión de Pandillas, de la Policía Nacional de Haití, de las Fuerzas Armadas de Haití y de nuestros socios internacionales nos ha permitido reforzar nuestras operaciones sobre el terreno, recuperar control territorial y restablecer la autoridad del Estado”, escribió en redes sociales. “Mi reconocimiento al presidente Nayib Bukele por su apoyo y su compromiso en la lucha nacional contra las pandillas” , precisó Fils-Aimé, y añadió: “Haití, El Salvador, GSF: ¡el mismo combate, la misma determinación! La colaboración continúa. Las pandillas no tendrán sueño “. Esta manifestación se produce en momentos en que han aflorado divergencias entre EE.UU. y El Salvador luego de que el encargado de Negocios estadounidense en Haití, David Howell, se quejara ante el primer ministro de la falta de coordinación de los salvadoreños con la GSF en las operaciones contra las bandas armadas, según reveló el medio Axios , mientras la población civil aplaude la presencia de los centroamericanos. Lee también... Bukele muestra despliegue militar de El Salvador en Haití para misión de rescate y niega invasión Jueves 29 Octubre, 2026 | 23:12 The post \"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití appeared first on BioBioChile ."
     ]
   }
 ];
