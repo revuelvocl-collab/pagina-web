@@ -417,15 +417,9 @@
     el.modalImg.alt = art.title;
     el.modalCaption.textContent = art.imageCaption || art.title;
 
-    const paragraphsHtml = (art.content || [])
+    el.modalContent.innerHTML = (art.content || [])
       .map((p) => `<p>${escapeHTML(p)}</p>`)
       .join('');
-
-    const sourceLinkHtml = art.sourceUrl
-      ? `<p><a class="btn btn-primary btn-sm" href="${escapeHTML(art.sourceUrl)}" target="_blank" rel="noopener noreferrer">Leer nota original en ${escapeHTML(art.author)} ↗</a></p>`
-      : '';
-
-    el.modalContent.innerHTML = paragraphsHtml + sourceLinkHtml;
 
     el.modalTags.innerHTML = (art.tags || [])
       .map((t) => `<span class="tag-pill">#${escapeHTML(t)}</span>`)

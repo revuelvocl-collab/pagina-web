@@ -116,7 +116,7 @@ function parseRssItems(xml, feed) {
       tags: [category, feed.name],
       content: [
         summary,
-        `Nota recopilada automáticamente desde ${feed.name}. Para leer el reportaje completo y ver material adicional, utiliza el enlace a la fuente original al final de este artículo.`
+        `Cobertura informativa recopilada desde ${feed.name}.`
       ]
     });
   }
@@ -158,8 +158,7 @@ async function fetchDirectLink(url) {
       sourceUrl: url,
       tags: [category, host],
       content: [
-        summary,
-        `Artículo enlazado desde ${host}. Haz clic en el botón inferior para leer la nota completa en el portal original.`
+        summary
       ]
     };
   } catch (err) {
