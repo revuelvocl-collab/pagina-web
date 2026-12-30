@@ -4,14 +4,52 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-6b58d4660136",
+    "title": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
+    "summary": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
+    "category": "Nacional",
+    "date": "2026-12-30T23:24:08.000Z",
+    "readTime": "1 min de lectura",
+    "views": 711,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230202408.jpg",
+    "imageCaption": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/infancia/politicas-publicas/unicef-advierte-que-endurecer-penas-a-adolescentes-eleva-la-reincidencia/2026-12-30/202408.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales"
+    ]
+  },
+  {
+    "id": "rss-e79edc30d3b0",
+    "title": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
+    "summary": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
+    "category": "Deportes",
+    "date": "2026-12-30T22:57:25.000Z",
+    "readTime": "1 min de lectura",
+    "views": 815,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230195725.jpg",
+    "imageCaption": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/liverpool-protagonizo-espectacular-remontada-con-cinco-goles-a-aston/2026-12-30/195725.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa"
+    ]
+  },
+  {
     "id": "rss-e5e4b4b0b1fb",
     "title": "Cuba descarta que haya negociación o diálogo con EE.UU.",
     "summary": "El gobierno de Cuba aseguró que en estos momentos \"no hay negociación, ni proceso de diálogo\" con Estados Unidos , país con el que rompió las relaciones diplomáticas el pasado lunes, tras el ataque aéreo estadounidense contra instalacion...",
     "category": "Internacional",
     "date": "2026-12-30T22:44:07.000Z",
     "readTime": "2 min de lectura",
-    "views": 694,
-    "featured": true,
+    "views": 848,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230194407.jpg",
     "imageCaption": "Cuba descarta que haya negociación o diálogo con EE.UU.",
     "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/cuba/cuba-descarta-que-haya-negociacion-o-dialogo-con-ee-uu/2026-12-30/194407.html",
@@ -29,7 +67,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T22:35:50.000Z",
     "readTime": "4 min de lectura",
-    "views": 845,
+    "views": 767,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230193550.jpg",
     "imageCaption": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
@@ -48,7 +86,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T22:27:29.000Z",
     "readTime": "1 min de lectura",
-    "views": 417,
+    "views": 123,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230192729.jpg",
     "imageCaption": "Marcelino Núñez entró en la paliza que sufrió Ipswich ante Chelsea",
@@ -67,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Economía",
     "date": "2026-12-30T22:16:47.000Z",
     "readTime": "2 min de lectura",
-    "views": 540,
+    "views": 951,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230191647.jpg",
     "imageCaption": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
@@ -86,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-12-30T22:05:28.000Z",
     "readTime": "2 min de lectura",
-    "views": 332,
+    "views": 439,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230190528.jpg",
     "imageCaption": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
@@ -105,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:54:09.000Z",
     "readTime": "1 min de lectura",
-    "views": 536,
+    "views": 154,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230185409.jpg",
     "imageCaption": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
@@ -124,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:45:25.000Z",
     "readTime": "1 min de lectura",
-    "views": 130,
+    "views": 571,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230184525.jpg",
     "imageCaption": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
@@ -142,8 +180,8 @@ window.INITIAL_ARTICLES = [
     "summary": "La comuna de Lampa , perteneciente a la Provincia de Chacabuco , en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno e...",
     "category": "Nacional",
     "date": "2026-12-30T21:43:00.000Z",
-    "readTime": "2 min de lectura",
-    "views": 280,
+    "readTime": "3 min de lectura",
+    "views": 435,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230184300.png",
     "imageCaption": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
@@ -152,7 +190,7 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "La comuna de Lampa , perteneciente a la Provincia de Chacabuco , en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno en apenas un par de horas. El fuego se inició alrededor de las 16:30, avanza cerca de sectores habitados y hay al menos seis brigadas, dos compañías de bomberos y ocho aeronaves participando en su monitoreo y combate. ACTUALIZACIÓN Incendio forestal Lamparaiso, comuna de Lampa, Región de Metropolitano. 🔴 Alerta Roja Comunal. Superficie preliminar: 180 hectáreas Recursos: 1 Puesto de Mando, 6 brigadas, 6 técnicos, 2 camiones cisterna, 2 maquinas pesada, 4 helicopteros, 2 aviones cisterna, 1 avión de observación, 1 avión de coordinación y 2 compañías de Bomberos. — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026 Francisco Valdivieso, técnico de Conaf , contó a Cooperativa que el fuego ha afectado hasta el momento a \"tres estructuras\" y \"está en una zona de interfaz\". \" La labor, hoy día, es la contención , para mañana llegar al control. Por la magnitud (del siniestro) y la topografía de la zona, se prevé que tengamos dos días de trabajo para la liquidación total \", detalló Valdivieso. Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa) Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa)"
+      "La comuna de Lampa , perteneciente a la Provincia de Chacabuco , en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno en apenas un par de horas. El fuego se inició alrededor de las 16:30, avanza cerca de sectores habitados en el campamento \"Lamparaíso\" y hay al menos seis brigadas, dos compañías de bomberos y ocho aeronaves participando en su monitoreo y combate. ACTUALIZACIÓN Incendio forestal Lamparaiso, comuna de Lampa, Región de Metropolitano. 🔴 Alerta Roja Comunal. Superficie preliminar: 180 hectáreas Recursos: 1 Puesto de Mando, 6 brigadas, 6 técnicos, 2 camiones cisterna, 2 maquinas pesada, 4 helicopteros, 2 aviones cisterna, 1 avión de observación, 1 avión de coordinación y 2 compañías de Bomberos. — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026 Francisco Valdivieso, técnico de Conaf , contó a Cooperativa que el fuego ha afectado hasta el momento a \"tres estructuras\" y \"está en una zona de interfaz\". \" La labor, hoy día, es la contención , para mañana llegar al control. Por la magnitud (del siniestro) y la topografía de la zona, se prevé que tengamos dos días de trabajo para la liquidación total \", detalló Valdivieso. \" Probablemente estemos dos días más trabajando \", ratificó el alcalde Jonathan Opazo , al enfatizar que la emergencia \"sigue en pleno desarrollo\", por lo que llamó a los vecinos \"tomar los resguardos necesarios\". Aunque aún no se han ordenado evacuaciones , la Municipalidad indicó que si se llega a esa situación, o si alguna persona decide dejar su domicilio por iniciativa propia, se dispondrán juntas de vecinos, colegios o gimnasios a modo de albergue. Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa) Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa) Aún no se han dado luces sobre las causas que originaron el incendio, pero Conaf ha apuntado que, al estar tan cerca un lugar poblado, no se descarta responsabilidad negligente o incluso eventual intencionalidad. Este siniestro tiene lugar sólo un día después de que la Contraloría publicara un informe de auditoría que detectó \" deficiencias en la gestión del riesgo de desastres de la Municipalidad de Lampa\" , incluyendo problemas en la coordinación con Senapred. \"Los hallazgos cobran relevancia considerando que, entre julio de 2025 y marzo de 2026, el municipio informó 108 incendios forestales, que afectaron 489,23 hectáreas, además de anegamientos en viviendas y espacios públicos\", reportó el órgano que encabeza Dorothy Pérez. 🔴 INFORME DE INVESTIGACIÓN ESPECIAL | CGR detecta escaso avance en plan de prevención de desastres en Lampa y baja coordinación con SENAPRED. La nota acá 👉 https://t.co/tpCUfsp3B6 https://t.co/9iLJgJmyx8 — Contraloría (@Contraloriacl) December 29, 2026"
     ]
   },
   {
@@ -647,44 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina Los Bronces, de Anglo American. El superintendente de Medio Ambiente, Emanuel Ibarra, apuntó que con la dotación que tiene el órgano es \"imposible\" realizar fiscalizaciones para prevenir fallas ambientales en las empresas. \"La Superintendencia por qué no estuvo ahí para prevenir esta situación. Les digo sinceramente : con el nivel de dotación que tenemos es imposible. Si nosotros tuviésemos que estar verificando en todos los proyectos grandes qué problema podría tener una empresa para prevenir cualquier falla, se me irían las 300 personas que tengo a Los Bronces \", aseveró. Asimismo, recalcó que \" en Región Metropolitana nuestra institución tiene 10 personas. El año pasado por primera vez tuvimos autos en todas las regiones. Nuestro presupuesto del 2026 bajó para el 2027 \". En una línea similar, el director (s) de Sernageomin, Mauricio Lorca, apuntó que \"tenemos una capacidad mermada en función de nuestro alcance del punto de vista de fiscalización; ha ido disminuyendo por una reducción presupuestaria desde hace varios años\". Gobierno desestimó debilitamiento de la supervisión del Estado Las declaraciones generaron la reacción de la ministra del Medio Ambiente, Francisca Toledo, y de su par de Minería, Daniel Mas, quienes desestimaron un debilitamiento de la capacidad de supervisar del Estado en la materia. \"Para efectos de las capacidades de fiscalización de parte de la Región Metropolitana, han sido las mismas este año que las que estaban el año anterior. Cuenta con el mismo equipo\", afirmó la títular de Medio Ambiente. Asimismo, agregó que \"esa efectividad de la Superintendencia se refleja en que no solo ya llevamos más de 11 fiscalizaciones, sino que también esa agilidad permitió contar e n tres semanas con una formulación de cargo y poner a disposición toda esta información al Ministerio Público , al Consejo de Defensa del Estado y a la Contraloría General de la República\". El líder de Minería, por su parte, señaló que \" el presupuesto de este año no es un presupuesto que haya definido la Administración del Presidente José Antonio Kas t, sino que es uno que recibimos y es el que estamos administrando\". \" Lo que hemos dispuesto nosotros para el próximo año es un presupuesto adecuado para generar todas las fiscalizaciones . Sernageomin tiene el presupuesto suficiente para generar todas las fiscalizaciones\", aseguró. No obstante, el ministro pasó por alto los r ecortes del 3% ordenados por el ministro de Hacienda, Jorge Quiroz, al iniciar el actual Gobierno. Y el debate político se ha enfocado en ello. Esta mañana, en El Primer Café de Cooperativa , el diputado Eduardo Durán (RN) aseguró que \"lo que hace el superintendente, en buen chileno, es sacarse el pillo\". \"Una empresa y una operación de esta envergadura, que pone en riesgo la salud de toda la Región Metropolitana incluso si se contamina el agua, debió haber sido fiscalizada en el tiempo. Tienen que haberse precavido y previsto con la debida anticipación, y eso es lo que falló \", enfatizó. Desde la otra vereda, el diputado Raúl Soto (PPD) sostuvo que el Gobierno instaló una narrativa en la que \"ha llegado incluso a ridiculizar la defensa del medio ambiente: las guías medioambientales, la ranita\". \" Lo que buscaban era bajar los estándares de regulación y fiscalización medioambiental estatal para permitir un verdadero libertinaje al mundo privado, pasando por encima de los cuidados mínimos medioambientales. Eso debe irse derechamente al tacho de la basura\", criticó."
-    ]
-  },
-  {
-    "id": "rss-31a752a6d0eb",
-    "title": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
-    "summary": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
-    "category": "Deportes",
-    "date": "2026-12-30T16:54:12.000Z",
-    "readTime": "1 min de lectura",
-    "views": 185,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230135412.jpg",
-    "imageCaption": "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/cooperativa-deportes/opinion/cooperativa-deportes-colo-colo-y-la-uc-se-mueven-en-el-meracdo/2026-12-30/135412.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Cooperativa Deportes: Colo Colo y la UC se mueven en el meracdo"
-    ]
-  },
-  {
-    "id": "rss-4776d5032640",
-    "title": "Gobierno respaldó al embajador Ergas tras elogios a Trump: \"Fueron a título personal\"",
-    "summary": "El Gobierno defendió la continuidad del embajador de Chile en Estados Unidos, Andrés Ergas , luego de la polémica generada por sus elogios al presidente Donald Trump durante una cena del Escudo de las Américas , en Mar-a-Lago, donde le d...",
-    "category": "Internacional",
-    "date": "2026-12-30T16:48:52.000Z",
-    "readTime": "2 min de lectura",
-    "views": 840,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230134852.jpg",
-    "imageCaption": "Gobierno respaldó al embajador Ergas tras elogios a Trump: \"Fueron a título personal\"",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/ee-uu/gobierno-respaldo-al-embajador-ergas-tras-elogios-a-trump-fueron-a/2026-12-30/134852.html",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "El Gobierno defendió la continuidad del embajador de Chile en Estados Unidos, Andrés Ergas , luego de la polémica generada por sus elogios al presidente Donald Trump durante una cena del Escudo de las Américas , en Mar-a-Lago, donde le deseó \"una larga vida para que pueda seguir liderando el camino\". \"Las palabras del embajador Ergas fueron palabras a título personal\" , explicó el ministro de la Secretaría General de Gobierno, Gonzalo Arenas , quien ratificó que \"se mantiene el embajador mientras tenga la confianza del Presidente de la República\". El vocero de La Moneda también respondió a las críticas del expresidente Gabriel Boric (2022-2026), quien había reaccionado a los dichos del embajador con un \"qué vergüenza\" en su cuenta de X . Que vergüenza. — Gabriel Boric Font (@GabrielBoric) December 30, 2026 Al respecto, Arenas recordó las declaraciones del exembajador del Mandatario frenteamplista en EE.UU., Juan Gabriel Valdés , durante la Convención Demócrata de 2024 : \"Hizo una manifestación casi vergonzosa del apoyo a un sector político en medio de una campaña presidencial. Entonces, si aplicamos el mismo criterio, no sé por qué el expresidente Boric no removió al embajador Juan Gabriel Valdés\". En paralelo, Cancillería defendió la participación de Chile en el Escudo de las Américas como una herramienta para combatir el crimen organizado transnacional . Sin embargo, el país fue el único integrante de la instancia que no suscribió la declaración que respaldaba las preocupaciones de Washington sobre el supuesto desarrollo de drones y misiles en Cuba."
     ]
   }
 ];
