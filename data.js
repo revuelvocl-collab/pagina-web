@@ -4,14 +4,71 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-01570df4351b",
+    "title": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
+    "summary": "Más información en instantes Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa)",
+    "category": "Nacional",
+    "date": "2026-12-30T21:43:00.000Z",
+    "readTime": "1 min de lectura",
+    "views": 651,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230184300.png",
+    "imageCaption": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/alerta-roja-en-lampa-por-incendio-forestal-que-ha-consumido-180-hectareas/2026-12-30/184300.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Más información en instantes Ver esta publicación en Instagram Una publicación compartida por Municipalidad de Lampa (@muni_lampa)"
+    ]
+  },
+  {
+    "id": "rss-16e4dc842944",
+    "title": "Crystal Palace se desmoronó ante Bournemouth tras la salida de Darío Osorio",
+    "summary": "Crystal Palace, con Darío Osorio como titular, perdió por 0-2 ante Bournemouth en el último partido del año 2026, por la fecha 18 de la Premier League, en un partido donde el equipo del chileno se desmoronó cuando fue reemplazado, ya que...",
+    "category": "Deportes",
+    "date": "2026-12-30T21:31:35.000Z",
+    "readTime": "2 min de lectura",
+    "views": 879,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230183135.jpg",
+    "imageCaption": "Crystal Palace se desmoronó ante Bournemouth tras la salida de Darío Osorio",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/crystal-palace-se-desmorono-ante-bournemouth-tras-la-salida-de-dario/2026-12-30/183135.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Crystal Palace, con Darío Osorio como titular, perdió por 0-2 ante Bournemouth en el último partido del año 2026, por la fecha 18 de la Premier League, en un partido donde el equipo del chileno se desmoronó cuando fue reemplazado, ya que justo después llegaron los goles del rival. Osorio fue titular en Selhurst Park y estuvo en cancha hasta el minuto 71, cuando el partido estaba igualado sin goles. Sin embargo, tras ser reemplazado por Evann Guessand, pasó apenas un minuto y llegó el gol de Bournemouth, anotado por David Brooks ( 72'). 🏴󠁧󠁢󠁷󠁬󠁳󠁿🍒 GOL de DAVID BROOKS con BOURNEMOUTH por PREMIER LEAGUE ante Crystal Palace. ⚽️ Primer gol en la temporada. https://t.co/d0TstKyFOl — Gales Argento 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (@GalesArgento) December 30, 2026 Al final, antel del pitazo, llegó el gol del triunfo definitivo para la visita, un penal de Justin Kluivert (90+2'). 🚨⚽️ Justin Kluivert has finished the game. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace 0-2 Bournemouth https://t.co/CG74nBGeO6 — Goals Xtra (@GoalsXtra) December 30, 2026 Con la derrota, Crystal Palace sumó su tercer partido al hilo sin ganar y sigue en zona de descenso, con 13 puntos en el penúltimo lugar de la tabla. Bournemouth, en cambio, cortó una racha de cinco partidos sin ganar y quedó décimo, con 26 unidades. El próximo partido de Crystal Palace será el 2 de enero, ante Brentford; Bournemouth, en cambio, recibirá a Aston Villa."
+    ]
+  },
+  {
+    "id": "rss-0c81a87f399e",
+    "title": "Trabajadores sufrieron paro cardiorrespiratorio al intoxicarse en sala de bombas de un edificio",
+    "summary": "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubi...",
+    "category": "Nacional",
+    "date": "2026-12-30T21:04:21.000Z",
+    "readTime": "2 min de lectura",
+    "views": 331,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230180421.jpg",
+    "imageCaption": "Trabajadores sufrieron paro cardiorrespiratorio al intoxicarse en sala de bombas de un edificio",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/trabajadores-sufrieron-paro-cardiorrespiratorio-al-intoxicarse-en-sala/2026-12-30/180421.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubicado en la intersección de las avenidas Simón Bolívar y Ortúzar , donde se encontraban tres personas . Al descender al nivel -1 del inmueble , Bomberos se percató de que los afectados se habían desmayado, por lo que procedió a su extracción desde el lugar. Una vez que los voluntarios confirmaron la inhalación de monóxido de carbono, tanto personal bomberil como del SAMU iniciaron maniobras de reanimación . Los funcionarios de salud verificaron que dos trabajadores habían entrado en paro cardiorrespiratorio , lo que motivó el traslado de cada uno hasta el Hospital Militar y al Hospital de Carabineros, respectivamente . SALE RX5, Q2 A 10-5 AVENIDA SIMON BOLIVAR / AVENIDA ORTUZAR https://t.co/iBKs46NRZV — Central CBÑ (@cbnunoa132) December 30, 2026 El comandante Mauricio Valderrama , de la Cuarta Compañía del Cuerpo de Bomberos de Ñuñoa, añadió que \"tenemos un tercer lesionado que se encuentra en buenas condiciones\" , mas sigue siendo atendido con oxígeno en el sitio del suceso. La emergencia química ya se encuentra controlada , pero el edificio fue evacuado en su totalidad para realizar labores de ventilación ."
+    ]
+  },
+  {
     "id": "rss-7726742dfafe",
     "title": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
     "summary": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
     "category": "Nacional",
     "date": "2026-12-30T20:34:05.000Z",
     "readTime": "1 min de lectura",
-    "views": 358,
-    "featured": true,
+    "views": 244,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230173405.jpg",
     "imageCaption": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/hay-riesgo-de-que-las-nubes-oculten-los-fuegos-artificiales-en/2026-12-30/173405.html",
@@ -29,7 +86,7 @@ window.INITIAL_ARTICLES = [
     "category": "Economía",
     "date": "2026-12-30T19:54:12.000Z",
     "readTime": "2 min de lectura",
-    "views": 659,
+    "views": 852,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230165412.jpg",
     "imageCaption": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
@@ -48,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:44:50.000Z",
     "readTime": "2 min de lectura",
-    "views": 698,
+    "views": 649,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230164450.jpg",
     "imageCaption": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
@@ -67,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Tecnología",
     "date": "2026-12-30T19:21:40.000Z",
     "readTime": "3 min de lectura",
-    "views": 321,
+    "views": 275,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230162140.jpg",
     "imageCaption": "El jefe de IA de Meta se disculpó por llamar \"retrasados\" a los humanos",
@@ -86,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:18:01.000Z",
     "readTime": "1 min de lectura",
-    "views": 902,
+    "views": 596,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161801.jpg",
     "imageCaption": "Angelo Araos dejó Unión Española y fichó en Ñublense para 2027",
@@ -105,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:12:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 387,
+    "views": 219,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161243.jpg",
     "imageCaption": "Matías Palavecino dejará Universidad Católica y partirá al fútbol colombiano",
@@ -233,21 +290,21 @@ window.INITIAL_ARTICLES = [
   },
   {
     "id": "rss-bc8882d44e95",
-    "title": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afecta a viviendas",
-    "summary": "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) solicitó evacuar Fundo Viña del Bosque, exsector Las Cabras, de la comuna de Villa Alemana, en la Región de Valparaíso, por un incendio forestal que afectó a tres i...",
+    "title": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afectó a viviendas",
+    "summary": "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) ordenó esta tarde una evacuación del Fundo Viña del Bosque , exsector Las Cabras, de la comuna de Villa Alemana , Región de Valparaíso, debido a un incendio foresta...",
     "category": "Nacional",
     "date": "2026-12-30T18:21:33.000Z",
     "readTime": "2 min de lectura",
-    "views": 848,
+    "views": 833,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152133.jpg",
-    "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afecta a viviendas",
+    "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afectó a viviendas",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/senapred-ordeno-evacuar-sector-de-villa-alemana-por-incendio-forestal/2026-12-30/152133.html",
     "tags": [
       "Nacional"
     ],
     "content": [
-      "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) solicitó evacuar Fundo Viña del Bosque, exsector Las Cabras, de la comuna de Villa Alemana, en la Región de Valparaíso, por un incendio forestal que afectó a tres inmuebles. El órgano activó la mensajería SAE para reforzar la salida de la comunidad. #SENAPREDInforma ¡ATENCIÓN! Por incendio forestal SENAPRED solicita evacuar Fundo Viña del Bosque ex sector Las Cabras, comuna de #VillaAlemana, Región de Valparaíso. Para reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades. Más información en: https://t.co/Z5SN6iD3v3 — SENAPRED (@Senapred) December 30, 2026 El director regional (s) de Senapred, Felipe Estay, detalló que \"el incendio se mantiene con alerta roja y con una superficie aproximada de 0,5 hectáreas (afectadas)\". El fuego alcanzó a tres inmuebles: dos viviendas fueron destruidas por las llamas y una bodega afectada . La Corporación Nacional Forestal (Conaf) confirmó el despliegue de dos técnicos, seis brigadas, dos helicópteros, cinco aviones cisterna, un avión de observación, otro de coordinación y una compañía de Bomberos. EN COMBATE Incendio forestal Las Cabras, comuna de Villa Alemana, Región de Valparaíso. Superficie preliminar: 0,5 hectárea. Recursos: 2 técnicos, 6 brigadas, 2 helicopteros, 5 aviones cisterna, 1 avión de observación, 1 avión de coordinación y 1 compañia de Bomberos. https://t.co/FlqfRQuOQF — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026"
+      "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) ordenó esta tarde una evacuación del Fundo Viña del Bosque , exsector Las Cabras, de la comuna de Villa Alemana , Región de Valparaíso, debido a un incendio forestal que afectó a tres inmuebles. El órgano activó la mensajería SAE para reforzar la salida de la comunidad. #SENAPREDInforma ¡ATENCIÓN! Por incendio forestal SENAPRED solicita evacuar Fundo Viña del Bosque ex sector Las Cabras, comuna de #VillaAlemana, Región de Valparaíso. Para reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades. Más información en: https://t.co/Z5SN6iD3v3 — SENAPRED (@Senapred) December 30, 2026 El fuego alcanzó a tres inmuebles: dos viviendas fueron destruidas por las llamas y una bodega resultó afectada . La Corporación Nacional Forestal (Conaf) reportó el despliegue de seis brigadas, dos helicópteros, cinco aviones cisterna, un avión de observación , otro de coordinación y una compañía de Bomberos. La emergencia fue controlada tras afectar 1,13 hectáreas de terreno, y luego de ello Senapred canceló la alerta roja que había declarado previamente. CONTROLADO Incendio forestal Las Cabras, comuna de Villa Alemana, Región de Valparaíso. Superficie: 1,13 hectáreas. https://t.co/ajpMV91eQA — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026 #SenapredValpo Se cancela Alerta Roja para la comuna de Villa Alemana por incendio forestal. https://t.co/FMzGV9zllc https://t.co/kDrIu3Dy6O — SENAPRED (@Senapred) December 30, 2026"
     ]
   },
   {
@@ -618,7 +675,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T05:17:22.000Z",
     "readTime": "4 min de lectura",
-    "views": 492,
+    "views": 778,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
     "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
@@ -628,63 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Los republicanos de la Cámara de Representantes de Estados Unidos bloquearon el reciente martes un intento de destituir al secretario de Defensa Pete Hegseth , en una victoria para el presidente Donald Trump luego de los malos resultados de su partido en las elecciones de mitad de mandato. La Cámara de Representantes, dominada por los republicanos, rechazó por 211 votos, frente 204, enviar la moción de censura al Comité Judicial y con ello impidió una votación prevista para el miércoles sobre la presentación de cargos formales contra el asediado jefe del Pentágono. “ EXONERACIÓN de un Gran Patriota Estadounidense “, celebró Trump en una publicación en su plataforma Truth Social. Hegseth fue acusado de mala gestión de la guerra en Irán, de extralimitarse en sus poderes a la hora de realizar cambios de personal y de realizar ejecuciones extrajudiciales con los polémicos ataques contra presuntas narcolanchas en el Caribe y el Pacífico que han causado más de 200 muertes. El legislador republicano disidente Thomas Massie presentó la moción contra Hegseth una semana después de las catastróficas elecciones legislativas de medio mandato, que le entregaron a los demócratas la mayoría en el Congreso. El portavoz del Pentágono, Sean Parnell , calificó este martes la votación como una “¡VICTORIA TOTAL!”. “Esperamos poner fin a este falso juicio político en la sala de la comisión, donde los hechos seguirán prevaleciendo y esta distracción podrá quedar zanjada”, escribió en X. “Espectáculo político” Más temprano, Hegseth había calificado de “espectáculo político” la moción de censura para destituirlo, en medio de insistentes reclamos para que Washington ponga fin a la guerra en Irán. Lee también... Jefe del Pentágono califica juicio político de \"espectáculo\" y defiende operaciones militares en Irán Martes 10 Noviembre, 2026 | 11:19 La moción no entra a examinar “delitos graves, ni delitos menores, ni traición, o soborno” sino “desacuerdo sobre políticas”, contraatacó Hegseth en una inusual rueda de prensa. “Los soldados, los verdaderos soldados (…) adoran a Pete Hegseth”, declaró el lunes por la noche el presidente Donald Trump para apoyar a su secretario, que según él ha hecho un “muy buen trabajo”. La alianza militar contra el crimen organizado en América Latina y el Caribe impulsada por Trump, conocida en inglés como “Triple C” es “mutuamente beneficiosa”, aseguró Hegseth. Ajustar cuentas Los demócratas arrasaron en las elecciones del pasado 3 de noviembre, en ambas cámaras del Congreso, y los expertos lo ven como un voto de castigo por la guerra en Irán y el aumento de los precios del combustible. Los republicanos conservarán el control del Congreso hasta que los legisladores recién elegidos asuman sus cargos el 3 de enero, pero su derrota abrumadora ha alimentado las recriminaciones y debilitado la disciplina del partido. Algunos legisladores que perdieron la reelección ya se han mostrado dispuestos a ajustarle cuentas a Hegseth, y de forma indirecta, al presidente republicano, que se prepara también para enfrentar toda clase de investigaciones de los demócratas en la segunda mitad de su mandato. “El remedio adecuado para un desacuerdo sobre políticas es la legislación, es el debate, es la próxima elección presidencial. No es entregarle el pleno de la Cámara y del Senado a los demócratas para que puedan montar un juicio espectáculo contra el presidente y el secretario de Guerra”, dijo Hegseth. Lee también... Presentan moción de juicio político contra el secretario de Guerra de EEUU: la ingresó un republicano Lunes 09 Noviembre, 2026 | 16:30 Una de las primeras medidas de Trump y Hegseth al asumir sus cargos fue la idea de rebautizar el Departamento de Defensa como Departamento de Guerra. Esa propuesta no provocó entusiasmo entre los republicanos en el Congreso, que no se movilizaron para aprobarla, como se debe desde el punto de vista legal. En poco menos de dos años, Hegseth, exsoldado de fuerzas especiales y expresentador televisivo, se ha mostrado más proclive a realizar ejercicios con los soldados que a protagonizar reuniones con los altos mandos. Hegseth fue el impulsor de una restrictiva política de comunicación en el Pentágono. Intentó limitar la movilidad de los medios de comunicación dentro del edificio, y en consecuencia, medios como la AFP decidieron abandonar la sala de prensa. The post Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-65adadaf32ae",
-    "title": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
-    "summary": "Bloqueos en Cabrero y en la autopista de ingreso a Concepción protagonizan camioneros que se sumaron en la región del Bío Bío a la movilización nacional de los distintos gremios del sector. Para esta jornada de miércoles, se espera una r...",
-    "category": "Nacional",
-    "date": "2026-11-11T04:23:19.000Z",
-    "readTime": "2 min de lectura",
-    "views": 164,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
-    "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/11/unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.shtml",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Bloqueos en Cabrero y en la autopista de ingreso a Concepción protagonizan camioneros que se sumaron en la región del Bío Bío a la movilización nacional de los distintos gremios del sector. Para esta jornada de miércoles, se espera una reunión de 3 agrupaciones gremiales que puede resultar clave para la continuación del paro en la zona. Son unos 700 los camiones que participan en distintos cortes de ruta que se registran en el Bío Bío . Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 Se trata de una movilización que se concentra en Cabrero y en Concepción, cortando de manera parcial la ruta 146 , pero impidiendo el tránsito de vehículos de carga en esta importante vía que conecta la capital regional con la Ruta 5. Uno de los voceros de los camioneros en el sector Juan Riquelme de Concepción, Mirko Aguilera, explicó cómo se realiza la paralización. document.createElement('audio'); https://prensa.radiobiobio.cl/wp-content/uploads/2026/11/nipd5ijbbp4ybi6fzvqvoepfis11vgudaioirlwc.mp3 Los conductores se movilizaron también en Talcahuano, Coronel y en Contulmo, exigiendo al Gobierno detener las continuas alzas en el precio del diésel. https://prensa.radiobiobio.cl/wp-content/uploads/2026/11/gf74ecfkz9mbxnm6anc83vfp7kb3m0ed6jxexti5.mp3 La jornada de este miércoles podría ser clave. A las 9:30 horas está agendada una reunión en San Pedro de la Paz, donde participarán dirigentes de la Confederación Nacional de Dueños de Camiones, la Confederación del Transporte de Carga y la Federación de Transportistas de Carga de la región del Bío Bío. The post Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-c73f27ae87c1",
-    "title": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
-    "summary": "La diputada Javiera Rodríguez (REP) solicitó a la Contraloría General de la República (CGR) un pronunciamiento sobre la legalidad de la contratación de Daniel Jadue como asesor urbanístico de la Secretaría Comunal de Planificación (Secpl...",
-    "category": "Internacional",
-    "date": "2026-11-11T04:14:24.000Z",
-    "readTime": "2 min de lectura",
-    "views": 777,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
-    "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/11/diputada-javiera-rodriguez-rep-pide-a-contraloria-revisar-contrato-de-daniel-jadue-en-cerro-navia.shtml",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "La diputada Javiera Rodríguez (REP) solicitó a la Contraloría General de la República (CGR) un pronunciamiento sobre la legalidad de la contratación de Daniel Jadue como asesor urbanístico de la Secretaría Comunal de Planificación (Secpla) de Cerro Navia . El oficio, dirigido a la contralora Dorothy Pérez , pide revisar la justificación del cargo, cómo se evaluaron los antecedentes profesionales del exalcalde de Recoleta y si las condiciones del contrato se ajustan a la normativa. Recordemos que según fuentes municipales consultadas por BioBioChile , Jadue se incorporó en noviembre a media jornada, con grado 7 de la escala municipal. A partir de esa escala, la remuneración se estima en $1,3 millones brutos mensuales. La parlamentaria pidió examinar si algún vínculo personal o político pudo influir en la decisión de contratarlo. Lee también... Daniel Jadue arriba a la Municipalidad de Cerro Navia como asesor urbanístico de la Secpla Martes 03 Noviembre, 2026 | 20:17 Solicitud de revisión a Contraloría por contratación de Daniel Jadue “¿Sabían que Daniel Jadue fue contratado como asesor urbanístico en Cerro Navia? Sí, el mismo Jadue, acusado por estafa, cohecho y fraude al fisco en el caso Farmacias Populares ”, señaló Rodríguez. Asimismo, recordó que la citada causa está en etapa de preparación del juicio oral y el exalcalde, que cumple arresto domiciliario nocturno, ha sostenido su inocencia. En esa línea, el oficio también pide revisar la compatibilidad de las medidas cautelares con el desempeño de sus funciones. La parlamentaria sostuvo que las contrataciones municipales deben responder a criterios técnicos y a las necesidades de los vecinos. “ Todos tienen derecho a trabajar, pero si es en un municipio, los estándares deberían ser bastante más altos . Porque los municipios están para servir y ayudar a los vecinos, no para convertirse en agencias de empleo de los amiguitos políticos ”, agregó. En esa línea, la legisladora solicitó que Contraloría examine los antecedentes y determine si la decisión se ajustó al marco legal. The post Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-91755b900546",
-    "title": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
-    "summary": "Camioneros y colectiveros de San Antonio se sumaron la noche de este martes al paro nacional ante el alza de combustibles , interrumpiendo el tránsito en le Ruta 78 . En específico, la manifestación tiene lugar a la altura del Cruce Malv...",
-    "category": "Cultura",
-    "date": "2026-11-11T04:03:40.000Z",
-    "readTime": "2 min de lectura",
-    "views": 853,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
-    "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/11/11/camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.shtml",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Camioneros y colectiveros de San Antonio se sumaron la noche de este martes al paro nacional ante el alza de combustibles , interrumpiendo el tránsito en le Ruta 78 . En específico, la manifestación tiene lugar a la altura del Cruce Malvilla. Según información de Radio Bío Bío , los camioneros movilizados se encuentran ubicados en el sentido hacia San Antonio, mientras que los colectiveros hacia la provincia de Valparaíso. Lee también... VIDEOS | Camioneros independientes mantienen cortes en Ruta 68 en Valparaíso ante alza de combustibles Martes 10 Noviembre, 2026 | 22:19 Se trata de un nuevo grupo de transportistas que se ha adherido a la movilización, que se mantiene a nivel nacional en distintos puntos del país. El martes, unos 15 camioneros independientes iniciaron cortes de tránsito en la Ruta 68 en Valparaíso ante el alza de combustibles. La movilización, que tiene lugar en el kilómetro 100 de dicha carretera, a la altura del enlace La Pólvora, se extenderá durante la madrugada de este miércoles . Con el paso de los minutos, otro grupo de camioneros se sumó al corte en la Ruta 68 en otro punto: específicamente, a la altura del kilómetro 66 en Casablanca, en el enlace hacia la Ruta F-90 que conecta con Algarrobo . Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 The post Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso appeared first on BioBioChile ."
     ]
   }
 ];
