@@ -1,0 +1,36 @@
+{
+  "maxArticles": 36,
+  "feeds": [
+    {
+      "name": "BioBioChile",
+      "url": "https://feeds.feedburner.com/radiobiobio/NNeJ",
+      "category": "Nacional",
+      "limit": 10
+    },
+    {
+      "name": "Cooperativa",
+      "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
+      "category": "Nacional",
+      "limit": 10
+    },
+    {
+      "name": "BBC Mundo",
+      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "category": "Nacional",
+      "limit": 8
+    },
+    {
+      "name": "Xataka",
+      "url": "https://www.xataka.com/feedburner.xml",
+      "category": "Tecnología",
+      "limit": 6
+    },
+    {
+      "name": "Google News Chile",
+      "url": "https://news.google.com/rss?hl=es-419&gl=CL&ceid=CL:es-419",
+      "category": "Nacional",
+      "limit": 8
+    }
+  ],
+  "enlaces": []
+}

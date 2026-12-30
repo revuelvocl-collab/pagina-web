@@ -1,0 +1,44 @@
+name: Actualizar noticias automáticamente
+
+on:
+  schedule:
+    # Se ejecuta automáticamente cada 2 horas
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      extra_urls:
+        description: "Enlaces adicionales opcionales (separados por coma)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Recopilar noticias de portales
+        env:
+          EXTRA_URLS: ${{ github.event.inputs.extra_urls }}
+        run: node .github/scripts/fetch-news.mjs
+
+      - name: Publicar cambios en main
+        run: |
+          if git diff --quiet data.js; then
+            echo "Sin noticias nuevas"
+            exit 0
+          fi
+          git config user.name "REVUELVO Bot"
+          git config user.email "actions@github.com"
+          git add data.js
+          git commit -m "Actualización automática de noticias"
+          git push
