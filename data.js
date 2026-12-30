@@ -4,14 +4,33 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-b1e9561f396b",
+    "title": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
+    "summary": "Mauricio Brito, director del Hub Providencia , presentó Studio Lab, el primer estudio municipal gratuito pensado para que emprendedores y vecinos graben podcast, vodcast y fotografías profesionales con el fin de visibilizar sus marcas. E...",
+    "category": "Economía",
+    "date": "2026-12-30T19:54:12.000Z",
+    "readTime": "2 min de lectura",
+    "views": 972,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230165412.jpg",
+    "imageCaption": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/economia/pymes/studio-lab-providencia-abre-estudio-municipal-gratuito-de-podcast/2026-12-30/165412.html",
+    "tags": [
+      "Economía"
+    ],
+    "content": [
+      "Mauricio Brito, director del Hub Providencia , presentó Studio Lab, el primer estudio municipal gratuito pensado para que emprendedores y vecinos graben podcast, vodcast y fotografías profesionales con el fin de visibilizar sus marcas. En Esa es la Idea en Cooperativa, el ingeniero comercial resaltó que la propuesta cierra la brecha para posicionar negocios locales. Frente a estudios que cobran entre 120 mil y 150 mil pesos por capítulo, recalcó que \"no puede depender de tener plata o no si es que te puedes visibilizar a través de estas nuevas herramientas\" . Ver esta publicación en Instagram Una publicación compartida por Hub Providencia 🚀 (@hubprovidencia) Ubicado en Los Jesuitas 881, el recinto brinda equipamiento de primer nivel y apoyo técnico en sesiones de 50 minutos los lunes y martes. El representante del proyecto agregó que instruirán en edición e inteligencia artificial, pues \"no queremos que vengan una sola vez, graben su capítulo y después no aparezcan más\" . Desde diciembre, el espacio suma más de cien solicitudes sobre cultura, idiomas o finanzas, excluyendo política y religión. Brito indicó que priorizan contenidos de \"emprendimiento, microempresa, innovación, empleo, turismo\", integrando a independientes, \"un segmento que muchas veces está desatendido\" . Los interesados deben llenar el formulario difundido en Instagram y LinkedIn de Hub Providencia para evaluar su proyecto y agendar hora. \"Te queremos formar (...) para que lo que estés haciendo tenga los mejores resultados posibles y tu emprendimiento sea efectivamente exitoso\" , concluyó Brito."
+    ]
+  },
+  {
     "id": "rss-e08ee8334b37",
     "title": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
     "summary": "Diego Taveira , representante del fallecido arquero de Santos Diógenes Vinicius , entregó detalles de la tragedia ocurrida en el balneario brasileño de Búzios y reveló que el futbolista perdió la vida cuando intentaba salvar a su hijo de...",
     "category": "Deportes",
     "date": "2026-12-30T19:44:50.000Z",
     "readTime": "2 min de lectura",
-    "views": 429,
-    "featured": true,
+    "views": 171,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230164450.jpg",
     "imageCaption": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
     "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/diogenes-vinicius-se-lanzo-al-mar-sin-saber-nadar-para-salvar-a-su-hijo/2026-12-30/164450.html",
@@ -29,7 +48,7 @@ window.INITIAL_ARTICLES = [
     "category": "Tecnología",
     "date": "2026-12-30T19:21:40.000Z",
     "readTime": "3 min de lectura",
-    "views": 656,
+    "views": 769,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230162140.jpg",
     "imageCaption": "El jefe de IA de Meta se disculpó por llamar \"retrasados\" a los humanos",
@@ -48,7 +67,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:18:01.000Z",
     "readTime": "1 min de lectura",
-    "views": 333,
+    "views": 791,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161801.jpg",
     "imageCaption": "Angelo Araos dejó Unión Española y fichó en Ñublense para 2027",
@@ -67,7 +86,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:12:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 316,
+    "views": 621,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230161243.jpg",
     "imageCaption": "Matías Palavecino dejará Universidad Católica y partirá al fútbol colombiano",
@@ -86,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T19:07:46.000Z",
     "readTime": "2 min de lectura",
-    "views": 549,
+    "views": 776,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160746.jpg",
     "imageCaption": "Ola de calor al norte argentino causó 37 muertos durante la semana de Navidad",
@@ -105,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T19:06:59.000Z",
     "readTime": "2 min de lectura",
-    "views": 576,
+    "views": 325,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230160659.jpg",
     "imageCaption": "Sifup denunció \"grave incumplimiento laboral\" de Colo Colo por el pago de finiquitos",
@@ -124,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Economía",
     "date": "2026-12-30T18:58:49.000Z",
     "readTime": "1 min de lectura",
-    "views": 962,
+    "views": 896,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/imag/fotos/logo-cooperativa-cl-facebook-1200x630.jpg",
     "imageCaption": "Encapuchados intentaron quemar maquinaria en una faena forestal de Ercilla",
@@ -143,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T18:46:09.000Z",
     "readTime": "2 min de lectura",
-    "views": 396,
+    "views": 884,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230154609.jpg",
     "imageCaption": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
@@ -200,7 +219,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T18:21:33.000Z",
     "readTime": "2 min de lectura",
-    "views": 782,
+    "views": 848,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152133.jpg",
     "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afecta a viviendas",
@@ -580,7 +599,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T05:17:22.000Z",
     "readTime": "4 min de lectura",
-    "views": 573,
+    "views": 408,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014929-peter-hegseth.jpg",
     "imageCaption": "Fracasa moción de censura contra jefe del Pentágono, Pete Hegseth, en EEUU",
@@ -599,7 +618,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-11-11T04:23:19.000Z",
     "readTime": "2 min de lectura",
-    "views": 1000,
+    "views": 498,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014911-cntxt-rbb-por-unos-700-camioneros-se-movilizan-y-causan-cortes-de-ruta-en-bio-bio-hay-reunion-clave-este-miercoles.png",
     "imageCaption": "Unos 700 camioneros se movilizan y causan cortes de ruta en Bío Bío: hay reunión clave este miércoles",
@@ -618,7 +637,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T04:14:24.000Z",
     "readTime": "2 min de lectura",
-    "views": 747,
+    "views": 445,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014903-diseno-sin-titulo-2026-11-11t011229-367.png",
     "imageCaption": "Diputada Javiera Rodríguez (REP) pide a Contraloría revisar contrato de Daniel Jadue en Cerro Navia",
@@ -637,7 +656,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-11-11T04:03:40.000Z",
     "readTime": "2 min de lectura",
-    "views": 845,
+    "views": 260,
     "featured": false,
     "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014907-capturas-video-cedido-por-camioneros-y-colectiveros-de-san-antonio-se-suman-a-paro-e-interrumpen-ruta-78-en-region-de-valparaiso.png",
     "imageCaption": "Camioneros y colectiveros en San Antonio se suman a paro e interrumpen Ruta 78 en región de Valparaíso",
@@ -656,7 +675,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-11-11T02:58:00.000Z",
     "readTime": "5 min de lectura",
-    "views": 197,
+    "views": 329,
     "featured": false,
     "image": "https://s.w.org/images/core/emoji/14.0.0/72x72/1f972.png",
     "imageCaption": "\"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití",
@@ -666,25 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "El presidente de El Salvador, Nayib Bukele , aseguró este martes que fueron destruidos la casa de Wilson Joseph, líder de la pandilla armada de Haití 400 Mawozo, y el cuartel general del grupo . A través de una publicación en X, mostró un video del ataque llevado a cabo con helicópteros. El mensaje se limita a informar del supuesto operativo, sin dar una fecha de cuándo ocurrió ni si dejó heridos o muertos. “Cumplimos nuestra promesa” , expresó el mandatario, en un tuit en criollo haitiano (idioma en el que lleva varias semanas publicando sobre el tema). En la publicación asegura que fue destruida “la sede del gang (el cuartel general de la pandilla) 400 Mawozo” y agrega que “la mayoría de ellos huyeron sin siquiera intentar pelear. ¡Qué cobardes son!” . En el video se ve a dos pequeños helicópteros artillados blancos, con la bandera de El Salvador que, según las imágenes, son los encargados del ataque. La ofensiva destruyó parte de un complejo en tierra. Las tomas también muestran a personas huyendo del lugar. Según Miami Herald , la operación tuvo lugar el domingo 8 de noviembre , dejó al menos 20 muertos y fue realizada por la policía haitiana con respaldo de las tropas salvadoreñas . Nou kenbe pwomès nou… Nou detwi kay Lanmò San Jou ak katye jeneral gang 400 Mawozo a. Pifò ladan yo kouri ale san yo pa menm eseye goumen. Ala lach yo lach! https://t.co/0AVIOJRKhn &mdash; Nayib Bukele (@nayibbukele) November 10, 2026 El 6 de noviembre, Bukele preguntó a un usuario, cuyo mensaje aparece ahora como eliminado, la dirección de la supuesta casa de Lanmò San Jou. “¿Dónde está esta casa?” , preguntó el mandatario, que agregó: “Dinos la dirección exacta y la destruiremos” . Lee también... Amnistía insta a Haití y El Salvador a garantizar respeto a DD.HH. en lucha contra bandas Martes 10 Noviembre, 2026 | 08:44 Más de 2.000 soldados desplegados Las bandas armadas, que controlan la mayor parte de Puerto Príncipe, son combatidas por la Policía Nacional Haitiana (PNH) y por la Fuerza de Supresión de Pandillas (GSF, por sus siglas en inglés), cuya creación fue autorizada en septiembre de 2025 por el Consejo de Seguridad de la ONU. A esa campaña se sumó el mes pasado un contingente de más de 2.000 soldados de El Salvador, enviados por Bukele . Ello, tras la desaparición el 18 de octubre de cuatro militares salvadoreños que formaban parte de la GSF, tras ser emboscados por bandas armadas en la zona de Santo, en el distrito capitalino de Croix-des-Bouquets (noreste de la capital). Lee también... Bukele contra ONG que denunció presunto ataque salvadoreño en Haití: \"Mienten con total impunidad\" Sábado 31 Octubre, 2026 | 22:01 El ataque contra el presunto “cuartel general” de 400 Mazowo sería el primero contra un objetivo desde que el despliegue salvadoreño . El oficialista Diario El Salvador reveló que Joseph “no se encontraba en la vivienda al momento del operativo”. La ONU confirmó el pasado 2 de noviembre que recibió una carta de Joseph , quien pidió la mediación internacional para un diálogo de paz, tras la llegada a Puerto Príncipe del contingente salvadoreño. Primer ministro de Haití valora y agradece apoyo de El Salvador En tanto, esta jornada el primer ministro de Haití, Alix Didier Fils-Aimé, agradeció el apoyo de las tropas salvadoreñas y de la Fuerza de Supresión de Pandillas en la lucha contra las bandas armadas que, según dijo, está ayudando a su Gobierno a “recuperar el control del territorio”. “ Saludo el compromiso de las fuerzas salvadoreñas en la lucha contra las pandillas . La contribución de la Fuerza de Supresión de Pandillas, de la Policía Nacional de Haití, de las Fuerzas Armadas de Haití y de nuestros socios internacionales nos ha permitido reforzar nuestras operaciones sobre el terreno, recuperar control territorial y restablecer la autoridad del Estado”, escribió en redes sociales. “Mi reconocimiento al presidente Nayib Bukele por su apoyo y su compromiso en la lucha nacional contra las pandillas” , precisó Fils-Aimé, y añadió: “Haití, El Salvador, GSF: ¡el mismo combate, la misma determinación! La colaboración continúa. Las pandillas no tendrán sueño “. Esta manifestación se produce en momentos en que han aflorado divergencias entre EE.UU. y El Salvador luego de que el encargado de Negocios estadounidense en Haití, David Howell, se quejara ante el primer ministro de la falta de coordinación de los salvadoreños con la GSF en las operaciones contra las bandas armadas, según reveló el medio Axios , mientras la población civil aplaude la presencia de los centroamericanos. Lee también... Bukele muestra despliegue militar de El Salvador en Haití para misión de rescate y niega invasión Jueves 29 Octubre, 2026 | 23:12 The post \"Cumplimos\": Bukele comparte video de tropas de El Salvador destruyendo guarida de pandilla en Haití appeared first on BioBioChile ."
-    ]
-  },
-  {
-    "id": "rss-22c668b6858c",
-    "title": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
-    "summary": "Pasadas las 22:30 horas de este martes concluyó la reunión que el presidente José Antonio Kast sostuvo en Cerro Castillo con los timoneles de los partidos oficialistas. El vocero de Gobierno, Gonzalo Arenas , entregó los detalles del enc...",
-    "category": "Cultura",
-    "date": "2026-11-11T02:54:09.000Z",
-    "readTime": "5 min de lectura",
-    "views": 635,
-    "featured": false,
-    "image": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7014875-conclave-oficialista_-apoyo-_indiscutible_-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.jpg",
-    "imageCaption": "Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030",
-    "sourceUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/10/conclave-oficialista-apoyo-indiscutible-a-rabat-dialogo-con-camioneros-y-proyecto-mas-alla-de-2030.shtml",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Pasadas las 22:30 horas de este martes concluyó la reunión que el presidente José Antonio Kast sostuvo en Cerro Castillo con los timoneles de los partidos oficialistas. El vocero de Gobierno, Gonzalo Arenas , entregó los detalles del encuentro. Arenas explicó que “tuvimos reunión con el presidente, el ministro del Interior, Claudio Alvarado , y los presidentes de los partidos que apoyan al gobierno”. Sobre el desarrollo de la cita, afirmó que “fue muy interesante porque en el fondo estamos acordando acciones políticas conjuntas, de aquí a marzo ”. El vocero enumeró los temas que se abordaron en el cónclave. “Entre ellos la Ley de Presupuestos; la posible acusación constitucional contra el ministro Rabat; y también la situación en la que estamos con algunos gremios de camioneros”, precisó el secretario de Estado. Asimismo, Arenas reconoció que se trató de “una agenda bastante intensa”. Lee también... Presidente Kast reúne al oficialismo en Cerro Castillo con paro de camioneros tensionando la agenda Martes 10 Noviembre, 2026 | 20:38 Sobre la naturaleza del encuentro, el vocero sostuvo que “fueron temas tanto actuales como de proyección política de un proyecto político que queremos armar realmente con los partidos que nos apoyan”. “Quizás en un principio nos costó encontrar una forma de trabajo conjunta con los partidos de centro derecha y derecha que apoyan al gobierno. Pero yo creo que hoy día vamos a dar un paso adelante en esa organización”, señaló la autoridad. El objetivo, dijo, es “ conformarnos como un proyecto político sólido que mira más allá incluso del 2030 ”. Diálogo con los camioneros Arenas anunció que el Ejecutivo sostendrá una serie de reuniones con los dirigentes de los camioneros. Al respecto, precisó que “las agrupaciones más grandes de camioneros no están adheridas a esta movilización, están dispersos en distintas ciudades”. A renglón seguido, el vocero reconoció las dificultades logísticas del diálogo. “Va a costar un poco más, por lo tanto, reunirnos todos al mismo tiempo. Pero yo creo que ya los tenemos contactados a todos para entrar en negociaciones , o sea, conversaciones más que negociaciones”, dijo. Añadió que el objetivo es “ ver cómo solucionamos este problema ”. Lee también... \"El paro sigue en todo el país\": Camioneros y movimientos no llegan a acuerdo con el Gobierno por alza Martes 10 Noviembre, 2026 | 17:25 Del mismo modo, Arenas sostuvo que la movilización se genera “entendiendo la grave crisis que surge en algunos de ellos por el alza de los combustibles; pero bueno, es una realidad que afecta a todos los chilenos ”. En esa línea, aseguró que en el Gobierno estarán “preocupados especialmente de ellos, pero también de todos los chilenos”. En cuanto a la respuesta legislativa, el vocero afirmó que “el proyecto de ley que se ha propuesto es una rebaja o un límite al alza de los combustibles , que beneficia no solamente a los camioneros, sino que también a todos los chilenos”. Acusación constitucional y decretos de Rabat Respecto de la situación del ministro de Justicia, Arenas reafirmó que “ el apoyo al ministro Rabat es indiscutible ”. Añadió que “lo que estamos hablando es cómo enfrentamos los argumentos de la posible acusación constitucional ”. El vocero expresó la confianza del Ejecutivo en sus parlamentarios. “Estamos confiados en que todos los partidos que apoyan al gobierno van a apoyar al ministro Rabat”, aseveró. Además, afirmó que “ estamos convencidos de que no hay ninguna causal que se configure en este caso ”. Lee también... Rabat confirma plazo de 7 días para entregar decretos a Fiscalía y asegura: \"No me siento presionado\" Martes 10 Noviembre, 2026 | 14:51 Durante su exposición con la prensa, el vocero de Gobierno indicó que “estamos convencidos de que los parlamentarios nuestros van a cumplir con su obligación constitucional de rechazar una acusación que se está utilizando solamente como herramienta de amenaza política ”. Según Arenas, esa acusación no responde al juicio que establece hoy la Constitución. Sobre la entrega de los decretos vinculados a las rebajas de condenas, el vocero señaló que “ tengo entendido que el Ministerio de Justicia ya tiene el trabajo hecho y los va a entregar, si no me equivoco el día mañana ”. Agenda con los gremios El vocero también detalló otras materias que el Gobierno busca abordar con los transportistas. “La tipificación en forma más precisa: robo de camiones, la seguridad de las vías, las zonas de descanso, las indexaciones por el precio de los combustibles, los contratos ”. Sobre ellas, afirmó que “hay una serie de materias que no necesitan estar en un proyecto de ley, pero que por supuesto nos podemos comprometer”. En cuanto a las reuniones con los gremios, Arenas explicó que “como son los gremios más pequeños los que están en paro, no todos los dirigentes vienen al mismo lugar. Por supuesto, no todos tienen la misma disponibilidad de viajar”. Añadió que durante el día “ vamos a tratar de convocarlos a todos ”. Consultado por un eventual cambio de gabinete, el vocero fue categórico. “ El Presidente ha sido categórico en que aquí no hay ningún cambio de gabinete y todos los ministros cuentan con su confianza”, cerró. The post Cónclave oficialista: Apoyo \"indiscutible\" a Rabat, diálogo con camioneros y proyecto más allá de 2030 appeared first on BioBioChile ."
     ]
   }
 ];
