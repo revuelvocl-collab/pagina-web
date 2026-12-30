@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 
 const FALLBACK_IMAGES = {
   Nacional: 'assets/images/hero-city.jpg',
+  Internacional: 'assets/images/hero-city.jpg',
   Economía: 'assets/images/economy-andes.jpg',
   Tecnología: 'assets/images/tech-lab.jpg',
   Ciencia: 'assets/images/science-atacama.jpg',
@@ -49,23 +50,38 @@ function extractImage(block, rawDesc) {
   return '';
 }
 
-function classifyCategory(title, summary, defaultCat) {
+function classifyCategory(title, summary, defaultCat, url = '') {
+  const path = url.toLowerCase();
   const text = `${title} ${summary}`.toLowerCase();
-  if (/(fútbol|futbol|gol|selección|torneo|campeonato|tenis|nba|estadio|deporte|colo colo|universidad de chile|católica)/.test(text)) {
+
+  // 1. Señales directas en la URL del medio (ej: Cooperativa, BioBioChile)
+  if (/\/(deportes|futbol|tenis|basquetbol)\b/.test(path)) return 'Deportes';
+  if (/\/(mundo|internacional)\b/.test(path)) return 'Internacional';
+  if (/\/(economia|negocios|bolsillo|finanzas)\b/.test(path)) return 'Economía';
+  if (/\/(tecnologia|tecno)\b/.test(path)) return 'Tecnología';
+  if (/\/(ciencia|astronomia)\b/.test(path)) return 'Ciencia';
+  if (/\/(cultura|magazine|espectaculos|television|cine|musica|artes)\b/.test(path)) return 'Cultura';
+
+  // 2. Clasificación por contenido
+  if (/(fútbol|futbol|gol|selección|torneo|campeonato|tenis|nba|estadio|deporte|colo colo|universidad de chile|católica|fichó|fichaje|dt |entrenador|anfp|copa libertadores)/.test(text)) {
     return 'Deportes';
   }
-  if (/(dólar|ipc|inflación|economía|banco central|bolsa|mercado|peso chileno|inversión|exportación|empresa|precio|sueldo)/.test(text)) {
+  if (/(dólar|ipc|inflación|economía|banco central|bolsa|mercado|peso chileno|inversión|exportación|empresa|precio|sueldo|pib|tasa de interés|imacec|hacienda|arancel)/.test(text)) {
     return 'Economía';
   }
-  if (/(inteligencia artificial|tecnología|software|app|apple|google|microsoft|ciberseguridad|robot|celular|internet|startup)/.test(text)) {
+  if (/(inteligencia artificial|tecnología|software|app|apple|google|microsoft|ciberseguridad|robot|celular|internet|startup|smartphone|chatgpt|openai)/.test(text)) {
     return 'Tecnología';
   }
-  if (/(nasa|astronomía|ciencia|estudio científico|planeta|espacio|telescopio|vacuna|investigadores|física|biología)/.test(text)) {
+  if (/(nasa|astronomía|ciencia|estudio científico|planeta|espacio|telescopio|vacuna|investigadores|física|biología|alma |observatorio)/.test(text)) {
     return 'Ciencia';
   }
-  if (/(museo|cine|película|teatro|festival|música|libro|cultura|arte|concierto|exposición)/.test(text)) {
+  if (/(museo|cine|película|serie|televisión|television|netflix|teatro|festival|música|libro|cultura|arte|concierto|exposición|obra documental|actriz|actor|cantante)/.test(text)) {
     return 'Cultura';
   }
+  if (/(trump|putin|biden|ucrania|rusia|gaza|israel|irán|iran|china|ee\.?uu\.?|estados unidos|europa|unión europea|onu|otan|milei|lula|maduro|venezuela|argentina|brasil|perú|méxico|españa|francia|alemania|reino unido|japón|corea|vaticano|papa |casa blanca|kremlin|cuba|siria|taiwán)/.test(text)) {
+    return 'Internacional';
+  }
+
   return defaultCat || 'Nacional';
 }
 
@@ -98,7 +114,7 @@ function parseRssItems(xml, feed) {
     const parsedDate = pubDateRaw ? new Date(pubDateRaw) : new Date();
     const isoDate = Number.isNaN(parsedDate.getTime()) ? new Date().toISOString() : parsedDate.toISOString();
 
-    const category = classifyCategory(title, summary, feed.category);
+    const category = classifyCategory(title, summary, feed.category, link);
     const extractedImg = extractImage(block, rawDesc);
     const image = extractedImg || FALLBACK_IMAGES[category] || FALLBACK_IMAGES.Nacional;
 

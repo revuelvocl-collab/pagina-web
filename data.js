@@ -4,6 +4,27 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-8942fb104fc9",
+    "title": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cum...",
+    "category": "Deportes",
+    "author": "Cooperativa",
+    "date": "2026-12-30T16:42:05.000Z",
+    "readTime": "1 min de lectura",
+    "views": 999,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230134205.jpg",
+    "imageCaption": "Fuente: Cooperativa",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-sigue-armandose-para-2027-con-la-incorporacion-de-diego-valdes/2026-12-30/134205.html",
+    "tags": [
+      "Deportes",
+      "Cooperativa"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo selló este miércoles la contratación del mediocampista Diego Valdés , quien se convirtió en el tercer refuerzo del conjunto \"popular\" para la temporada 2027, luego de cumplir con los exámenes médicos y finalizar su vínculo con Vélez Sarsfield de Argentina. El futbolista de 32 años, formado en Audax Italiano , llega a Macul tras una extensa trayectoria en el extranjero, que incluyó pasos por Monarcas Morelia, Santos Laguna y América de México , club en el que conquistó cinco títulos y coincidió con el técnico Fernando Ortiz . De esta manera, Valdés se suma al delantero Arnaldo Castillo y al defensor Matías Catalán como las nuevas incorporaciones del campeón del fútbol chileno, que comenzará su pretemporada el lunes 4 de enero con miras a los desafíos nacionales y su participación en la fase de grupos de la Copa Libertadores . Una publicación compartida de Colo-Colo (@colocolooficial)"
+    ]
+  },
+  {
     "id": "rss-ba16f7aff7d2",
     "title": "El dolor de Neymar por la muerte de su compañero Diógenes",
     "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro brasileño Neymar lamentó este miércoles el fallecimiento de Diógenes Vinicius , su compañero de equipo en Santos , quien perdió la vida a los 25 años tras sufrir un accide...",
@@ -11,8 +32,8 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:39:44.000Z",
     "readTime": "2 min de lectura",
-    "views": 750,
-    "featured": true,
+    "views": 768,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230133944.jpg",
     "imageCaption": "Fuente: Cooperativa",
     "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/neymar/el-dolor-de-neymar-por-la-muerte-de-su-companero-diogenes/2026-12-30/133944.html",
@@ -32,7 +53,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:20:57.000Z",
     "readTime": "1 min de lectura",
-    "views": 130,
+    "views": 170,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -49,17 +70,17 @@ window.INITIAL_ARTICLES = [
     "id": "rss-d78a8dc41d3b",
     "title": "Con saludos de fin de año, Putin y Trump hablaron de Ucrania y Cuba",
     "summary": "Los presidentes de Estados Unidos, Donald Trump ; y Rusia, Vladímir Putin , conversaron por teléfono este 30 de diciembre, y abordaron la situación en Ucrania y Cuba , al tiempo que compartieron saludos por las fiestas de Navidad y Año N...",
-    "category": "Nacional",
+    "category": "Internacional",
     "author": "Cooperativa",
     "date": "2026-12-30T16:16:27.000Z",
     "readTime": "3 min de lectura",
-    "views": 1012,
+    "views": 762,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131627.jpg",
     "imageCaption": "Fuente: Cooperativa",
     "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/con-saludos-de-fin-de-ano-putin-y-trump-hablaron-de-ucrania-y-cuba/2026-12-30/131627.html",
     "tags": [
-      "Nacional",
+      "Internacional",
       "Cooperativa"
     ],
     "content": [
@@ -70,17 +91,17 @@ window.INITIAL_ARTICLES = [
     "id": "rss-5c74f9a87e79",
     "title": "Obra sobre el caso de Gisele Pelicot será transmitida en televisión",
     "summary": "La obra documental \"El juicio Pelicot\" , la cual aborda el conocido caso de la francesa Gisele Pelicot, será emitido en televisión abierta en el mes de enero. El montaje calificado como \"obra documental\" fue creado por Milo Rau y Servane...",
-    "category": "Nacional",
+    "category": "Cultura",
     "author": "Cooperativa",
     "date": "2026-12-30T16:12:01.000Z",
     "readTime": "2 min de lectura",
-    "views": 761,
+    "views": 920,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230131201.jpg",
     "imageCaption": "Fuente: Cooperativa",
     "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/television/obra-sobre-el-caso-de-gisele-pelicot-sera-transmitida-en-television/2026-12-30/131201.html",
     "tags": [
-      "Nacional",
+      "Cultura",
       "Cooperativa"
     ],
     "content": [
@@ -95,7 +116,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:05:14.000Z",
     "readTime": "2 min de lectura",
-    "views": 998,
+    "views": 992,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130514.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -116,7 +137,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T16:03:29.000Z",
     "readTime": "2 min de lectura",
-    "views": 997,
+    "views": 798,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130329.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -133,17 +154,17 @@ window.INITIAL_ARTICLES = [
     "id": "rss-474a4bd53648",
     "title": "Intensas lluvias en Argentina dejan varias localidades aisladas",
     "summary": "El avance de las inundaciones provocadas por las intensas lluvias asociadas al fenómeno climático de El Niño mantiene aisladas a varias poblaciones de Argentina , donde más de 20.000 personas han debido abandonar sus hogares en seis prov...",
-    "category": "Nacional",
+    "category": "Internacional",
     "author": "Cooperativa",
     "date": "2026-12-30T16:02:57.000Z",
     "readTime": "2 min de lectura",
-    "views": 990,
+    "views": 948,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230130257.jpg",
     "imageCaption": "Fuente: Cooperativa",
     "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/argentina/intensas-lluvias-en-argentina-dejan-varias-localidades-aisladas/2026-12-30/130257.html",
     "tags": [
-      "Nacional",
+      "Internacional",
       "Cooperativa"
     ],
     "content": [
@@ -158,7 +179,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T15:57:15.000Z",
     "readTime": "1 min de lectura",
-    "views": 933,
+    "views": 624,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230125715.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -179,7 +200,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cooperativa",
     "date": "2026-12-30T15:54:20.000Z",
     "readTime": "1 min de lectura",
-    "views": 365,
+    "views": 907,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230125420.jpg",
     "imageCaption": "Fuente: Cooperativa",
@@ -193,27 +214,6 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-e0125262f32c",
-    "title": "Diputada Francisca Bello está hospitalizada en San Felipe",
-    "summary": "La diputada Francisca Bello (FA) se encuentra nuevamente hospitalizada en un recinto asistencial de San Felipe, en la Región de Valparaíso. La situación fue informada por el equipo de la parlamentaria, que detalló que no \"entregarán deta...",
-    "category": "Nacional",
-    "author": "Cooperativa",
-    "date": "2026-12-30T15:39:24.000Z",
-    "readTime": "1 min de lectura",
-    "views": 374,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230123924.jpg",
-    "imageCaption": "Fuente: Cooperativa",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/politica/frente-amplio/diputada-francisca-bello-esta-hospitalizada-en-san-felipe/2026-12-30/123924.html",
-    "tags": [
-      "Nacional",
-      "Cooperativa"
-    ],
-    "content": [
-      "La diputada Francisca Bello (FA) se encuentra nuevamente hospitalizada en un recinto asistencial de San Felipe, en la Región de Valparaíso. La situación fue informada por el equipo de la parlamentaria, que detalló que no \"entregarán detalles sobre su estado de salud ni antecedentes clínicos\". \"Agradecemos la preocupación, comprensión y respeto de los medios de comunicación y de la ciudadanía. Cualquier nueva información relevante será comunicada oportunamente a través de nuestros canales oficiales \", concluyó. La diputada reveló en redes sociales a comienzos de 2026 que fue diagnosticada de un cáncer cervicouterino, que la obligó a pausar sus labores legislativas. Una de sus últimas apariciones en el Congreso Nacional fue en noviembre de este año, cuando llegó en silla de ruedas a votar a favor de la acusación constitucional contra el titular de Justicia, Fernando Rabat."
-    ]
-  },
-  {
     "id": "rss-cd101c09d472",
     "title": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones - BioBioChile",
     "summary": "Contraloría ordena sumario en la ANID por rendiciones atrasadas: aún faltan $31 mil millones BioBioChile",
@@ -221,7 +221,7 @@ window.INITIAL_ARTICLES = [
     "author": "Ciencia Chile",
     "date": "2026-12-30T15:00:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 257,
+    "views": 196,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
     "imageCaption": "Fuente: Ciencia Chile",
@@ -242,7 +242,7 @@ window.INITIAL_ARTICLES = [
     "author": "Ciencia Chile",
     "date": "2026-12-30T13:43:02.000Z",
     "readTime": "1 min de lectura",
-    "views": 335,
+    "views": 786,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
     "imageCaption": "Fuente: Ciencia Chile",
@@ -256,6 +256,27 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-56516dc35289",
+    "title": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos - BioBioChile",
+    "summary": "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile",
+    "category": "Tecnología",
+    "author": "Tecnología Chile",
+    "date": "2026-12-30T12:29:02.000Z",
+    "readTime": "1 min de lectura",
+    "views": 995,
+    "featured": false,
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdk8zc21hYzZkNnVqN2d5b0lNNDdMU0UyVlZFMU5weExNeXN3cHJFMUdKOHhiTmgtSzNrQ290dTlBZkljZUNiQ3NCc2hTd1hYZ0RuYmJhcng3YnlQeXVEdzhvZDhIN0ZqbmVJa09aLVctaHhnTVI1Tl9EU3BGU2dVdG1DRkJkNlJFMTY3VW80SFpPSkM2MktET2owWk42dV9iU0l3TGJZcUNCUXdGeEFMODRqUWw2aVdsNWloYjlBRUJFb2xGRlF0blBETzAzcmpiWENuNG1QN3FMeWdZSWRSMzk4QTBWQjBRSzhQYXdpdE4wbU1tem5qNTVPWFpFNV9vRkE?oc=5",
+    "tags": [
+      "Tecnología",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Australiano ganó múltiples premios con su debut literario y ahora investigan si usó IA en sus cuentos BioBioChile"
+    ]
+  },
+  {
     "id": "rss-7d53ed8cf98a",
     "title": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años - BioBioChile",
     "summary": "Descubren una nueva especie de mamífero que vivió en el norte de Chile hace 11 millones de años BioBioChile",
@@ -263,7 +284,7 @@ window.INITIAL_ARTICLES = [
     "author": "Ciencia Chile",
     "date": "2026-12-30T12:27:29.000Z",
     "readTime": "1 min de lectura",
-    "views": 597,
+    "views": 942,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
     "imageCaption": "Fuente: Ciencia Chile",
@@ -277,6 +298,27 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-d762945e170d",
+    "title": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA - BioBioChile",
+    "summary": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA BioBioChile",
+    "category": "Tecnología",
+    "author": "Tecnología Chile",
+    "date": "2026-12-30T11:07:19.000Z",
+    "readTime": "1 min de lectura",
+    "views": 463,
+    "featured": false,
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOXV6cjVYSDhyV2pfTjlmLXRYd0tvSlZFTFBNZkhZSzgyT1pUeXQwaGp3Nm9qdUZIU2IwS2xzMnlsbzBXTWRIalhscUZjNXcwbC0zWWZ1MmRjRkttQ0tEbWs3WmJEWHZWZldjTklDbzJNVnkxWlVBTVpoaGVia3RSVDN5T0tqM3NPR3ViNVJDMFREOWFCT2dvM3IxaEF4MG1lUEhoOXJfM3pKNXcxOWFnQ2t5VzM4dnROcjN5V1ZYdGZ5VFhTYmlhWTRyc2FNTjBHbl9YcVA2TjhsQ1BNcS0weVJZM2tha0xlN05GZGI2ckp1a05iaWV0Uno5TW45RndKNWxWUC02M3hRZHhzR3Y4?oc=5",
+    "tags": [
+      "Tecnología",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA BioBioChile"
+    ]
+  },
+  {
     "id": "rss-26e35dc4841b",
     "title": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas - BioBioChile",
     "summary": "Perforan perla de 18,83 quilates y resuelven misterio que por más de 300 años intrigó a naturalistas BioBioChile",
@@ -284,7 +326,7 @@ window.INITIAL_ARTICLES = [
     "author": "Ciencia Chile",
     "date": "2026-12-30T10:57:51.000Z",
     "readTime": "1 min de lectura",
-    "views": 914,
+    "views": 166,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
     "imageCaption": "Fuente: Ciencia Chile",
@@ -305,7 +347,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cultura Chile",
     "date": "2026-12-30T01:54:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 279,
+    "views": 1011,
     "featured": false,
     "image": "assets/images/culture-museum.jpg",
     "imageCaption": "Fuente: Cultura Chile",
@@ -326,7 +368,7 @@ window.INITIAL_ARTICLES = [
     "author": "Deportes Chile",
     "date": "2026-12-30T01:24:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 941,
+    "views": 214,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Deportes Chile",
@@ -347,7 +389,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cultura Chile",
     "date": "2026-12-30T01:15:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 214,
+    "views": 302,
     "featured": false,
     "image": "assets/images/culture-museum.jpg",
     "imageCaption": "Fuente: Cultura Chile",
@@ -368,7 +410,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cultura Chile",
     "date": "2026-12-30T00:52:53.000Z",
     "readTime": "1 min de lectura",
-    "views": 286,
+    "views": 366,
     "featured": false,
     "image": "assets/images/culture-museum.jpg",
     "imageCaption": "Fuente: Cultura Chile",
@@ -384,43 +426,22 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-66e39df25096",
     "title": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial - BioBioChile",
-    "summary": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile Jefe de IA de Meta dijo que la IA superará a humanos, contradiciendo a Zuckerberg Yahoo Finanzas Trató a los humanos de «r...",
+    "summary": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile",
     "category": "Tecnología",
-    "author": "Economía Chile",
+    "author": "Tecnología Chile",
     "date": "2026-12-29T23:45:33.000Z",
     "readTime": "1 min de lectura",
-    "views": 664,
+    "views": 228,
     "featured": false,
     "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Economía Chile",
+    "imageCaption": "Fuente: Tecnología Chile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOGQ1R3p3V1FFUm8xekxJeXdkNXo5M1BEZjZzTzJWbF9SLTV0bjVVM2RQTExZYkFGNkdwRTJxd1dBVzlsZWFEd0VOdEZrcEp4UHVCbk1FTmVnei1VVVNlUkpIUktzejIyS2FaOHhLMUtoMndkNHQyM1dScmlfM1lDZUpJcHFybTdTWFU0d1duSklMLVlMZkxMYXRHOTQ2OFRQcEJoOWQxMnd1Qnl6ZTQ3MnNYV0VrdzVFdnpVVUpOUnRLdHpVUUpmN09DX056NExjZlB0a2d6dDJPQ0hkS21HamM4cmNMOVNKRmI1c1F0NFluTUZheXREcGpNdUxTTzFSakZoeUltYjYtaFdyU3oxZ0c1NXRuV0U?oc=5",
     "tags": [
       "Tecnología",
-      "Economía Chile"
+      "Tecnología Chile"
     ],
     "content": [
-      "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile Jefe de IA de Meta dijo que la IA superará a humanos, contradiciendo a Zuckerberg Yahoo Finanzas Trató a los humanos de «retardados»: Jefe de IA de Meta pide disculpas tras filtrarse audio sobre los humanos Pisapapeles Director de IA de Meta: la inteligencia artificial podría concentrar la riqueza y transformar la economía Columna Digital El jefe de IA de Meta pide perdón por el audio que llama estúpidos a los humanos Pasquale Pillitteri"
-    ]
-  },
-  {
-    "id": "rss-ab00d1ab7eee",
-    "title": "Sector eléctrico en picada contra el Coordinador tras medidas para fortalecer la red: acusan restricción a renovables y fuerte aumento de costos - La Tercera",
-    "summary": "Sector eléctrico en picada contra el Coordinador tras medidas para fortalecer la red: acusan restricción a renovables y fuerte aumento de costos La Tercera Chile establece límites operativos para las renovables y los BESS y abre un debat...",
-    "category": "Economía",
-    "author": "Economía Chile",
-    "date": "2026-12-29T23:40:00.000Z",
-    "readTime": "1 min de lectura",
-    "views": 150,
-    "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Fuente: Economía Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVU5TTDduaC10NDhGYWxvdkRScXk4bzhfQkRXZVQ5MTQ4YXZiWHZhQW5FSmhYUW9wQUpReWVKU1hQeHRnOW01b3ZKN1Q0cWxXbGYxbDJ4Z1hhRlNpNWhpalFlRGlCSVpnMGlVRFhuNmlGeUxMSVhMc3RMc0xiOHNmZE5IdDRDYzhNMUtCeThMY2h6YnZXbXBIVUZCSzY0WDZJYmp0TWVjUzlqZFJUQ0doUFZpc2FQOWs1SHFyaEVWdVF3U2IxejRtaU5wRGJwYkp2MzVQeEcxb041TU9CT1dFVGMzUWtKN2EtV0FZcG1NcEltX2VJcDlqTE5LSF8tTjlUb09rSWFuTFZmc2xQWHNQdFZ3?oc=5",
-    "tags": [
-      "Economía",
-      "Economía Chile"
-    ],
-    "content": [
-      "Sector eléctrico en picada contra el Coordinador tras medidas para fortalecer la red: acusan restricción a renovables y fuerte aumento de costos La Tercera Chile establece límites operativos para las renovables y los BESS y abre un debate técnico con los privados Energía Estratégica Coordinador adopta medidas preventivas para resguardar la seguridad del sistema ante acelerada transformación tecnológica G5noticias Coordinador identifica instalaciones de transmisión que requieren mejoras para resguardar la seguridad del sistema Electrominería Coordinador Eléctrico implementa medidas preventivas por expansión de energías renovables Reporte Minero"
+      "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial BioBioChile"
     ]
   },
   {
@@ -431,7 +452,7 @@ window.INITIAL_ARTICLES = [
     "author": "Deportes Chile",
     "date": "2026-12-29T22:44:09.000Z",
     "readTime": "1 min de lectura",
-    "views": 939,
+    "views": 629,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Deportes Chile",
@@ -448,17 +469,17 @@ window.INITIAL_ARTICLES = [
     "id": "rss-6e17ee4549ac",
     "title": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" - BioBioChile",
     "summary": "JC Rodríguez confirma quiebre amoroso con Natu Pau: \"Estoy soltero, todo lo demás son chismes\" BioBioChile Julio César Rodríguez aclara rumores sobre posible relación con la modelo argentina Barbie Muriel BioBioChile Julio César Rodrígue...",
-    "category": "Cultura",
+    "category": "Internacional",
     "author": "Cultura Chile",
     "date": "2026-12-29T22:34:22.000Z",
     "readTime": "1 min de lectura",
-    "views": 396,
+    "views": 960,
     "featured": false,
-    "image": "assets/images/culture-museum.jpg",
+    "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Cultura Chile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaW5mX1FDY0x0Zkw3QU9wMHhMOUVBZTE2djRPbE1aMWR6dmxJTTRMZkVqWElPMnFvQS0zeWFDTVF6M2loMjZ3eGNPRE8wdzlFZzRPM19qRzFIX1dxb2NKdHRRSmozeWlybmpQTXZDeVpkcDBobDRZSXVScnZRRTlZWjBuRERIbHkzc0gyRzZseHVld0VzdUl4dXBoNExpdFBOZ0JNUW1jemk0RUkzdzlYMG1SVkhaV0lRa2YwYnp0R3ZzVU5zQUR1cC05WEFKaHdCTEhmYVRldnZLRmZzakFNU0hiV2lZM0U?oc=5",
     "tags": [
-      "Cultura",
+      "Internacional",
       "Cultura Chile"
     ],
     "content": [
@@ -473,7 +494,7 @@ window.INITIAL_ARTICLES = [
     "author": "Deportes Chile",
     "date": "2026-12-29T22:30:41.000Z",
     "readTime": "1 min de lectura",
-    "views": 536,
+    "views": 154,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Deportes Chile",
@@ -487,6 +508,27 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-0535ba6d51cd",
+    "title": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb - BioBioChile",
+    "summary": "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile",
+    "category": "Tecnología",
+    "author": "Tecnología Chile",
+    "date": "2026-12-29T21:55:45.000Z",
+    "readTime": "1 min de lectura",
+    "views": 618,
+    "featured": false,
+    "image": "assets/images/tech-lab.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWmlCQXI1NW80VjFaZHA1UE1XWjRBNFdEdnZjRGVTN29NUlgyMEpDWl85MS1HRFM2ajVxT0xnSk9pUW1lMkRnVXpPY1ZCZk5WQUZYcV9jZDREcGhJT0tldmt3Nzk0bGtDbEszN29mV1BhS0NHX3E3VDlGYXdHazlSZGx5ejcwUWJCSnNMYWhiNERmYksyTUdXS0lwNVFHRlNLT0ZoN2UyZHA3TzFZc280NFZFRFowVDRwM2dQNFFLZ1FVeVNVaVcyMVRBbHRMdUcwREdVMVVvUGVsejRYYzE5NFZlam5Xc1k?oc=5",
+    "tags": [
+      "Tecnología",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Una casa de fantasía: comediante denuncia engaño por fotos retocadas con IA en Airbnb BioBioChile"
+    ]
+  },
+  {
     "id": "rss-af1d2f6dfa2a",
     "title": "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial - AS Chile",
     "summary": "Jugó en dos grandes de Chile y ahora se convirtió en el tapado de Wanderers: presentación oficial AS Chile Santiago Wanderers sigue agitando el mercado chileno: defensor con pasos en la U y la UC arriba al puerto ADN Radio Felipe Gutiérr...",
@@ -494,7 +536,7 @@ window.INITIAL_ARTICLES = [
     "author": "Deportes Chile",
     "date": "2026-12-29T21:31:07.000Z",
     "readTime": "1 min de lectura",
-    "views": 992,
+    "views": 257,
     "featured": false,
     "image": "assets/images/economy-andes.jpg",
     "imageCaption": "Fuente: Deportes Chile",
@@ -515,7 +557,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T21:10:22.000Z",
     "readTime": "1 min de lectura",
-    "views": 460,
+    "views": 766,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Google News Chile",
@@ -536,7 +578,7 @@ window.INITIAL_ARTICLES = [
     "author": "Deportes Chile",
     "date": "2026-12-29T21:00:25.000Z",
     "readTime": "1 min de lectura",
-    "views": 804,
+    "views": 818,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Deportes Chile",
@@ -557,7 +599,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T20:44:34.000Z",
     "readTime": "1 min de lectura",
-    "views": 494,
+    "views": 330,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Google News Chile",
@@ -571,27 +613,6 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-adf4dd1cedcf",
-    "title": "Servicio de Impuestos Internos en alerta por nueva estafa: envían correos falsos suplantando al SII - BioBioChile",
-    "summary": "Servicio de Impuestos Internos en alerta por nueva estafa: envían correos falsos suplantando al SII BioBioChile",
-    "category": "Economía",
-    "author": "Economía Chile",
-    "date": "2026-12-29T20:35:28.000Z",
-    "readTime": "1 min de lectura",
-    "views": 863,
-    "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Fuente: Economía Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOLVFrTUlEMlV6ejZPUUxKalRIX1FtWnVMc2M3S2xOVEszZlNjTklEaTEtajl3WEpBcHlmVlE4YjhLOEtVajFKVmtKQ21JY1BFLURIMXZfZThmOVN3MjYwV29Ia2xuVGVzSlpUNDdtOVFseUw2WlZ4YW5XWkNvdENXU1BRek9mcm1qZFJyaENwMkJCV21wTTU4aWJUOXMxcjlyWElXdmRtWGp4M3JYVC1YbU1iU1FibDhnNy1zd2lLXzZ5YUFMZERlYkFRWFdBOVVKM3k5UFlOQUxqOWEtTzNSeFZuR2FabUt0U3NsRWVNME10d1Y3eU1IUzJzMGlHcHZQ?oc=5",
-    "tags": [
-      "Economía",
-      "Economía Chile"
-    ],
-    "content": [
-      "Servicio de Impuestos Internos en alerta por nueva estafa: envían correos falsos suplantando al SII BioBioChile"
-    ]
-  },
-  {
     "id": "rss-a5931b7dceda",
     "title": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» - RadioActiva 92.5",
     "summary": "Fran García-Huidobro pierde la paciencia con conocido actor chileno: «Te podría haber puesto una querella de este porte…» RadioActiva 92.5 Lo remató revelando audios que delatan engaño: Pato Torres explotó y desmintió en vivo a Juan Pabl...",
@@ -599,7 +620,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cultura Chile",
     "date": "2026-12-29T20:20:45.000Z",
     "readTime": "1 min de lectura",
-    "views": 531,
+    "views": 734,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
     "imageCaption": "Fuente: Cultura Chile",
@@ -613,45 +634,45 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-aad134861823",
-    "title": "La startup de IA que vale US$5.000 millones llegó a Chile: qué tareas automatiza y qué pasa con los trabajadores - The Clinic",
-    "summary": "La startup de IA que vale US$5.000 millones llegó a Chile: qué tareas automatiza y qué pasa con los trabajadores The Clinic",
-    "category": "Tecnología",
-    "author": "Economía Chile",
-    "date": "2026-12-29T19:47:40.000Z",
-    "readTime": "1 min de lectura",
-    "views": 130,
-    "featured": false,
-    "image": "assets/images/tech-lab.jpg",
-    "imageCaption": "Fuente: Economía Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUtxMzhsd3VDM2Nzc25MeG9vdXN1MGh6M1dCb2YyZlRlZ24ydlc2ZTYzWWhmMG4xcnVQX3JsMTRoQW9NMnpZZkFfVXIxcVJ2d3pXYkhEUUN4QTVpTjFkdC03LWwwMTJwN0FIVTdDN1JBT3NFOGlCUjYxZ1FneGo4Qi0yNFJBT2o4S05zQnNvd2xwcU9acmc?oc=5",
-    "tags": [
-      "Tecnología",
-      "Economía Chile"
-    ],
-    "content": [
-      "La startup de IA que vale US$5.000 millones llegó a Chile: qué tareas automatiza y qué pasa con los trabajadores The Clinic"
-    ]
-  },
-  {
     "id": "rss-0c0c6aca9859",
     "title": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba - El Mostrador",
     "summary": "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cu...",
-    "category": "Nacional",
+    "category": "Internacional",
     "author": "Google News Chile",
     "date": "2026-12-29T19:27:32.000Z",
     "readTime": "1 min de lectura",
-    "views": 657,
+    "views": 194,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Google News Chile",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOci1vd0puN2kzVkpFbFRvMmN4UFlHNVJ2SThpLTNJVGJHRHlmbGdUY0REWW9RUWRzODRwOUdrOVZrWjRaVnlvaUk0dXc0TWp2anVkZUFWNHhmRk1NUVltaFFEVGFaN3k5Ym5LTXJDV3lHMTRUYjZzVXIwSHdZNF93SEMzZE5mYkxuZW12eFdOQjBIRmJnbzRQbE5oTDJfYlFKYWZxQThrb3k4TzVZRXN4U0N3MWtHNEVJcVdwRFVOVEViU2prYUp6WlpzUkxaa0FJSWEyRllB?oc=5",
     "tags": [
-      "Nacional",
+      "Internacional",
       "Google News Chile"
     ],
     "content": [
       "Ni con Trump ni contra Trump: Kast enfrenta presiones por su respuesta al ataque a Cuba El Mostrador EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\" BioBioChile Excanciller Valdés cuestiona postura del Gobierno tras ataque de EE. UU. a Cuba: “Es una declaración ni fu ni fa” CNN Chile Las fotos de drones cubanos presentadas por Trump y por qué ahora son su flanco más débil Ex-ante Parlamentarios del PC y organizaciones exigen al Gobierno condenar el ataque de EE.UU. a Cuba Universidad de Chile"
+    ]
+  },
+  {
+    "id": "rss-e3eedc4970fa",
+    "title": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon - BioBioChile",
+    "summary": "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon BioBioChile",
+    "category": "Economía",
+    "author": "Tecnología Chile",
+    "date": "2026-12-29T19:21:29.000Z",
+    "readTime": "1 min de lectura",
+    "views": 792,
+    "featured": false,
+    "image": "assets/images/economy-andes.jpg",
+    "imageCaption": "Fuente: Tecnología Chile",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTFUzN3VqaUdMVmJhRWs2ZXE1bF9IalhVaDJQX3hEMUQ2RGNRT1JUaGF1WHM1R0pQZ29OTGNNajZhTDl4elFRTWg1R3ljdUs4a2pNc3dhZG1VZFlESThXd2RCMi1XNGxWMmVLWFdQamNaM1ExOV9wVkhpUUhrUm53Vl9GdGxqLW1jcGJ2SWkyVkY0NDU4b1o4LWtTXzFObVltWUVGWndETk1ISXozUWpZRlZrVWFBN25OTkZhNUQyOTNXckFLWHhHd1NocGl3WjR5bE9HMlYyVEhvNWRFbWs0dm5CSUt4VXVTaWROVWZxOXNVejQyWVFTZm5CYkxJOG9JSmJsUQ?oc=5",
+    "tags": [
+      "Economía",
+      "Tecnología Chile"
+    ],
+    "content": [
+      "Armas cubanas publicadas por EEUU para justificar ataque se venderían a cerca de 67 dólares por Amazon BioBioChile"
     ]
   },
   {
@@ -662,7 +683,7 @@ window.INITIAL_ARTICLES = [
     "author": "Deportes Chile",
     "date": "2026-12-29T19:10:00.000Z",
     "readTime": "1 min de lectura",
-    "views": 377,
+    "views": 504,
     "featured": false,
     "image": "assets/images/sports-stadium.jpg",
     "imageCaption": "Fuente: Deportes Chile",
@@ -683,7 +704,7 @@ window.INITIAL_ARTICLES = [
     "author": "Ciencia Chile",
     "date": "2026-12-29T17:27:47.000Z",
     "readTime": "1 min de lectura",
-    "views": 120,
+    "views": 658,
     "featured": false,
     "image": "assets/images/science-atacama.jpg",
     "imageCaption": "Fuente: Ciencia Chile",
@@ -704,7 +725,7 @@ window.INITIAL_ARTICLES = [
     "author": "Cultura Chile",
     "date": "2026-12-29T16:47:23.000Z",
     "readTime": "1 min de lectura",
-    "views": 634,
+    "views": 421,
     "featured": false,
     "image": "assets/images/economy-andes.jpg",
     "imageCaption": "Fuente: Cultura Chile",
@@ -718,27 +739,6 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
-    "id": "rss-5f0740f0c48e",
-    "title": "Minería chilena en alerta: cierra 2026 con la peor producción de cobre en más de dos décadas - BioBioChile",
-    "summary": "Minería chilena en alerta: cierra 2026 con la peor producción de cobre en más de dos décadas BioBioChile Los brotes verdes que no podemos dejar morir Forbes Chile Producir o proteger: el falso dilema de la minería noticiaslosrios.cl Mine...",
-    "category": "Economía",
-    "author": "Economía Chile",
-    "date": "2026-12-29T13:20:21.000Z",
-    "readTime": "1 min de lectura",
-    "views": 423,
-    "featured": false,
-    "image": "assets/images/economy-andes.jpg",
-    "imageCaption": "Fuente: Economía Chile",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLWhmbWw5X0c4aEd2YTdQQUNQUUlFcjRtbVMwbHV2alZmNFhqazhKWTZyS3VyMzJVQlhySEFSNXQ0LVJERkZrVzJyN09vYVJFaUYwQTNiZHpMOGZ4SmM1VGRYSDJKSE9YbTltRXNBbEtsalBQVTZfLVE3TXYzMU1MT1JRSG5EVXhRYUtMang4blExbU9mcEphNWEzbGtNUk1QSXB4a2dsLWxaU1ZIdnc1alFfYW5FRFJrb2h4bEFpVkQ2NjRNbDBGS18wTGF0NVFaVlpKVWMwcXZGTTRkUjkxd3ZxRHRUT1NuY09kUHJtRDdQZV9CcndQZWtBMG93SnJBdW9qMQ?oc=5",
-    "tags": [
-      "Economía",
-      "Economía Chile"
-    ],
-    "content": [
-      "Minería chilena en alerta: cierra 2026 con la peor producción de cobre en más de dos décadas BioBioChile Los brotes verdes que no podemos dejar morir Forbes Chile Producir o proteger: el falso dilema de la minería noticiaslosrios.cl Minería 2027: buen precio, pero ¿alcanzará el cobre? El Martutino Cochilco proyecta caída de 8,4% en producción de cobre y recuperación parcial para 2027 Prensa Digital"
-    ]
-  },
-  {
     "id": "rss-80d5fd1a38c0",
     "title": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro” - ADN Radio",
     "summary": "Crisis del Mapocho: ministra Chomali plantea revisar norma de riego y advierte que agricultores podrían “cambiar de rubro” ADN Radio Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\" Bio...",
@@ -746,7 +746,7 @@ window.INITIAL_ARTICLES = [
     "author": "Google News Chile",
     "date": "2026-12-29T12:19:16.000Z",
     "readTime": "1 min de lectura",
-    "views": 359,
+    "views": 230,
     "featured": false,
     "image": "assets/images/hero-city.jpg",
     "imageCaption": "Fuente: Google News Chile",
