@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Base de datos inicial de noticias — El Meridiano
+   Base de datos inicial de noticias — REVUELVO
    ========================================================================== */
 
 window.INITIAL_ARTICLES = [

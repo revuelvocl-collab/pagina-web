@@ -1,14 +1,14 @@
 /* ==========================================================================
-   El Meridiano — Lógica Interactiva del Portal de Noticias
+   REVUELVO — Lógica Interactiva del Portal de Noticias
    ========================================================================== */
 
 (() => {
   const STORAGE_KEYS = {
-    ARTICLES: 'meridiano_articles_v1',
-    BOOKMARKS: 'meridiano_bookmarks_v1',
-    COMMENTS: 'meridiano_comments_v1',
-    THEME: 'meridiano_theme_v1',
-    SUBSCRIBED: 'meridiano_subscribed_v1'
+    ARTICLES: 'revuelvo_articles_v1',
+    BOOKMARKS: 'revuelvo_bookmarks_v1',
+    COMMENTS: 'revuelvo_comments_v1',
+    THEME: 'revuelvo_theme_v1',
+    SUBSCRIBED: 'revuelvo_subscribed_v1'
   };
 
   // Estado de la aplicación
