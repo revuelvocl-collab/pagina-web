@@ -4,7 +4,7 @@
 
 (() => {
   const STORAGE_KEYS = {
-    ARTICLES: 'revuelvo_articles_v1',
+    VIEWS: 'revuelvo_views_v1',
     BOOKMARKS: 'revuelvo_bookmarks_v1',
     COMMENTS: 'revuelvo_comments_v1',
     THEME: 'revuelvo_theme_v1',
@@ -16,6 +16,7 @@
     articles: [],
     bookmarks: [],
     comments: {},
+    viewsMap: {},
     category: 'todas',
     searchQuery: '',
     sortBy: 'recent',
@@ -87,14 +88,6 @@
     savedCloseBtn: document.getElementById('saved-close-btn'),
     savedList: document.getElementById('saved-list'),
 
-    // Modal Publicar
-    publishToggleBtn: document.getElementById('btn-publish-toggle'),
-    footerPublishBtn: document.getElementById('footer-publish-btn'),
-    publishModal: document.getElementById('publish-modal'),
-    publishCloseBtn: document.getElementById('publish-close-btn'),
-    publishCancelBtn: document.getElementById('publish-cancel-btn'),
-    publishForm: document.getElementById('publish-form'),
-
     // Modal Suscripción
     newsletterOpenBtn: document.getElementById('btn-newsletter-open'),
     footerNewsletterBtn: document.getElementById('footer-newsletter-btn'),
@@ -120,10 +113,13 @@
 
   function loadStorage() {
     try {
-      const savedArticles = JSON.parse(localStorage.getItem(STORAGE_KEYS.ARTICLES));
-      state.articles = Array.isArray(savedArticles) && savedArticles.length > 0
-        ? savedArticles
-        : [...window.INITIAL_ARTICLES];
+      const savedViews = JSON.parse(localStorage.getItem(STORAGE_KEYS.VIEWS));
+      state.viewsMap = savedViews && typeof savedViews === 'object' ? savedViews : {};
+
+      state.articles = [...window.INITIAL_ARTICLES].map((art) => ({
+        ...art,
+        views: Math.max(art.views || 0, state.viewsMap[art.id] || 0)
+      }));
 
       const savedBookmarks = JSON.parse(localStorage.getItem(STORAGE_KEYS.BOOKMARKS));
       state.bookmarks = Array.isArray(savedBookmarks) ? savedBookmarks : [];
@@ -142,11 +138,15 @@
       state.articles = [...window.INITIAL_ARTICLES];
       state.bookmarks = [];
       state.comments = {};
+      state.viewsMap = {};
     }
   }
 
   function saveArticles() {
-    localStorage.setItem(STORAGE_KEYS.ARTICLES, JSON.stringify(state.articles));
+    state.articles.forEach((art) => {
+      state.viewsMap[art.id] = art.views || 0;
+    });
+    localStorage.setItem(STORAGE_KEYS.VIEWS, JSON.stringify(state.viewsMap));
   }
 
   function saveBookmarks() {
@@ -521,18 +521,8 @@
   }
 
   /* --------------------------------------------------------------------------
-     Publicar Nueva Noticia & Suscripción
+     Suscripción al boletín
      -------------------------------------------------------------------------- */
-  function openPublishModal() {
-    el.publishModal.hidden = false;
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closePublishModal() {
-    el.publishModal.hidden = true;
-    document.body.style.overflow = '';
-  }
-
   function openNewsletterModal() {
     el.newsletterModal.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -697,58 +687,6 @@
       if (e.target === el.savedDrawer) closeSavedDrawer();
     });
 
-    // Modal publicar
-    el.publishToggleBtn.addEventListener('click', openPublishModal);
-    el.footerPublishBtn.addEventListener('click', openPublishModal);
-    el.publishCloseBtn.addEventListener('click', closePublishModal);
-    el.publishCancelBtn.addEventListener('click', closePublishModal);
-    el.publishModal.addEventListener('click', (e) => {
-      if (e.target === el.publishModal) closePublishModal();
-    });
-
-    el.publishForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const title = document.getElementById('pub-title').value.trim();
-      const category = document.getElementById('pub-category').value;
-      const author = document.getElementById('pub-author').value.trim();
-      const image = document.getElementById('pub-image').value;
-      const summary = document.getElementById('pub-summary').value.trim();
-      const rawContent = document.getElementById('pub-content').value.trim();
-
-      const paragraphs = rawContent
-        .split(/\n\s*\n/)
-        .map((p) => p.trim())
-        .filter(Boolean);
-
-      const words = rawContent.split(/\s+/).length;
-      const readMins = Math.max(1, Math.ceil(words / 180));
-
-      const newArticle = {
-        id: `art-${Date.now()}`,
-        title,
-        summary,
-        category,
-        author,
-        date: new Date().toISOString(),
-        timeLabel: 'Recién publicado',
-        readTime: `${readMins} min de lectura`,
-        views: 1,
-        featured: false,
-        image,
-        imageCaption: title,
-        tags: [category, 'Redacción'],
-        content: paragraphs.length > 0 ? paragraphs : [rawContent]
-      };
-
-      state.articles.unshift(newArticle);
-      saveArticles();
-      el.publishForm.reset();
-      closePublishModal();
-      resetFilters();
-      renderAll();
-      showToast('Noticia publicada en portada');
-    });
-
     // Boletín
     el.newsletterOpenBtn.addEventListener('click', openNewsletterModal);
     el.footerNewsletterBtn.addEventListener('click', openNewsletterModal);
@@ -780,7 +718,6 @@
       if (e.key !== 'Escape') return;
       if (!el.articleModal.hidden) closeArticleModal();
       if (!el.savedDrawer.hidden) closeSavedDrawer();
-      if (!el.publishModal.hidden) closePublishModal();
       if (!el.newsletterModal.hidden) closeNewsletterModal();
     });
   }

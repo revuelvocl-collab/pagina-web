@@ -55,9 +55,6 @@
       </a>
 
       <div class="masthead-actions">
-        <button id="btn-publish-toggle" class="btn btn-secondary btn-sm" type="button">
-          + Publicar nota
-        </button>
         <button id="btn-newsletter-open" class="btn btn-primary btn-sm" type="button">
           Suscribirse
         </button>
@@ -279,62 +276,6 @@
       </div>
     </div>
   </aside>
-
-  <!-- Modal para publicar nueva noticia (Redacción) -->
-  <div id="publish-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="publish-modal-title" hidden>
-    <div class="modal-dialog modal-form">
-      <div class="modal-sticky-bar">
-        <h2 id="publish-modal-title" class="modal-form-title">Redacción: Publicar nueva noticia</h2>
-        <button id="publish-close-btn" class="icon-close-btn" type="button" aria-label="Cerrar formulario">&times;</button>
-      </div>
-      <form id="publish-form" class="editorial-form">
-        <div class="form-group">
-          <label for="pub-title">Titular</label>
-          <input id="pub-title" type="text" required placeholder="Ej: Nuevo observatorio astronómico inicia operaciones en el norte" maxlength="140">
-        </div>
-        <div class="form-grid-2">
-          <div class="form-group">
-            <label for="pub-category">Sección</label>
-            <select id="pub-category" required>
-              <option value="Nacional">Nacional</option>
-              <option value="Economía">Economía</option>
-              <option value="Tecnología">Tecnología</option>
-              <option value="Ciencia">Ciencia</option>
-              <option value="Cultura">Cultura</option>
-              <option value="Deportes">Deportes</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="pub-author">Autor / Periodista</label>
-            <input id="pub-author" type="text" required placeholder="Ej: Camila Rojas" maxlength="60">
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="pub-image">Fotografía de portada</label>
-          <select id="pub-image" required>
-            <option value="assets/images/hero-city.jpg">Ciudad y arquitectura moderna</option>
-            <option value="assets/images/economy-andes.jpg">Economía y energía solar</option>
-            <option value="assets/images/tech-lab.jpg">Laboratorio de tecnología y robótica</option>
-            <option value="assets/images/science-atacama.jpg">Observatorio astronómico en Atacama</option>
-            <option value="assets/images/culture-museum.jpg">Museo y arte contemporáneo</option>
-            <option value="assets/images/sports-stadium.jpg">Estadio y deportes</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="pub-summary">Bajada / Resumen</label>
-          <textarea id="pub-summary" rows="2" required placeholder="Breve síntesis informativa que aparecerá en la portada..." maxlength="260"></textarea>
-        </div>
-        <div class="form-group">
-          <label for="pub-content">Cuerpo de la noticia</label>
-          <textarea id="pub-content" rows="5" required placeholder="Redacta el desarrollo completo de la noticia. Separa los párrafos con una línea en blanco."></textarea>
-        </div>
-        <div class="form-actions">
-          <button id="publish-cancel-btn" class="btn btn-ghost" type="button">Cancelar</button>
-          <button class="btn btn-primary" type="submit">Publicar en portada</button>
-        </div>
-      </form>
-    </div>
-  </div>
 
   <!-- Modal de suscripción al boletín -->
   <div id="newsletter-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="newsletter-modal-title" hidden>
