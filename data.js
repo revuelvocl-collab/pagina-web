@@ -4,14 +4,52 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-f3af624fa540",
+    "title": "Metro anticipa que la futura Línea 7 descongestionará en un 25% la Línea 1",
+    "summary": "El gerente general de Metro de Santiago, Felipe Bravo , anticipó en Cooperativa que la futura Línea 7 del tren subterráneo , que será inaugurada en 2028, descongestionará en cerca de un 25% la Línea 1 . \" La Línea 7 es una tremenda notic...",
+    "category": "Nacional",
+    "date": "2026-12-30T23:46:17.000Z",
+    "readTime": "4 min de lectura",
+    "views": 842,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230204617.jpg",
+    "imageCaption": "Metro anticipa que la futura Línea 7 descongestionará en un 25% la Línea 1",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/transportes/metro/metro-anticipa-que-la-futura-linea-7-descongestionara-en-un-25-la-linea/2026-12-30/204617.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "El gerente general de Metro de Santiago, Felipe Bravo , anticipó en Cooperativa que la futura Línea 7 del tren subterráneo , que será inaugurada en 2028, descongestionará en cerca de un 25% la Línea 1 . \" La Línea 7 es una tremenda noticia para la ciudad , y no solo para el millón y medio de personas que vive a lo largo de ella -en las comunas de Cerro Navia, Quinta Normal, Recoleta, Santiago, Providencia, Las Condes y Vitacura- c on una reducción de viaje muy importante , pero además es muy importante para el resto de la red, porque nos va a permitir descongestionar la Línea 1 en aproximadamente un 25% \", destacó en Lo que Queda del Día . Lo anterior se explica porque las estaciones Puente Cal y Canto (Línea 2 y Línea 3) y Baquedano (Línea 1 y Línea 5) \"van a ser estaciones de combinación múltiple\" con la apertura de este nuevo tramo, mientras que \" Pedro de Valdivia va a permitir combinar entre Línea 1 y Línea 7 , e Isidora Goyenechea también va a descargar la estación Manquehue de la Línea 1\". Con todo, \" la Línea 7 va a correr en paralelo como una especie de 'línea exprés': con pocas estaciones, con mucha mayor velocidad de desplazamiento que la Línea 1, y eso va a generar una mucha mejor condición de servicio para todos los pasajeros de la red, porque sabemos que el 40% de los viajes que se realizan pasan en algún minuto por la Línea 1\", observó. En cuanto a los avances de este proyecto , Bravo relevó que \"precisamente hoy (miércoles) hubo un hito muy importante en la Línea 7, con el decimoséptimo encuentro de túneles; ya tenemos 22 kilómetros construidos de los 26 que abarca . Vamos avanzando de manera bien acelerada (porque) ya tenemos un 50% de avance de esa línea\". Hoy estuvimos en el pique de Puente Cal y Canto, para ser parte del último encuentro de túneles del año de #L7. Un nuevo hito que nos permite alcanzar 22 kilómetros de túneles construidos y completar una conexión de aproximadamente 5,2 kilómetros. La actividad contó con la participación del biministro Louis de Grange, junto a Patricio Rey, presidente de Metro, y Felipe Bravo, gerente general. ¡Línea 7 sigue avanzando! — Metro de Santiago (@metrodesantiago) December 30, 2026 Estación Central ya no es \"una feria persa\" Por otro lado, el gerente de Metro hizo un balance positivo de las mejoras en materia de comercio ilegal , específicamente en los que considera puntos críticos de la red : \"Es un problema que hay que combatir con mucha perseverancia y muchos recursos, y hay que ser muy consistente en los planes que se realizan \". \" Hay estaciones, como Estación Central, que hace dos años era prácticamente una feria persa, y hoy la tenemos completamente despejada y recuperada para las personas. Lo mismo hemos hecho en Vespucio Norte, y tenemos 16 estaciones identificadas que son las más críticas\", detalló. Bravo sostuvo que \" en general, (las más problemáticas) son las estaciones de combinación , como Estación Central y Plaza de Puente Alto, que tenían una mayor presencia de comercio ilegal, y hoy están en un 93% del tiempo libres de ello . Eso hace que las personas se sientan más seguras, más tranquilas\"."
+    ]
+  },
+  {
+    "id": "rss-801e86ed4f08",
+    "title": "Viuda de Diógenes Vinicius acusó irregularidades y falta de auxilio en fatal accidente",
+    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes María Clara Coutinho , viuda del arquero brasileño Diógenes Vinicius, entregó su desgarrador testimonio sobre el fatal accidente náutico ocurrido en Búzios y acusó una serie de irr...",
+    "category": "Deportes",
+    "date": "2026-12-30T23:24:37.000Z",
+    "readTime": "2 min de lectura",
+    "views": 309,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230202437.jpg",
+    "imageCaption": "Viuda de Diógenes Vinicius acusó irregularidades y falta de auxilio en fatal accidente",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/viuda-de-diogenes-vinicius-acuso-irregularidades-y-falta-de-auxilio-en/2026-12-30/202437.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes María Clara Coutinho , viuda del arquero brasileño Diógenes Vinicius, entregó su desgarrador testimonio sobre el fatal accidente náutico ocurrido en Búzios y acusó una serie de irregularidades en la embarcación, además de una falta de auxilio por parte del conductor. A través de un comunicado difundido por sus asesores, Coutinho aseguró que la lancha circulaba a una velocidad muy elevada y que contaba con apenas un chaleco salvavidas. Además, explicó que 10 de las 13 personas que viajaban en la embarcación fueron arrojadas al mar cuando esta volcó en medio del oleaje. La mujer también desmintió la versión que entregó el representante del futbolista respecto a que el guardameta se lanzó al agua para rescatar a su hijo de 11 meses. \"No saltamos. Fuimos arrojados al mar. Nuestra primera preocupación, la mía y la de Diógenes, fue nadar hacia Katia (la niñera) para rescatar a Miguel y ayudarlos\", explicó. \"La corriente era muy fuerte y nos fuimos alejando unos de otros. La mayoría de nosotros no sabía nadar, incluidos Diógenes y yo. Lo intenté, pero no conseguí llegar hasta Katia y Miguel. No conseguí alcanzar a mi hijo, fallé . Ya no podía ver a Diógenes\", añadió. Coutinho también apuntó contra el conductor de la lancha, a quien acusó de permanecer en su puesto de mando mientras los pasajeros intentaban regresar a la embarcación. \"El conductor puso en marcha la lancha y no regresó. Se lo pedí, se lo supliqué\", relató, y aseguró que otras embarcaciones que transitaban por el sector prestaron ayuda a las víctimas. Finalmente , la viuda del arquero informó que ya se están tomando las medidas judiciales correspondientes. En el accidente fallecieron el futbolista de Santos, su madre, su hijo de 11 meses y la niñera del pequeño."
+    ]
+  },
+  {
     "id": "rss-6b58d4660136",
     "title": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
     "summary": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
     "category": "Nacional",
     "date": "2026-12-30T23:24:08.000Z",
     "readTime": "1 min de lectura",
-    "views": 711,
-    "featured": true,
+    "views": 904,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230202408.jpg",
     "imageCaption": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/infancia/politicas-publicas/unicef-advierte-que-endurecer-penas-a-adolescentes-eleva-la-reincidencia/2026-12-30/202408.html",
@@ -29,7 +67,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T22:57:25.000Z",
     "readTime": "1 min de lectura",
-    "views": 815,
+    "views": 924,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230195725.jpg",
     "imageCaption": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
@@ -48,7 +86,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T22:44:07.000Z",
     "readTime": "2 min de lectura",
-    "views": 848,
+    "views": 337,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230194407.jpg",
     "imageCaption": "Cuba descarta que haya negociación o diálogo con EE.UU.",
@@ -67,7 +105,7 @@ window.INITIAL_ARTICLES = [
     "category": "Internacional",
     "date": "2026-12-30T22:35:50.000Z",
     "readTime": "4 min de lectura",
-    "views": 767,
+    "views": 337,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230193550.jpg",
     "imageCaption": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
@@ -86,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T22:27:29.000Z",
     "readTime": "1 min de lectura",
-    "views": 123,
+    "views": 381,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230192729.jpg",
     "imageCaption": "Marcelino Núñez entró en la paliza que sufrió Ipswich ante Chelsea",
@@ -105,7 +143,7 @@ window.INITIAL_ARTICLES = [
     "category": "Economía",
     "date": "2026-12-30T22:16:47.000Z",
     "readTime": "2 min de lectura",
-    "views": 951,
+    "views": 886,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230191647.jpg",
     "imageCaption": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
@@ -124,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Cultura",
     "date": "2026-12-30T22:05:28.000Z",
     "readTime": "2 min de lectura",
-    "views": 439,
+    "views": 738,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230190528.jpg",
     "imageCaption": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
@@ -143,7 +181,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T21:54:09.000Z",
     "readTime": "1 min de lectura",
-    "views": 154,
+    "views": 516,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230185409.jpg",
     "imageCaption": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
@@ -647,44 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Los gobiernos de Estados Unidos, Reino Unido y Sudáfrica condenaron la matanza de cristianos el pasado 20 de diciembre en el norte de Mozambique , donde opera un grupo yihadista y se vive un espiral casi incontrolable de violencia. Según la policía local, al menos 34 personas fueron decapitadas y otras 16 se encuentran desaparecidas tras el ataque contra una iglesia de Manlia, en la provincia de Niassa, donde cerca del 38% de la población es cristiana. \"EE.UU. condena los devastadores asesinatos de cristianos que asistían a una misa católica en Mozambique el 20 de diciembre. Ofrecemos nuestras condolencias a las familias y amigos afligidos de los fallecidos y heridos\", afirmó la Oficina de Asuntos Africanos del Departamento de Estado. Por su parte, el Ministerio de Exteriores sudafricano transmitió sus \"más sinceras condolencias\" tras esa \"horrible masacre\" ocurrida. De forma parecida se pronunció la embajada británica en Mozambique, que expresó su consternación por esos \"brutales asesinatos\" y por la violencia continua en la zona septentrional del país, otrora colonia portuguesa. Otro ataque se registró el 25 de diciembre en el mercado de Namacande , en la provincia de Cabo Delgado, en el que murieron ocho personas, incluidos cuatro miembros de las Fuerzas de Defensa y Seguridad (FDS). Cerca de 68.000 personas -más de la mitad de ellas, niños- se vieron desplazadas entre los pasados 26 de noviembre y 11 de diciembre tras ataques perpetrados en el norte de Mozambique, alertó el 18 de diciembre el Consejo Noruego de Refugiados (NRC, en inglés). La provincia de Cabo Delgado es escenario desde 2017 de un conflicto protagonizado por un grupo afiliado a la organización terrorista Estado Islámico (EI) y conocido localmente como Al Shabab -que no guarda vínculos con la organización homónima somalí-, si bien también usa apelativos como Ansar al-Sunna o Al Sunnah wa Jamaah (ASWJ). Esa violencia ha causado más de 1,3 millones de desplazados, según el Alto Comisionado de las Naciones Unidas para los Refugiados (ACNUR), y más de 6.000 muertos, de acuerdo con el Proyecto de Datos de Ubicación y Eventos de Conflictos Armados (ACLED)."
-    ]
-  },
-  {
-    "id": "rss-64e1d545b9ec",
-    "title": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo está a las puertas de abrochar a su cuarto refuerzo para la temporada 2027 luego de que las gestiones por el delantero Bruno Barticciotto entraran en su recta final. Segú...",
-    "category": "Deportes",
-    "date": "2026-12-30T17:29:32.000Z",
-    "readTime": "1 min de lectura",
-    "views": 490,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230142932.jpg",
-    "imageCaption": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acerco-posiciones-con-talleres-por-bruno-barticciotto/2026-12-30/142932.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo está a las puertas de abrochar a su cuarto refuerzo para la temporada 2027 luego de que las gestiones por el delantero Bruno Barticciotto entraran en su recta final. Según informamos en Cooperativa Deportes , la dirigencia de Blanco y Negro intensificó las tratativas en las últimas horas y logró avances sustanciales con Talleres de Córdoba, club propietario de la carta del futbolista de 24 años. La fórmula permitió que el conjunto cordobés acepte ceder al formado en Universidad Católica bajo la condición de un préstamo por una temporada sin condiciones, algo que hasta hace unos días era una piedra de tope dado que desde el elenco trasandino buscaban una cesión con una opción de compra obligatoria. Con esto, en el Monumental ya afinan los últimos aspectos administrativos y contractuales para sellar el regreso del delantero al club donde su padre, Marcelo Pablo Barticciotto, se transformara en ídolo."
-    ]
-  },
-  {
-    "id": "rss-d8a1f859589e",
-    "title": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
-    "summary": "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina L...",
-    "category": "Economía",
-    "date": "2026-12-30T16:58:16.000Z",
-    "readTime": "4 min de lectura",
-    "views": 122,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230135816.jpeg",
-    "imageCaption": "Los Bronces: Recortes presupuestarios se instalan en discusión por fiscalización ambiental a empresas",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-recortes-presupuestarios-se-instalan-en-discusion-por/2026-12-30/135816.html",
-    "tags": [
-      "Economía"
-    ],
-    "content": [
-      "Los recortes presupuestarios del Gobierno de José Antonio Kast se instalaron en la comisión especial investigadora de la Cámara Baja instalada para indagar las responsabilidades políticas de la emergencia ambiental generada por la mina Los Bronces, de Anglo American. El superintendente de Medio Ambiente, Emanuel Ibarra, apuntó que con la dotación que tiene el órgano es \"imposible\" realizar fiscalizaciones para prevenir fallas ambientales en las empresas. \"La Superintendencia por qué no estuvo ahí para prevenir esta situación. Les digo sinceramente : con el nivel de dotación que tenemos es imposible. Si nosotros tuviésemos que estar verificando en todos los proyectos grandes qué problema podría tener una empresa para prevenir cualquier falla, se me irían las 300 personas que tengo a Los Bronces \", aseveró. Asimismo, recalcó que \" en Región Metropolitana nuestra institución tiene 10 personas. El año pasado por primera vez tuvimos autos en todas las regiones. Nuestro presupuesto del 2026 bajó para el 2027 \". En una línea similar, el director (s) de Sernageomin, Mauricio Lorca, apuntó que \"tenemos una capacidad mermada en función de nuestro alcance del punto de vista de fiscalización; ha ido disminuyendo por una reducción presupuestaria desde hace varios años\". Gobierno desestimó debilitamiento de la supervisión del Estado Las declaraciones generaron la reacción de la ministra del Medio Ambiente, Francisca Toledo, y de su par de Minería, Daniel Mas, quienes desestimaron un debilitamiento de la capacidad de supervisar del Estado en la materia. \"Para efectos de las capacidades de fiscalización de parte de la Región Metropolitana, han sido las mismas este año que las que estaban el año anterior. Cuenta con el mismo equipo\", afirmó la títular de Medio Ambiente. Asimismo, agregó que \"esa efectividad de la Superintendencia se refleja en que no solo ya llevamos más de 11 fiscalizaciones, sino que también esa agilidad permitió contar e n tres semanas con una formulación de cargo y poner a disposición toda esta información al Ministerio Público , al Consejo de Defensa del Estado y a la Contraloría General de la República\". El líder de Minería, por su parte, señaló que \" el presupuesto de este año no es un presupuesto que haya definido la Administración del Presidente José Antonio Kas t, sino que es uno que recibimos y es el que estamos administrando\". \" Lo que hemos dispuesto nosotros para el próximo año es un presupuesto adecuado para generar todas las fiscalizaciones . Sernageomin tiene el presupuesto suficiente para generar todas las fiscalizaciones\", aseguró. No obstante, el ministro pasó por alto los r ecortes del 3% ordenados por el ministro de Hacienda, Jorge Quiroz, al iniciar el actual Gobierno. Y el debate político se ha enfocado en ello. Esta mañana, en El Primer Café de Cooperativa , el diputado Eduardo Durán (RN) aseguró que \"lo que hace el superintendente, en buen chileno, es sacarse el pillo\". \"Una empresa y una operación de esta envergadura, que pone en riesgo la salud de toda la Región Metropolitana incluso si se contamina el agua, debió haber sido fiscalizada en el tiempo. Tienen que haberse precavido y previsto con la debida anticipación, y eso es lo que falló \", enfatizó. Desde la otra vereda, el diputado Raúl Soto (PPD) sostuvo que el Gobierno instaló una narrativa en la que \"ha llegado incluso a ridiculizar la defensa del medio ambiente: las guías medioambientales, la ranita\". \" Lo que buscaban era bajar los estándares de regulación y fiscalización medioambiental estatal para permitir un verdadero libertinaje al mundo privado, pasando por encima de los cuidados mínimos medioambientales. Eso debe irse derechamente al tacho de la basura\", criticó."
     ]
   }
 ];
