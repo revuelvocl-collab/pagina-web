@@ -108,6 +108,7 @@
     renderCurrentDate();
     bindEvents();
     renderAll();
+    openArticleFromUrl();
   }
 
   function loadStorage() {
@@ -397,7 +398,37 @@
   /* --------------------------------------------------------------------------
      Modal de Lectura de Artículo y Comentarios
      -------------------------------------------------------------------------- */
-  function openArticleModal(articleId) {
+  function openArticleFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const queryId = params.get('noticia') || params.get('id');
+    const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+    const targetId = queryId || hashId;
+    if (!targetId) return false;
+
+    const art = state.articles.find((a) => a.id === targetId);
+    if (art) {
+      openArticleModal(art.id, { updateUrl: false });
+      return true;
+    }
+    return false;
+  }
+
+  function syncModalWithUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const queryId = params.get('noticia') || params.get('id');
+    const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+    const targetId = queryId || hashId;
+    const art = targetId ? state.articles.find((a) => a.id === targetId) : null;
+    if (art) {
+      if (state.activeArticleId !== art.id) {
+        openArticleModal(art.id, { updateUrl: false });
+      }
+    } else if (!el.articleModal.hidden) {
+      closeArticleModal({ updateUrl: false });
+    }
+  }
+
+  function openArticleModal(articleId, options = {}) {
     const art = state.articles.find((a) => a.id === articleId);
     if (!art) return;
 
@@ -435,12 +466,22 @@
 
     el.articleModal.hidden = false;
     document.body.style.overflow = 'hidden';
+    document.title = `${art.title} — REVUELVO`;
+
+    if (options.updateUrl !== false && window.location.hash !== `#${articleId}`) {
+      history.pushState(null, '', `${window.location.pathname}${window.location.search}#${articleId}`);
+    }
   }
 
-  function closeArticleModal() {
+  function closeArticleModal(options = {}) {
     el.articleModal.hidden = true;
     state.activeArticleId = null;
     document.body.style.overflow = '';
+    document.title = 'REVUELVO — Portal de Noticias, Actualidad y Análisis';
+
+    if (options.updateUrl !== false && window.location.hash) {
+      history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+    }
   }
 
   function updateModalBookmarkBtn() {
@@ -725,6 +766,10 @@
       if (!el.savedDrawer.hidden) closeSavedDrawer();
       if (!el.newsletterModal.hidden) closeNewsletterModal();
     });
+
+    // Sincronizar modal con cambios en el hash o historial del navegador
+    window.addEventListener('hashchange', syncModalWithUrl);
+    window.addEventListener('popstate', syncModalWithUrl);
   }
 
   if (document.readyState === 'loading') {
