@@ -4,6 +4,279 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-9d58a0bf23b5",
+    "title": "Incendio forestal en Lampa consume 295 hectáreas y se mantiene bajo alerta roja",
+    "summary": "Incendio forestal \"Lamparaíso\" en Lampa, Región Metropolitana, consume 295 ha y sigue activo bajo alerta roja, con combate aéreo y terrestre liderado por CONAF y Senapred.",
+    "category": "Nacional",
+    "date": "2026-12-31T15:35:53.000Z",
+    "readTime": "1 min de lectura",
+    "views": 551,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231123553.jpg",
+    "imageCaption": "Incendio forestal en Lampa consume 295 hectáreas y se mantiene bajo alerta roja",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/incendio-forestal-en-lampa-consume-295-hectareas-y-se-mantiene-bajo/2026-12-31/123553.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "El incendio forestal \"Lamparaíso\" se originó el miércoles en la comuna de Lampa y, al día siguiente, ya había quemado 295 hectáreas, manteniéndose bajo alerta roja y bajo vigilancia permanente del Senapred.",
+      "Mario Pinto, director regional de CONAF Metropolitana, informó que el fuego sigue activo y que se están empleando tres aeronaves, cinco brigadas forestales, dos camiones aljibe y un camión pluma para combatirlo.",
+      "Según Pinto, \"todo indica, dadas las condiciones, que esperamos poder generar una contención del incendio el día de hoy\".",
+      "El balance preliminar, compartido por el propio director en una publicación de X, confirma la superficie afectada y el nivel de recursos desplegados.",
+      "Las autoridades continúan monitoreando la zona y mantendrán la alerta roja mientras se evalúan los avances en la contención del incendio."
+    ],
+    "embeds": [
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/conaf_minagri/status/2138641907823812934"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-469fd84e6962",
+    "title": "PDI realizó operativo migratorio en el barrio de los terminales de buses",
+    "summary": "PDI llevó a cabo un operativo de fiscalización migratoria en el Terminal Alameda y alrededores, con la presencia del ministro de Seguridad Pública Martín Arrau, ante el aumento de viajeros por Año Nuevo.",
+    "category": "Nacional",
+    "date": "2026-12-31T15:16:31.000Z",
+    "readTime": "1 min de lectura",
+    "views": 198,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000001220261231121631.jpg",
+    "imageCaption": "PDI realizó operativo migratorio en el barrio de los terminales de buses",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/poblacion/inmigrantes/pdi-realizo-operativo-migratorio-en-el-barrio-de-los-terminales-de-buses/2026-12-31/121631.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "La Policía de Investigaciones (PDI) realizó un operativo de fiscalización migratoria en el Terminal Alameda y su zona cercana.",
+      "El ministro de Seguridad Pública, Martín Arrau, estuvo presente durante el operativo.",
+      "La medida se tomó debido al incremento de personas que viajan fuera de Santiago por la celebración del Año Nuevo."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-3a468b8e42fa",
+    "title": "The New York Times: Alexis Sánchez rescindirá contrato con Montreal",
+    "summary": "Alexis Sánchez y CF Montreal acordaron la rescisión mutua de su contrato; el delantero chileno quedará libre y podría fichar por Universidad de Chile.",
+    "category": "Deportes",
+    "date": "2026-12-31T15:12:43.000Z",
+    "readTime": "1 min de lectura",
+    "views": 1009,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231121243.jpg",
+    "imageCaption": "The New York Times: Alexis Sánchez rescindirá contrato con Montreal",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/alexis-sanchez/the-new-york-times-alexis-sanchez-rescindira-contrato-con-montreal/2026-12-31/121243.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "The New York Times, a través de The Athletic, confirmó que Alexis Sánchez y el club canadiense CF Montreal están finalizando la rescisión de su contrato por mutuo acuerdo, poniendo fin a su paso por la MLS.",
+      "Sánchez, de 38 años, quedará como jugador libre y su principal opción es el club chileno Universidad de Chile, según la publicación.",
+      "El delantero llegó a Montreal a mitad de año procedente del Sevilla, pero no logró anotar ni asistir en 17 partidos, y tampoco jugó en la final del Campeonato Canadiense contra Forge FC.",
+      "La llegada del nuevo técnico Juan Guerra, que busca un estilo de juego de ritmo alto e intensidad física, aceleró la salida de Sánchez, ya que no encajaba en el esquema.",
+      "El club ya tiene avanzado el fichaje del extremo Lawrence Ennali desde Houston Dynamo para ocupar su posición.",
+      "El medio resaltó la destacada trayectoria europea de Sánchez y su récord como goleador histórico y jugador con más partidos de la selección chilena, mientras se prepara su posible fichaje por Universidad de Chile."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-06009021e675",
+    "title": "Mediodía con casi 31 grados: el caluroso último día de 2026 en Santiago",
+    "summary": "Santiago alcanzó 30.7°C y 26% de humedad al mediodía del 31 de diciembre, según la Dirección Meteorológica, convirtiendo el último día del año 2026 en un intenso calor para quienes se desplazaron por la capital.",
+    "category": "Nacional",
+    "date": "2026-12-31T15:06:42.000Z",
+    "readTime": "1 min de lectura",
+    "views": 774,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000001220261231120642.jpg",
+    "imageCaption": "Mediodía con casi 31 grados: el caluroso último día de 2026 en Santiago",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/tiempo/mediodia-con-casi-31-grados-el-caluroso-ultimo-dia-de-2026-en-santiago/2026-12-31/120642.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "La Dirección Meteorológica informó que al mediodía de este 31 de diciembre Santiago registró una temperatura de 30.7 grados Celsius.",
+      "La humedad relativa se situó en 26%, lo que intensificó la sensación térmica en la ciudad.",
+      "Este clima caluroso convirtió la última jornada del año 2026 en un \"suplicio\" para quienes tuvieron que movilizarse por la capital.",
+      "Las altas temperaturas se mantuvieron durante gran parte del día, dificultando actividades al aire libre y el tránsito vehicular.",
+      "Autoridades locales recomendaron a la población mantenerse hidratada y evitar exponerse al sol durante los períodos de mayor calor."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-06a7506bcd66",
+    "title": "Coquimbo Unido dijo adiós a su presidente Jorge Contador tras una década al mando",
+    "summary": "Coquimbo Unido despide a Jorge Contador tras diez años al frente, quien asume como secretario general de la ANFP bajo la directiva de Jorge Uauy.",
+    "category": "Deportes",
+    "date": "2026-12-31T14:57:52.000Z",
+    "readTime": "1 min de lectura",
+    "views": 858,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231115752.jpg",
+    "imageCaption": "Coquimbo Unido dijo adiós a su presidente Jorge Contador tras una década al mando",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/coquimbo/coquimbo-unido-dijo-adios-a-su-presidente-jorge-contador-tras-una-decada/2026-12-31/115752.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El club Coquimbo Unido anunció este jueves la salida de su presidente, Jorge Contador, después de una década al mando, para ocupar el cargo de secretario general de la ANFP, en la directiva liderada por Jorge Uauy.",
+      "Durante su gestión, el conjunto \"pirata\" resaltó importantes logros institucionales y deportivos, entre ellos el Campeonato Nacional 2025, la Supercopa y la Copa de la Liga 2026, además de dos títulos del Ascenso.",
+      "\"Una década en la que consolidamos que el trabajo da sus frutos, que los éxitos no son producto del azar, sino la consecuencia de la constancia, la convicción y de entender que el desarrollo institucional es una prioridad\", declaró el club.",
+      "El elenco nortino agradeció a Contador su entrega y compromiso, deseándole éxito en su nuevo desafío y resaltando el cariño que le tiene la familia AURINEGRA.",
+      "Como se ve en la publicación de X, el club expresó su gratitud con el mensaje: \"¡GRACIAS POR UNA GLORIOSA DÉCADA PIRATA, PRESIDENTE!\"."
+    ],
+    "embeds": [
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/coquimbounido/status/2138431856139792421"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-0cb01534d0ea",
+    "title": "Monfils rompió el silencio tras declaraciones de Svitolina: Se puede cerrar una puerta con amor",
+    "summary": "Gael Monfils rompe el silencio tras las polémicas de Elina Svitolina con una carta donde reflexiona sobre su proceso emocional y cierra el año como una etapa de aprendizaje.",
+    "category": "Deportes",
+    "date": "2026-12-31T14:57:26.000Z",
+    "readTime": "1 min de lectura",
+    "views": 308,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231115726.jpg",
+    "imageCaption": "Monfils rompió el silencio tras declaraciones de Svitolina: Se puede cerrar una puerta con amor",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/tenis/torneos-atp/monfils-rompio-el-silencio-tras-declaraciones-de-svitolina-se-puede/2026-12-31/115726.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Después de semanas sin pronunciarse, el tenista francés Gael Monfils respondió a las declaraciones de su exesposa, la ucraniana Elina Svitolina, mediante una carta pública en sus redes sociales.",
+      "Monfils evitó la confrontación y, en lugar de atacar, centró su mensaje en el aprendizaje y la resiliencia emocional que le ha generado la ruptura.",
+      "En la carta, el capitán del equipo de Copa Davis recordó que, si hubiera sabido lo que le depararía el año, se habría reído, y destacó que tuvo que enfrentar cambios inesperados con dignidad.",
+      "El exnúmero 6 del mundo explicó que aprendió a mantener la calma en medio de la tormenta y a cerrar una puerta con amor y respeto, sin bajar la mirada.",
+      "Añadió que la fortaleza no implica no sentir, y que este año lo sintió todo, pero sigue con la espalda recta y la cabeza en alto.",
+      "Monfils concluyó que no califica su temporada como difícil, sino como \"rica en experiencias\", y manifestó estar en paz, agradecido y con hambre de lo que viene."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-b1fa7c359cbd",
+    "title": "Deportes Concepción tendrá a Aquiles Gómez como presidente interino",
+    "summary": "El dirigente ejercerá el cargo hasta la Junta Ordinaria de Accionistas de abril de 2027.",
+    "category": "Deportes",
+    "date": "2026-12-31T14:51:11.000Z",
+    "readTime": "1 min de lectura",
+    "views": 1009,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231115111.jpg",
+    "imageCaption": "Deportes Concepción tendrá a Aquiles Gómez como presidente interino",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/deportes-concepcion/deportes-concepcion-tendra-a-aquiles-gomez-como-presidente-interino/2026-12-31/115111.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El dirigente ejercerá el cargo hasta la Junta Ordinaria de Accionistas de abril de 2027.",
+      "Deportes Concepción comunicó este jueves que Aquiles Gómez asumirá como presidente interino de la institución a partir del 1 de enero de 2027.",
+      "El dirigente, quien integró el directorio del conjunto \"lila\" durante 2026, ejercerá el cargo hasta la próxima Junta Ordinaria de Accionistas, programada para abril.",
+      "Gómez cuenta con una trayectoria en la dirigencia deportiva ligada al Comité Olímpico de Chile y la Federación de Judo de Chile.",
+      "Actualmente, se desempeña como director de la Comisión de Directores de la Federación Internacional de Judo.",
+      "\" Le deseamos el mayor de los éxitos en este nuevo desafío, con la convicción de que su experiencia y liderazgo contribuirán al crecimiento y la consolidación de Deportes Concepción\", señaló el club.",
+      "Gómez sustituirá a Diego Livingstone, quien encabezó la institución desde 2023 y dejó la presidencia para asumir como tesorero de la ANFP, en el nuevo directorio liderado por Jorge Uauy.",
+      "Aquiles Gómez asume como presidente interino de Deportes Concepción"
+    ],
+    "embeds": [
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/elconce_cl/status/2138615553736511744"
+      }
+    ],
+    "scraped": true
+  },
+  {
+    "id": "rss-b791b48db604",
+    "title": "Arrau exige disculpas hacia carabineros ante dudas por trombonista herida en protesta",
+    "summary": "El ministro de Seguridad, Martín Arrau, exigió disculpas a quienes apuntaron hacia carabineros como responsables de las heridas que sufrió la trombonista María Fernanda León durante las manifestaciones del lunes contra Anglo American.",
+    "category": "Nacional",
+    "date": "2026-12-31T14:42:58.000Z",
+    "readTime": "1 min de lectura",
+    "views": 256,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000120261231114258.jpg",
+    "imageCaption": "Arrau exige disculpas hacia carabineros ante dudas por trombonista herida en protesta",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/arrau-exige-disculpas-hacia-carabineros-ante-dudas-por-trombonista/2026-12-31/114258.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "El ministro de Seguridad, Martín Arrau, exigió disculpas a quienes apuntaron hacia carabineros como responsables de las heridas que sufrió la trombonista María Fernanda León durante las manifestaciones del lunes contra Anglo American.",
+      "Ese día varios cientos de personas protestaron por la contaminación del río Mapocho y la artista sufrió heridas en su cuello y tórax que en un principio se atribuyeron a perdigones y que obligaron a operarla dos veces para estabilizar su salud. Pero en las últimas horas se conocieron registros que hacen dudar de esa versión y más bien señalan hacia la explosión de una barricada como origen de las lesiones, lo que hoy es también parte de la investigación."
+    ],
+    "embeds": [],
+    "scraped": true
+  },
+  {
+    "id": "rss-240cc01bbfb0",
+    "title": "Recuerdos 2026: Aston Villa ganó la final de Europa League a punta de golazos ante Friburgo",
+    "summary": "Aston Villa conquistó la Europa League tras vencer 3-0 a Friburgo en la final disputada en Estambul, con goles de Youri Tielemans, Emi Buendía y Morgan Rogers, en una jornada que agrandó la leyenda de Unai Emery como máximo especialista...",
+    "category": "Deportes",
+    "date": "2026-12-31T14:36:16.000Z",
+    "readTime": "1 min de lectura",
+    "views": 169,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000120261231113616.jpg",
+    "imageCaption": "Recuerdos 2026: Aston Villa ganó la final de Europa League a punta de golazos ante Friburgo",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/europa-league/recuerdos-2026-aston-villa-gano-la-final-de-europa-league-a-punta-de/2026-12-31/113616.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Aston Villa conquistó la Europa League tras vencer 3-0 a Friburgo en la final disputada en Estambul, con goles de Youri Tielemans, Emi Buendía y Morgan Rogers, en una jornada que agrandó la leyenda de Unai Emery como máximo especialista del torneo con su quinta corona en la competición."
+    ],
+    "embeds": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/embed/EkCVQrvbJWA"
+      }
+    ],
+    "scraped": true
+  },
+  {
+    "id": "rss-6fc28ed9444a",
+    "title": "El Primer Café: Contraloría y Trump, problemas para La Moneda al cerrar 2026",
+    "summary": "En El Primer Café de Cooperativa, María José Hoffman (UDI), Bárbara Figueroa (PC), Paulina Vodanovic (PS) y José Carlos Meza (PREP) reaccionaron y debatieron sobre el sumario de Contraloría por el cóctel del cambio de mando de Kast en...",
+    "category": "Internacional",
+    "date": "2026-12-31T13:56:49.000Z",
+    "readTime": "1 min de lectura",
+    "views": 784,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000001220261231105649.jpeg",
+    "imageCaption": "El Primer Café: Contraloría y Trump, problemas para La Moneda al cerrar 2026",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/politica/el-primer-cafe-contraloria-y-trump-problemas-para-la-moneda-al-cerrar/2026-12-31/105649.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "En El Primer Café de Cooperativa, María José Hoffman (UDI), Bárbara Figueroa (PC), Paulina Vodanovic (PS) y José Carlos Meza (PREP) reaccionaron y debatieron sobre el sumario de Contraloría por el cóctel del cambio de mando de Kast en La Moneda, los dichos del embajador de Chile a EE.UU. y los nuevos aranceles al cobre que fijó la Casa Blanca."
+    ],
+    "embeds": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/embed/7Bzrp98YVkM"
+      }
+    ],
+    "scraped": true
+  },
+  {
     "id": "rss-b945e7df1811",
     "title": "Detienen a hombre en Vilcún por incendio de matorrales en medio de prohibición de fuego",
     "summary": "Detienen a un hombre en Vilcún (La Araucanía) por provocar un incendio que quemó unos 5.000 m² de matorrales, pese a la prohibición absoluta de fuego en Cautín y Malleco.",
@@ -11,7 +284,7 @@ window.INITIAL_ARTICLES = [
     "date": "2026-12-31T13:18:47.000Z",
     "readTime": "1 min de lectura",
     "views": 759,
-    "featured": true,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/imag/fotos/logo-cooperativa-cl-facebook-1200x630.jpg",
     "imageCaption": "Detienen a hombre en Vilcún por incendio de matorrales en medio de prohibición de fuego",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/incendios/detienen-a-hombre-en-vilcun-por-incendio-de-matorrales-en-medio-de/2026-12-31/101847.html",
@@ -129,10 +402,10 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "La 101ª edición de la tradicional corrida San Silvestre se realizó este jueves en São Paulo, Brasil, con la salida adelantada dos horas debido a la ola de calor que afecta al país. Aproximadamente 50.000 personas asistieron al evento.",
-      "En la prueba masculina, el kenio Samwel Nyamai se impuso con un tiempo de 44 min 22 s, logrando una victoria inédita en su carrera. El uruguayo Valentín Soca quedó entre los cinco primeros, con 45 min 5 s, siendo el único no kenio en esa posición.",
-      "Le siguió el kenio Collins Kiptoo, quien terminó en 45 min 8 s. En la categoría femenina, la kenia Sheila Chepkirui, campeona de la media maratón de Valencia y de la maratón de Nueva York, ganó con 50 min 38 s.",
-      "Le quedaron la tanzana Sisilia Panga (51 min 22 s) y la brasileña Núbia de Oliveira, quien obtuvo el bronce por tercer año consecutivo con 52 min 30 s."
+      "La 101ª edición de la tradicional corrida San Silvestre se realizó este jueves en São Paulo, Brasil, con la salida adelantada dos horas debido a la ola de calor que afecta al país. Aproximadamente 50.000 personas asistieron al evento.",
+      "En la prueba masculina, el kenio Samwel Nyamai se impuso con un tiempo de 44 min 22 s, logrando una victoria inédita en su carrera. El uruguayo Valentín Soca quedó entre los cinco primeros, con 45 min 5 s, siendo el único no kenio en esa posición.",
+      "Le siguió el kenio Collins Kiptoo, quien terminó en 45 min 8 s. En la categoría femenina, la kenia Sheila Chepkirui, campeona de la media maratón de Valencia y de la maratón de Nueva York, ganó con 50 min 38 s.",
+      "Le quedaron la tanzana Sisilia Panga (51 min 22 s) y la brasileña Núbia de Oliveira, quien obtuvo el bronce por tercer año consecutivo con 52 min 30 s."
     ],
     "embeds": [],
     "scraped": true,
@@ -683,240 +956,6 @@ window.INITIAL_ARTICLES = [
       "El chileno Marcelino Núñez ingresó este miércoles en la dura goleada por 0-4 que sufrió su equipo Ipswich Town ante Chelsea, por la fecha 18 de la Premier, en el penúltimo día del 2026. Núñez fue suplente y entró en el segundo tiempo por Julio Enciso (71'), cuando Ipswich ya estaba perdiendo gracias al doblete de Moisés Caicedo para los londinenses (37' y 50').",
       "Después de su entrada, Ipswich no mejoró y sufrió dos goles más, anotados por Morgan Rogers (78') y Joao Pedro (83'). Con la derrota, Ipswich Town quedó en el último lugar de la Premier League, con 13 puntos e igualado con Crystal Palace y Fulham, aunque con peor diferencia de gol. Chelsea, en cambio, hiló su segunda victoria y marcha séptimo, con 29 positivos, 12 del líder Arsenal.",
       "En la siguiente fecha, que se disputará este fin de semana, Chelsea recibirá a Newcastle e Ipswich visitará al líder Arsenal."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-fc543df5ec84",
-    "title": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
-    "summary": "En 2019, en la primera administración de Donald Trump, Twin Metals Minnesota LLC -propiedad de Antofagasta Minerals- fue autorizada para iniciar un proyecto de cobre, níquel y cobalto junto a Boundary Waters Canoe Area Wilderness, un áre...",
-    "category": "Economía",
-    "date": "2026-12-30T22:16:47.000Z",
-    "readTime": "2 min de lectura",
-    "views": 886,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230191647.jpg",
-    "imageCaption": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/gobierno-de-trump-vuele-a-aprobar-la-minera-de-luksic-en-minnesota/2026-12-30/191647.html",
-    "tags": [
-      "Economía"
-    ],
-    "content": [
-      "En 2019, en la primera administración de Donald Trump, Twin Metals Minnesota LLC -propiedad de Antofagasta Minerals- fue autorizada para iniciar un proyecto de cobre, níquel y cobalto junto a Boundary Waters Canoe Area Wilderness, un área de 450.000 kilómetros cuadrados de lagos y bosques en el norte de Minnesota, cerca de la frontera con Canadá, y protegida desde 1926.",
-      "Luego, en 2021, la administración de Joe Biden revocó el permiso e incluso la empresa del grupo Luksic anunció acciones legales contra el entonces gobierno demócrata; pero ahora nuevamente es la Casa Blanca republicana la que da luz verde al cuestionado proyecto chileno.",
-      "En su portal, el Departamento del Interior de Estados Unidos detalló que se restituyeron dos concesiones mineras de la empresa Twin Metals Minnesota LLC en el Superior National Forest, en el noreste de Minnesota.",
-      "La subsecretaria del Interior, Kate MacGregor, afirmó que la acción libera recursos necesarios para la manufactura, la seguridad nacional y la creación de oportunidades económicas, tras la votación del Congreso que desaprobó la Orden de Tierras Públicas 7917, normativa que había retirado 225.504 acres del régimen de arrendamiento minero por 20 años.",
-      "Los yacimientos de Twin Metals se ubican sobre el Complejo Duluth, depósito que contiene reservas de cobre, níquel, cobalto y metales del grupo del platino.",
-      "La restitución de arrendamientos no autoriza por sí misma actividades de intervención en el terreno, y si Twin Metals busca iniciar operaciones mineras mediante la presentación de un plan de explotación, la Oficina de Administración de Tierras deberá ejecutar una nueva revisión ambiental, abrir un periodo de comentarios públicos y efectuar consultas tribales conforme a la legislación vigente.",
-      "\"Sabíamos que este día se acercaba y nos hemos estado preparando para ello. Vamos a luchar contra esto con uñas y dientes\", reaccionó Julie Goodwin, abogada de Earthjustice, grupo dedicado al derecho ambiental en defensa del interés público y que ha litigado contra Twin Metals por casi una década."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-92af11276b4c",
-    "title": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
-    "summary": "En duda quedó la amistad entre Pato Torres y Juan Pablo Sáez luego de la polémica que se generó por una supuesta broma sobre una deuda de dinero, situación que el primero calificó como de muy mal gusto y que abrió interrogantes sobre cóm...",
-    "category": "Cultura",
-    "date": "2026-12-30T22:05:28.000Z",
-    "readTime": "2 min de lectura",
-    "views": 738,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230190528.jpg",
-    "imageCaption": "\"No sé cómo seguirá\": Pato Torres puso en duda su amistad con Juan Pablo Sáez tras polémica broma",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/no-se-como-seguira-pato-torres-puso-en-duda-su-amistad-con-juan-pablo/2026-12-30/190528.html",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "En duda quedó la amistad entre Pato Torres y Juan Pablo Sáez luego de la polémica que se generó por una supuesta broma sobre una deuda de dinero, situación que el primero calificó como de muy mal gusto y que abrió interrogantes sobre cómo continuará su relación.",
-      "En conversación telefónica con el programa \"Plan Perfecto\", el ex \"Teatro en CHV\" fue consultado por Pato Sotomayor sobre su vínculo con Sáez y reconoció que, si bien han sido amigos y han trabajado juntos en distintas oportunidades, no mantienen una relación de contacto frecuente. \"Hemos sido amigos, pero amigos de estar llamando todos los días y saber cómo estás, no.",
-      "Hemos trabajado muchas veces juntos; yo le he dado consejos, él también a mí\", explicó, antes de agregar: \" Ahí, no sé cómo irá a seguir\". La polémica por la supuesta broma El conflicto comenzó luego de que Sáez asegurara en el podcast \"La Conecta\" que Torres le debía dinero, comentario que posteriormente explicó como una broma por el Día de los Inocentes que, según su versión, habría sido acordada entre ambos.",
-      "Sin embargo, el ex de Titi García-Huidobro rechazó esa explicación y, en su programa de Radio Corazón, reprodujo tres audios de WhatsApp que le había enviado su colega: \"Juan Pablo Sáez me mandó un WhatsApp de audio que explicaba estúpidamente la situación\". \"Según él había sido una broma. Broma que considero de muy mal gusto, en todo caso.",
-      "Primero, porque ni siquiera dice si es o no broma en aquella entrevista\", manifestó el actor. Uno de los aspectos que más molestó al intérprete fue que Sáez planteara que ambos habían coordinado la humorada: \" Dice que es una broma en conjunto, cosa que jamás yo hubiera permitido. Nunca, nunca, nunca nos pusimos de acuerdo para una situación de este tipo. Jamás conversamos esto\".",
-      "Finalmente, Torres descartó la existencia de una deuda pendiente con su colega y fue categórico: \"Jamás le he debido un peso a nadie\"."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-4d790ff7dff0",
-    "title": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
-    "summary": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
-    "category": "Deportes",
-    "date": "2026-12-30T21:54:09.000Z",
-    "readTime": "1 min de lectura",
-    "views": 516,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230185409.jpg",
-    "imageCaption": "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/manchester-united-volvio-a-celebrar-con-un-triunfo-ante-sunderland-en-su/2026-12-30/185409.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Manchester United volvió a celebrar con un triunfo ante Sunderland en su último duelo del año"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-dcc0c4071d1c",
-    "title": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
-    "summary": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
-    "category": "Deportes",
-    "date": "2026-12-30T21:45:25.000Z",
-    "readTime": "1 min de lectura",
-    "views": 571,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230184525.jpg",
-    "imageCaption": "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/arsenal-cerro-su-2026-como-firme-lider-de-la-premier-tras-remontar-ante/2026-12-30/184525.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Arsenal cerró su 2026 como firme líder de la Premier tras remontar ante Fulham"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-01570df4351b",
-    "title": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
-    "summary": "La comuna de Lampa , perteneciente a la Provincia de Chacabuco , en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno e...",
-    "category": "Nacional",
-    "date": "2026-12-30T21:43:00.000Z",
-    "readTime": "3 min de lectura",
-    "views": 435,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230184300.png",
-    "imageCaption": "Alerta roja en Lampa por incendio forestal que ha consumido 180 hectáreas",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/alerta-roja-en-lampa-por-incendio-forestal-que-ha-consumido-180-hectareas/2026-12-30/184300.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "La comuna de Lampa, perteneciente a la Provincia de Chacabuco, en la zona norte de la Región Metropolitana, se encuentra esta tarde bajo alerta roja debido a un incendio forestal que ha consumido alrededor de 180 hectáreas de terreno en apenas un par de horas.",
-      "El fuego se inició alrededor de las 16:30, avanza cerca de sectores habitados en el campamento \"Lamparaíso\" y hay al menos seis brigadas, dos compañías de bomberos y ocho aeronaves participando en su monitoreo y combate. ACTUALIZACIÓN Incendio forestal Lamparaiso, comuna de Lampa, Región de Metropolitano. 🔴 Alerta Roja Comunal.",
-      "Superficie preliminar: 180 hectáreas Recursos: 1 Puesto de Mando, 6 brigadas, 6 técnicos, 2 camiones cisterna, 2 maquinas pesada, 4 helicopteros, 2 aviones cisterna, 1 avión de observación, 1 avión de coordinación y 2 compañías de Bomberos. — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026 Francisco Valdivieso, técnico de Conaf, contó a Cooperativa que el fuego ha afectado hasta el momento a \"tres estructuras\" y \"está en una zona de interfaz\".",
-      "\" La labor, hoy día, es la contención, para mañana llegar al control. Por la magnitud (del siniestro) y la topografía de la zona, se prevé que tengamos dos días de trabajo para la liquidación total \", detalló Valdivieso.",
-      "\" Probablemente estemos dos días más trabajando \", ratificó el alcalde Jonathan Opazo, al enfatizar que la emergencia \"sigue en pleno desarrollo\", por lo que llamó a los vecinos \"tomar los resguardos necesarios\".",
-      "Aunque aún no se han ordenado evacuaciones, la Municipalidad indicó que si se llega a esa situación, o si alguna persona decide dejar su domicilio por iniciativa propia, se dispondrán juntas de vecinos, colegios o gimnasios a modo de albergue.",
-      "Aún no se han dado luces sobre las causas que originaron el incendio, pero Conaf ha apuntado que, al estar tan cerca un lugar poblado, no se descarta responsabilidad negligente o incluso eventual intencionalidad.",
-      "Este siniestro tiene lugar sólo un día después de que la Contraloría publicara un informe de auditoría que detectó \" deficiencias en la gestión del riesgo de desastres de la Municipalidad de Lampa\", incluyendo problemas en la coordinación con Senapred.",
-      "\"Los hallazgos cobran relevancia considerando que, entre julio de 2025 y marzo de 2026, el municipio informó 108 incendios forestales, que afectaron 489,23 hectáreas, además de anegamientos en viviendas y espacios públicos\", reportó el órgano que encabeza Dorothy Pérez. 🔴 INFORME DE INVESTIGACIÓN ESPECIAL | CGR detecta escaso avance en plan de prevención de desastres en Lampa y baja coordinación con SENAPRED."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-16e4dc842944",
-    "title": "Crystal Palace se desmoronó ante Bournemouth tras la salida de Darío Osorio",
-    "summary": "Crystal Palace, con Darío Osorio como titular, perdió por 0-2 ante Bournemouth en el último partido del año 2026, por la fecha 18 de la Premier League, en un partido donde el equipo del chileno se desmoronó cuando fue reemplazado, ya que...",
-    "category": "Deportes",
-    "date": "2026-12-30T21:31:35.000Z",
-    "readTime": "2 min de lectura",
-    "views": 796,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230183135.jpg",
-    "imageCaption": "Crystal Palace se desmoronó ante Bournemouth tras la salida de Darío Osorio",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/crystal-palace-se-desmorono-ante-bournemouth-tras-la-salida-de-dario/2026-12-30/183135.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Crystal Palace, con Darío Osorio como titular, perdió por 0-2 ante Bournemouth en el último partido del año 2026, por la fecha 18 de la Premier League, en un partido donde el equipo del chileno se desmoronó cuando fue reemplazado, ya que justo después llegaron los goles del rival. Osorio fue titular en Selhurst Park y estuvo en cancha hasta el minuto 71, cuando el partido estaba igualado sin goles.",
-      "Sin embargo, tras ser reemplazado por Evann Guessand, pasó apenas un minuto y llegó el gol de Bournemouth, anotado por David Brooks ( 72'). 🏴󠁧󠁢󠁷󠁬󠁳󠁿🍒 GOL de DAVID BROOKS con BOURNEMOUTH por PREMIER LEAGUE ante Crystal Palace. ⚽️ Primer gol en la temporada. https://t.co/d0TstKyFOl — Gales Argento 🏴󠁧󠁢󠁷󠁬󠁳󠁿 (@GalesArgento) December 30, 2026 Al final, antel del pitazo, llegó el gol del triunfo definitivo para la visita, un penal de Justin Kluivert (90+2'). 🚨⚽️ Justin Kluivert has finished the game. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace 0-2 Bournemouth https://t.co/CG74nBGeO6 — Goals Xtra (@GoalsXtra) December 30, 2026 Con la derrota, Crystal Palace sumó su tercer partido al hilo sin ganar y sigue en zona de descenso, con 13 puntos en el penúltimo lugar de la tabla.",
-      "Bournemouth, en cambio, cortó una racha de cinco partidos sin ganar y quedó décimo, con 26 unidades. El próximo partido de Crystal Palace será el 2 de enero, ante Brentford; Bournemouth, en cambio, recibirá a Aston Villa."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-73a5f1bdd487",
-    "title": "Trabajador falleció tras intoxicarse en sala de bombas de un edificio",
-    "summary": "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubi...",
-    "category": "Nacional",
-    "date": "2026-12-30T21:04:21.000Z",
-    "readTime": "2 min de lectura",
-    "views": 365,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230180421.jpg",
-    "imageCaption": "Trabajador falleció tras intoxicarse en sala de bombas de un edificio",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/trabajador-fallecio-tras-intoxicarse-en-sala-de-bombas-de-un-edificio/2026-12-30/180421.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio, la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial, ubicado en la intersección de las avenidas Simón Bolívar y Ortúzar, donde se encontraban tres personas realizando labores de mantención.",
-      "Dos de ellos se desmayaron producto de la emanación en el nivel -1, mientras que un tercero logró subir para pedir ayuda al conserje, quien a su vez bajó para auxiliar a los afectados. Una vez en el inmueble, personal de Bomberos y del SAMU procedió a su extracción desde el lugar, confirmando que habían inhalado monóxido de carbono, por lo que iniciaron maniobras de reanimación.",
-      "Los funcionarios de salud verificaron que estos dos trabajadores habían entrado en paro cardiorrespiratorio, lo que motivó el traslado de cada uno hasta el Hospital Militar y al Hospital de Carabineros, respectivamente.",
-      "Finalmente, en horas de la noche, se confirmó el fallecimiento de uno de los intoxicados, lo que motivó la concurrencia de la Brigada de Homicidios de la PDI al edificio para realizar las primeras diligencias del caso.",
-      "El comandante Mauricio Valderrama, de la Cuarta Compañía del Cuerpo de Bomberos de Ñuñoa, añadió que \"tenemos un tercer lesionado que se encuentra en buenas condiciones\", quien fue atendido con oxígeno en el sitio del suceso. La emergencia química ya fue controlada, pero en su momento obligó a evacuar el edificio en su totalidad para realizar labores de ventilación.",
-      "Según información preliminar, un motor de combustión instalado de forma irregular originó la emanación del gas."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-0c81a87f399e",
-    "title": "Trabajadores sufrieron paro cardiorrespiratorio al intoxicarse en sala de bombas de un edificio",
-    "summary": "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubi...",
-    "category": "Nacional",
-    "date": "2026-12-30T21:04:21.000Z",
-    "readTime": "2 min de lectura",
-    "views": 388,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230180421.jpg",
-    "imageCaption": "Trabajadores sufrieron paro cardiorrespiratorio al intoxicarse en sala de bombas de un edificio",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/trabajadores-sufrieron-paro-cardiorrespiratorio-al-intoxicarse-en-sala/2026-12-30/180421.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio, la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial, ubicado en la intersección de las avenidas Simón Bolívar y Ortúzar, donde se encontraban tres personas.",
-      "Al descender al nivel -1 del inmueble, Bomberos se percató de que los afectados se habían desmayado, por lo que procedió a su extracción desde el lugar. Una vez que los voluntarios confirmaron la inhalación de monóxido de carbono, tanto personal bomberil como del SAMU iniciaron maniobras de reanimación.",
-      "Los funcionarios de salud verificaron que dos trabajadores habían entrado en paro cardiorrespiratorio, lo que motivó el traslado de cada uno hasta el Hospital Militar y al Hospital de Carabineros, respectivamente.",
-      "SALE RX5, Q2 A 10-5 AVENIDA SIMON BOLIVAR / AVENIDA ORTUZAR https://t.co/iBKs46NRZV — Central CBÑ (@cbnunoa132) December 30, 2026 El comandante Mauricio Valderrama, de la Cuarta Compañía del Cuerpo de Bomberos de Ñuñoa, añadió que \"tenemos un tercer lesionado que se encuentra en buenas condiciones\", mas sigue siendo atendido con oxígeno en el sitio del suceso.",
-      "La emergencia química ya se encuentra controlada, pero el edificio fue evacuado en su totalidad para realizar labores de ventilación."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-7726742dfafe",
-    "title": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
-    "summary": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
-    "category": "Nacional",
-    "date": "2026-12-30T20:34:05.000Z",
-    "readTime": "1 min de lectura",
-    "views": 338,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230173405.jpg",
-    "imageCaption": "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/hay-riesgo-de-que-las-nubes-oculten-los-fuegos-artificiales-en/2026-12-30/173405.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Hay riesgo de que las nubes oculten los fuegos artificiales en Valparaíso y Viña"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-b1e9561f396b",
-    "title": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
-    "summary": "Mauricio Brito, director del Hub Providencia , presentó Studio Lab, el primer estudio municipal gratuito pensado para que emprendedores y vecinos graben podcast, vodcast y fotografías profesionales con el fin de visibilizar sus marcas. E...",
-    "category": "Economía",
-    "date": "2026-12-30T19:54:12.000Z",
-    "readTime": "2 min de lectura",
-    "views": 852,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230165412.jpg",
-    "imageCaption": "Studio Lab: Providencia abre estudio municipal gratuito de podcast, vodcast y fotografía",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/economia/pymes/studio-lab-providencia-abre-estudio-municipal-gratuito-de-podcast/2026-12-30/165412.html",
-    "tags": [
-      "Economía"
-    ],
-    "content": [
-      "Mauricio Brito, director del Hub Providencia, presentó Studio Lab, el primer estudio municipal gratuito pensado para que emprendedores y vecinos graben podcast, vodcast y fotografías profesionales con el fin de visibilizar sus marcas. En Esa es la Idea en Cooperativa, el ingeniero comercial resaltó que la propuesta cierra la brecha para posicionar negocios locales.",
-      "Frente a estudios que cobran entre 120 mil y 150 mil pesos por capítulo, recalcó que \"no puede depender de tener plata o no si es que te puedes visibilizar a través de estas nuevas herramientas\". Ubicado en Los Jesuitas 881, el recinto brinda equipamiento de primer nivel y apoyo técnico en sesiones de 50 minutos los lunes y martes.",
-      "El representante del proyecto agregó que instruirán en edición e inteligencia artificial, pues \"no queremos que vengan una sola vez, graben su capítulo y después no aparezcan más\". Desde diciembre, el espacio suma más de cien solicitudes sobre cultura, idiomas o finanzas, excluyendo política y religión.",
-      "Brito indicó que priorizan contenidos de \"emprendimiento, microempresa, innovación, empleo, turismo\", integrando a independientes, \"un segmento que muchas veces está desatendido\". Los interesados deben llenar el formulario difundido en Instagram y LinkedIn de Hub Providencia para evaluar su proyecto y agendar hora.",
-      "\"Te queremos formar (...) para que lo que estés haciendo tenga los mejores resultados posibles y tu emprendimiento sea efectivamente exitoso\", concluyó Brito."
     ],
     "embeds": []
   }
