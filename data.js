@@ -26,6 +26,36 @@ window.INITIAL_ARTICLES = [
     "scraped": true
   },
   {
+    "id": "rss-4868ee56c0d2",
+    "title": "Zampedri y Ortiz fueron los mejores del fútbol chileno en encuesta de Diario El País",
+    "summary": "El artillero de Universidad Católica y el estratega campeón con Colo Colo ganaron el tradicional sondeo del diario uruguayo.",
+    "category": "Deportes",
+    "date": "2026-12-31T13:17:51.000Z",
+    "readTime": "2 min de lectura",
+    "views": 949,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231101751.jpg",
+    "imageCaption": "Zampedri y Ortiz fueron los mejores del fútbol chileno en encuesta de Diario El País",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/el-mejor-de-america/zampedri-y-ortiz-fueron-los-mejores-del-futbol-chileno-en-encuesta-de/2026-12-31/101751.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El artillero de Universidad Católica y el estratega campeón con Colo Colo ganaron el tradicional sondeo del diario uruguayo.",
+      "El prestigioso diario uruguayo El País dio a conocer este jueves 31 de diciembre los resultados de su tradicional encuesta anual \"América le responde a El País\", instancia en la que el delantero de Universidad Católica Fernando Zampedri y el técnico de Colo Colo, Fernando Ortiz, fueron galardonados como los grandes protagonistas del fútbol chileno en 2026.",
+      "El sondeo continental, que reúne la votación de más de 250 periodistas deportivos de 16 países de América, consagró al ariete de la UC como el mejor futbolista de nuestro balompié.",
+      "El \"Toro\" se adjudicó la distinción luego de completar otra temporada sobresaliente con la camiseta cruzada, coronándose como el máximo artillero del Campeonato Nacional con notables 30 anotaciones y con un total de 40 dianas en todas las competiciones.",
+      "En el apartado de los directores técnicos, el reconocimiento al Mejor Entrenador en Chile recayó en Fernando Ortiz. El estratega trasandino lideró las preferencias tras conquistar el título de la Primera División en la banca de Colo Colo, asegurando además los boletos directos del \"Cacique\" a la fase de grupos de la Copa Libertadores 2027."
+    ],
+    "embeds": [
+      {
+        "type": "instagram",
+        "url": "https://www.instagram.com/p/DhnIO-SlR2M/"
+      }
+    ],
+    "scraped": true
+  },
+  {
     "id": "rss-14f01b198b64",
     "title": "Incendio en Paine dejó cuatro fallecidos, entre ellos un niño de tres años",
     "summary": "Tres viviendas fueron destruidas por las llamas.",
@@ -887,29 +917,6 @@ window.INITIAL_ARTICLES = [
       "El representante del proyecto agregó que instruirán en edición e inteligencia artificial, pues \"no queremos que vengan una sola vez, graben su capítulo y después no aparezcan más\". Desde diciembre, el espacio suma más de cien solicitudes sobre cultura, idiomas o finanzas, excluyendo política y religión.",
       "Brito indicó que priorizan contenidos de \"emprendimiento, microempresa, innovación, empleo, turismo\", integrando a independientes, \"un segmento que muchas veces está desatendido\". Los interesados deben llenar el formulario difundido en Instagram y LinkedIn de Hub Providencia para evaluar su proyecto y agendar hora.",
       "\"Te queremos formar (...) para que lo que estés haciendo tenga los mejores resultados posibles y tu emprendimiento sea efectivamente exitoso\", concluyó Brito."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-e08ee8334b37",
-    "title": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
-    "summary": "Diego Taveira , representante del fallecido arquero de Santos Diógenes Vinicius , entregó detalles de la tragedia ocurrida en el balneario brasileño de Búzios y reveló que el futbolista perdió la vida cuando intentaba salvar a su hijo de...",
-    "category": "Deportes",
-    "date": "2026-12-30T19:44:50.000Z",
-    "readTime": "2 min de lectura",
-    "views": 649,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230164450.jpg",
-    "imageCaption": "Diógenes Vinicius se lanzó al mar sin saber nadar para salvar a su hijo, contó su agente",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/diogenes-vinicius-se-lanzo-al-mar-sin-saber-nadar-para-salvar-a-su-hijo/2026-12-30/164450.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Diego Taveira, representante del fallecido arquero de Santos Diógenes Vinicius, entregó detalles de la tragedia ocurrida en el balneario brasileño de Búzios y reveló que el futbolista perdió la vida cuando intentaba salvar a su hijo de 11 meses, pese a que no sabía nadar.",
-      "En declaraciones a Globo News, el agente explicó que el pequeño cayó al mar producto del fuerte oleaje y que tanto su niñera como el guardameta se lanzaron al agua para intentar rescatarlo. \"Fue un acto de desesperación, un acto paternal, de amor paternal\", expresó Taveira, quien precisó que el futbolista no sabía nadar y tampoco llevaba chaleco salvavidas.",
-      "El cuerpo del arquero de 25 años fue encontrado durante la mañana de este miércoles, tras un operativo de búsqueda. En el accidente también fallecieron su madre, su hijo y la niñera del menor.",
-      "Por otro lado, Taveira señaló que María Clara Coutinho, esposa del futbolista y sobreviviente de la tragedia, presentó una denuncia contra el conductor de la embarcación por una presunta falta de auxilio a las víctimas, situación que fue desmentida por el abogado del implicado. El velatorio del guardameta, su madre y su hijo está previsto para este jueves 31 de diciembre en el Estadio Vila Belmiro, recinto de Santos."
     ],
     "embeds": []
   }
