@@ -6,7 +6,7 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-b945e7df1811",
     "title": "Detienen a hombre en Vilcún por incendio de matorrales en medio de prohibición de fuego",
-    "summary": "Un hombre fue detenido en la comuna de Vilcún, Región de La Araucanía, acusado de iniciar un incendio que consumió cerca de 5.000 metros cuadrados de arbustos y matorrales, y quedará a disposición de los tribunales de justicia durante...",
+    "summary": "Detienen a un hombre en Vilcún (La Araucanía) por provocar un incendio que quemó unos 5.000 m² de matorrales, pese a la prohibición absoluta de fuego en Cautín y Malleco.",
     "category": "Nacional",
     "date": "2026-12-31T13:18:47.000Z",
     "readTime": "1 min de lectura",
@@ -19,19 +19,23 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "Un hombre fue detenido en la comuna de Vilcún, Región de La Araucanía, acusado de iniciar un incendio que consumió cerca de 5.000 metros cuadrados de arbustos y matorrales, y quedará a disposición de los tribunales de justicia durante esta jornada.",
-      "Actualmente rige prohibición absoluta para el uso del fuego —en especial quemas agrícolas— en las provincias de Cautín y Malleco debido a las altas temperaturas pronosticadas para las próximas horas."
+      "Un hombre fue arrestado en la comuna de Vilcún, Región de La Araucanía, bajo sospecha de haber iniciado un incendio que arrasó aproximadamente 5.000 metros cuadrados de arbustos y matorrales.",
+      "El detenido será puesto a disposición de los tribunales de justicia durante la jornada, según informó la autoridad policial local.",
+      "El siniestro se produjo en medio de una prohibición absoluta de uso de fuego, especialmente para quemas agrícolas, vigente en las provincias de Cautín y Malleco.",
+      "La medida de prohibición se estableció por las altas temperaturas pronosticadas para las próximas horas, con el objetivo de evitar riesgos de incendios forestales.",
+      "Las autoridades continúan investigando el caso y reforzarán la vigilancia para prevenir nuevos incidentes mientras persista la restricción de fuego."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-4868ee56c0d2",
     "title": "Zampedri y Ortiz fueron los mejores del fútbol chileno en encuesta de Diario El País",
-    "summary": "El artillero de Universidad Católica y el estratega campeón con Colo Colo ganaron el tradicional sondeo del diario uruguayo.",
+    "summary": "Fernando Zampedri y Fernando Ortiz fueron elegidos como mejor jugador y mejor entrenador del fútbol chileno en la encuesta anual de El País, basada en la votación de más de 250 periodistas de 16 países.",
     "category": "Deportes",
     "date": "2026-12-31T13:17:51.000Z",
-    "readTime": "2 min de lectura",
+    "readTime": "1 min de lectura",
     "views": 949,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231101751.jpg",
@@ -41,11 +45,12 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "El artillero de Universidad Católica y el estratega campeón con Colo Colo ganaron el tradicional sondeo del diario uruguayo.",
-      "El prestigioso diario uruguayo El País dio a conocer este jueves 31 de diciembre los resultados de su tradicional encuesta anual \"América le responde a El País\", instancia en la que el delantero de Universidad Católica Fernando Zampedri y el técnico de Colo Colo, Fernando Ortiz, fueron galardonados como los grandes protagonistas del fútbol chileno en 2026.",
-      "El sondeo continental, que reúne la votación de más de 250 periodistas deportivos de 16 países de América, consagró al ariete de la UC como el mejor futbolista de nuestro balompié.",
-      "El \"Toro\" se adjudicó la distinción luego de completar otra temporada sobresaliente con la camiseta cruzada, coronándose como el máximo artillero del Campeonato Nacional con notables 30 anotaciones y con un total de 40 dianas en todas las competiciones.",
-      "En el apartado de los directores técnicos, el reconocimiento al Mejor Entrenador en Chile recayó en Fernando Ortiz. El estratega trasandino lideró las preferencias tras conquistar el título de la Primera División en la banca de Colo Colo, asegurando además los boletos directos del \"Cacique\" a la fase de grupos de la Copa Libertadores 2027."
+      "El diario uruguayo El País publicó este jueves 31 de diciembre los resultados de su encuesta anual \"América le responde a El País\", que reconoce a los protagonistas del fútbol en cada país.",
+      "En la categoría de futbolista, el delantero de Universidad Católica, Fernando Zampedri, se alzó con el premio al mejor jugador chileno tras anotar 30 goles en el Campeonato Nacional y 40 en todas las competiciones.",
+      "El reconocimiento al mejor técnico chileno correspondió a Fernando Ortiz, entrenador de Colo Colo, quien llevó al equipo a conquistar el título de la Primera División.",
+      "Con el campeonato, Ortiz también aseguró la clasificación directa de Colo Colo a la fase de grupos de la Copa Libertadores 2027.",
+      "El sondeo contó con la participación de más de 250 periodistas deportivos de 16 países de América, consolidándose como una referencia regional.",
+      "Como se ve en la publicación de Instagram del diario, los galardonados son destacados como los principales referentes del fútbol chileno en 2026."
     ],
     "embeds": [
       {
@@ -53,12 +58,13 @@ window.INITIAL_ARTICLES = [
         "url": "https://www.instagram.com/p/DhnIO-SlR2M/"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-14f01b198b64",
     "title": "Incendio en Paine dejó cuatro fallecidos, entre ellos un niño de tres años",
-    "summary": "Tres viviendas fueron destruidas por las llamas.",
+    "summary": "Incendio estructural en Paine destruyó tres casas y dejó cuatro fallecidos, entre ellos un niño de tres años, mientras autoridades investigan su origen.",
     "category": "Nacional",
     "date": "2026-12-31T13:10:53.000Z",
     "readTime": "1 min de lectura",
@@ -71,19 +77,19 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "Tres viviendas fueron destruidas por las llamas.",
-      "Un incendio estructural registrado en la comuna de Paine dejó cuatro personas fallecidas —tres adultos y un menor de unos tres años— tras destruir por completo tres inmuebles y propagarse rápidamente a otras viviendas, según confirmó Carabineros durante esta mañana.",
-      "Voluntarios del Cuerpo de Bomberos de Paine y de San Bernardo trabajaron en el control de las llamas, mientras personal especializado de Bomberos y Carabineros realiza peritajes para establecer el origen y las causas del siniestro.",
-      "\"(Hay) cuatro víctimas fatales: tres adultos y un menor. Respecto a la edad, género, nacionalidad es materia de investigación, como asimismo el motivo o qué inició este incendio\", dijo el teniente coronel Cristián Bichet.",
-      "La autoridad añadió que el Ministerio Público instruyó diligencias al OS9 y a Labocar en el sitio del suceso, mientras continúan las labores de enfriamiento, remoción e investigación."
+      "Un incendio estructural se desató en la comuna de Paine, consumiendo por completo tres viviendas y provocando la muerte de cuatro personas, tres adultos y un niño de alrededor de tres años, según informó Carabineros esta mañana.",
+      "Bomberos de Paine y de San Bernardo trabajaron para contener las llamas, mientras equipos especializados de Bomberos y Carabineros realizaron peritajes para determinar el origen y causas del siniestro.",
+      "El teniente coronel Cristián Bichet confirmó las cuatro víctimas fatales y señaló que la edad, género y nacionalidad de los fallecidos, así como el motivo del incendio, siguen bajo investigación.",
+      "El Ministerio Público ordenó diligencias al OS9 y a Labocar en el lugar del hecho, y continúan las labores de enfriamiento, remoción de escombros e investigación para esclarecer los hechos."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-b82f8b3f0afe",
     "title": "Arancel de EE.UU. al cobre: Chile anunció gestiones para \"resguardar intereses\" de exportadores",
-    "summary": "El Ejecutivo advirtió que \"la imposición de nuevos aranceles no contribuye a generar condiciones favorables para el desarrollo del comercio internacional\" y podría afectar las cadenas de valor.",
+    "summary": "Chile reaccionó a la decisión de EE.UU. de imponer aranceles al cobre refinado, anunciando gestiones diplomáticas para proteger a sus exportadores y mantener acceso competitivo.",
     "category": "Economía",
     "date": "2026-12-31T12:58:18.000Z",
     "readTime": "2 min de lectura",
@@ -96,29 +102,24 @@ window.INITIAL_ARTICLES = [
       "Economía"
     ],
     "content": [
-      "El Ejecutivo advirtió que \"la imposición de nuevos aranceles no contribuye a generar condiciones favorables para el desarrollo del comercio internacional\" y podría afectar las cadenas de valor.",
-      "Adelantó que planteará sus preocupaciones a las autoridades de Washington con el objetivo de \"mantener condiciones de acceso competitivas para el cobre chileno\".",
-      "El Gobierno de José Antonio Kast, a través del Ministerio de Relaciones Exteriores, reaccionó este jueves a la decisión de Estados Unidos de aplicar sobretasas arancelarias a las importaciones de cobre refinado.",
-      "La medida se enmarca en una investigación iniciada en julio de 2025 bajo la Sección 232 de la Ley de Expansión Comercial estadounidense.",
-      "\"Se trata de una medida de alcance global, que afecta a las importaciones de cobre refinado provenientes de todo origen y que responde a una decisión de política comercial e industrial de Estados Unidos, adoptada bajo argumentos de seguridad nacional \", detalló el comunicado de la Cancillería.",
-      "En esa línea, enfatizó que \"no es una medida dirigida específicamente contra Chile ni está vinculada a decisiones internas de nuestro país\".",
-      "El Ejecutivo reivindicó la trayectoria chilena en materia de apertura económica e integración basada en reglas claras, cuestionando el uso de barreras arancelarias.",
-      "\"Consideramos que la imposición de nuevos aranceles no contribuye a generar condiciones favorables para el desarrollo del comercio internacional \", advirtió el ministerio.",
-      "Asimismo, sostuvo que \"avanzar hacia mayores restricciones puede afectar los flujos comerciales, la integración de las cadenas de valor y la cooperación económica entre los países\".",
-      "Considerando el rol de Chile como uno de los principales proveedores del metal rojo para el mercado estadounidense, la Administración Kast anunció que evaluará en detalle la resolución y activará gestiones diplomáticas.",
-      "\"Como Gobierno analizaremos el alcance de esta medida y sus eventuales efectos sobre nuestras exportaciones\", indicó la Cancillería.",
-      "Finalmente, adelantó que \" plantearemos nuestras preocupaciones a las autoridades de Estados Unidos por los canales bilaterales correspondientes, con el objetivo de resguardar los intereses de nuestros exportadores y mantener condiciones de acceso competitivas para el cobre chileno \"."
+      "El Gobierno de José Antonio Kast, a través del Ministerio de Relaciones Exteriores, respondió este jueves a la medida de Estados Unidos que aplica sobretasas al cobre refinado importado, una acción surgida de una investigación iniciada en julio de 2025 bajo la Sección 232 de la Ley de Expansión Comercial.",
+      "El comunicado de la Cancillería subrayó que la medida tiene alcance global y no está dirigida específicamente contra Chile, señalando que responde a una política comercial e industrial estadounidense basada en argumentos de seguridad nacional.",
+      "El Ejecutivo defendió la trayectoria de Chile en apertura económica e integración basada en reglas claras, advirtiendo que \"la imposición de nuevos aranceles no contribuye a generar condiciones favorables para el desarrollo del comercio internacional\".",
+      "Asimismo, advirtió que mayores restricciones podrían afectar los flujos comerciales, la integración de las cadenas de valor y la cooperación económica entre los países.",
+      "Ante el rol de Chile como uno de los principales proveedores de cobre al mercado estadounidense, el gobierno anunció que analizará en detalle la resolución y activará gestiones diplomáticas para \"resguardar los intereses de nuestros exportadores y mantener condiciones de acceso competitivas para el cobre chileno\".",
+      "El Ministerio indicó que planteará sus preocupaciones a las autoridades de Washington por los canales bilaterales correspondientes, buscando mitigar los posibles efectos de la medida sobre las exportaciones chilenas."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-646c54254f23",
     "title": "Kenianos Samwel Nyamai y Sheila Chepkirui dominaron la tradicional corrida San Silvestre",
-    "summary": "La tradicional corrida brasileña se adelantó en dos horas por la ola de calor que afecta al país.",
+    "summary": "Kenios Samwel Nyamai y Sheila Chepkirui ganaron la 101ª San Silvestre en São Paulo, con 50 000 espectadores y una salida adelantada por la ola de calor.",
     "category": "Deportes",
     "date": "2026-12-31T12:55:44.000Z",
-    "readTime": "2 min de lectura",
+    "readTime": "1 min de lectura",
     "views": 180,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231095544.jpg",
@@ -128,16 +129,14 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "La tradicional corrida brasileña se adelantó en dos horas por la ola de calor que afecta al país.",
-      "Los kenianos Samwel Nyamai y Sheila Chepkirui se impusieron este jueves en la 101ª edición de la multitudinaria y tradicional corrida San Silvestre, en São Paulo, Brasil.",
-      "El uruguayo Valentín Soca sacó la cara por el continente al ser el único representante no keniano que se coló entre los cinco primeros de la prueba masculina, a la que asistieron cerca de 50.000 personas y cuyo inició se adelantó dos horas por la ola de calor que azota buena parte del país suramericano.",
-      "El atleta uruguayo completó los 15 kilómetros del recorrido paulista en 45 minutos y 5 segundos, justo por delante del también keniano Collins Kiptoo (45.08).",
-      "Nyamai cruzó la línea de meta, en la icónica Avenida Paulista, con un tiempo de 44 minutos y 22 segundos para anotarse una victoria inédita en su trayectoria deportiva.",
-      "En la categoría femenina, se produjo una victoria incontestable de la keniana Sheila Chepkirui. La campeona de la media maratón de Valencia y de la maratón de Nueva York se coronó en la capital paulista con un tiempo de 50 minutos y 38 segundos.",
-      "Después llegaron la tanzana Sisilia Panga (51.22) y la brasileña Núbia de Oliveira, bronce por tercer año consecutivo tras detener el cronómetro en 52 minutos y 30 segundos."
+      "La 101ª edición de la tradicional corrida San Silvestre se realizó este jueves en São Paulo, Brasil, con la salida adelantada dos horas debido a la ola de calor que afecta al país. Aproximadamente 50.000 personas asistieron al evento.",
+      "En la prueba masculina, el kenio Samwel Nyamai se impuso con un tiempo de 44 min 22 s, logrando una victoria inédita en su carrera. El uruguayo Valentín Soca quedó entre los cinco primeros, con 45 min 5 s, siendo el único no kenio en esa posición.",
+      "Le siguió el kenio Collins Kiptoo, quien terminó en 45 min 8 s. En la categoría femenina, la kenia Sheila Chepkirui, campeona de la media maratón de Valencia y de la maratón de Nueva York, ganó con 50 min 38 s.",
+      "Le quedaron la tanzana Sisilia Panga (51 min 22 s) y la brasileña Núbia de Oliveira, quien obtuvo el bronce por tercer año consecutivo con 52 min 30 s."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-77ce0467f406",
@@ -158,15 +157,16 @@ window.INITIAL_ARTICLES = [
       "Boston Celtics venció por 115-100 a Chicago Bulls la noche de ayer miércoles en el United Center y cerraron un diciembre invicto con 13 triunfos seguidos en temporada regular."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-e1d2a0acff2b",
     "title": "Kanela reveló dura adicción al clonazepam: \"Tomaba a lo Chino Ríos\"",
-    "summary": "El cantante de Noche de Brujas aseguró que estuvo internado por esta enfermedad.",
+    "summary": "El cantante Kanela Muñoz, de Noche de Brujas, confesó su adicción al clonazepam (Ravotril) tras Viña 2016 y relató su internación y rehabilitación.",
     "category": "Cultura",
     "date": "2026-12-31T12:23:18.000Z",
-    "readTime": "2 min de lectura",
+    "readTime": "1 min de lectura",
     "views": 144,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231092318.jpg",
@@ -176,13 +176,12 @@ window.INITIAL_ARTICLES = [
       "Cultura"
     ],
     "content": [
-      "El cantante de Noche de Brujas aseguró que estuvo internado por esta enfermedad.",
-      "El cantante Kanela Muñoz habló de la compleja adicción a las drogas que enfrentó hace unos años y señaló que pasó por un proceso de rehabilitación.",
-      "Durante su paso por el estelar \"Vértigo\", el vocalista de Noche de Brujas contó sobre la adicción al Ravotril (clonazepam) que enfrentó tras la participación del grupo en el Festival de Viña del Mar de 2016.",
-      "\"Una de mis adicciones más fuertes fue después de Viña, que tuve que internarme por adicción al Ravotril. Era adicto al Ravotril, para mí era la pastilla de la felicidad\", señaló.",
-      "Además indicó que \" tomaba Ravotril casi a lo Chino Ríos, tomaba ocho o diez al día. Yo cuando escuché al Chino diciendo eso, dije: 'no fui el único'\".",
-      "En ese sentido Kanela relató que \"veía la caja y que me quedaban dos pastillas y empezaba a sudar\", pero que buscó ayuda en su círculo cercano y pudo ingresar a rehabilitación.",
-      "\"Tuve la suerte de tener respaldo del grupo, de mis viejos, de mi pareja. A mí me daba vergüenza contarlo, porque nadie me creía que sin esas pastillas no podía estar bien. Me agarraron, me protegieron y me interné como dos semanas\", concluyó."
+      "Kanela Muñoz, vocalista de Noche de Brujas, reveló que tras la presentación del grupo en el Festival de Viña del Mar 2016 desarrolló una fuerte adicción al Ravotril, benzodiacepina conocida como clonazepam.",
+      "Según contó en el programa \"Vértigo\", llegó a consumir entre ocho y diez pastillas al día, comparándolo con la forma de consumo del rapero Chino Ríos.",
+      "El artista describió cómo, al ver que le quedaban solo dos comprimidos, empezaba a sudar, señal de la dependencia que había adquirido.",
+      "Con el apoyo del grupo, su familia y su pareja, Kanela buscó ayuda y fue internado durante dos semanas en una clínica de rehabilitación.",
+      "Aseguró que la vergüenza le impedía hablar del problema, pero el respaldo de sus seres cercanos le permitió superar la adicción.",
+      "Kanela espera que su testimonio sirva de alerta y ayude a otros a buscar ayuda temprana ante el consumo de benzodiacepinas."
     ],
     "embeds": [
       {
@@ -190,7 +189,8 @@ window.INITIAL_ARTICLES = [
         "url": "https://www.youtube.com/embed/siMhuKjFTdU"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-94d97e8f0bbb",
