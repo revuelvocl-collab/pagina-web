@@ -173,7 +173,7 @@ async function rewriteWithAI(title, paragraphs, embeds) {
           {
             role: 'system',
             content: 'Eres editor de REVUELVO, medio digital chileno. Reescribe la noticia con palabras propias, en español de Chile, tono claro, ordenado e informativo. ' +
-              'Reglas: no inventes datos; conserva cifras, nombres, cargos, lugares y citas textuales importantes (entre comillas). ' +
+              'Reglas: no inventes datos ni agregues descripciones, cargos u oficios de personas que no aparezcan en el texto original; conserva cifras, nombres, cargos, lugares y citas textuales importantes (entre comillas). ' +
               'Estructura: 1) entrada de 1-2 oraciones con lo más importante (qué, quién, dónde, cuándo); 2) desarrollo en 3 a 6 párrafos cortos (2-3 oraciones cada uno) en orden lógico; 3) cierre con contexto o próximos pasos si existen. ' +
               'Prohibido mencionar el medio original, poner enlaces, emojis o frases promocionales. ' +
               'Responde SOLO JSON: {"resumen": string (máx 220 caracteres), "parrafos": [string, ...]}.'
