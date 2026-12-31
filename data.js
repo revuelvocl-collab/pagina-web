@@ -4,6 +4,82 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-35ce32e8b669",
+    "title": "¿Están a la venta? Tonka Tomicic rompió el silencio por supuesto negocio de Parived con sus vestidos",
+    "summary": "Tonka Tomicic salió al paso de un rumor que involucró a Marco Antonio López, conocido como Parived , luego de que se asegurara que el anticuario estaría vendiendo algunas de las prendas que pertenecieron a la animadora. La información fu...",
+    "category": "Cultura",
+    "date": "2026-12-31T03:09:33.000Z",
+    "readTime": "2 min de lectura",
+    "views": 1012,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231000933.jpg",
+    "imageCaption": "¿Están a la venta? Tonka Tomicic rompió el silencio por supuesto negocio de Parived con sus vestidos",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/estan-a-la-venta-tonka-tomicic-rompio-el-silencio-por-supuesto-negocio/2026-12-31/000933.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "Tonka Tomicic salió al paso de un rumor que involucró a Marco Antonio López, conocido como Parived , luego de que se asegurara que el anticuario estaría vendiendo algunas de las prendas que pertenecieron a la animadora. La información fue abordada en el matinal \"Contigo en la Mañana\", de Chilevisión, donde señalaron que el vestuario permanecería en el departamento que ambos compartieron en Vitacura, inmueble que López habría comenzado a abandonar ante un eventual desalojo. Las especulaciones aumentaron luego de que se difundiera una fotografía en la que aparecían varios percheros repletos de vestidos en el patio de la propiedad, lo que generó interrogantes sobre el destino de las prendas. El valor de los vestidos y la respuesta de Tonka En medio de la controversia, el diseñador Ricardo Oyarzún entregó una estimación del valor que podría alcanzar el vestuario de la comunicadora durante un despacho de \"Plan Perfecto\", también de Chilevisión. \"Si empezamos a sumar el valor de cada cosa, yo creo que son sus buenos milloncitos. Cada tenida, del vestuario de día a día, debe costar en promedio unos 800 mil pesos. Pero si hay vestidos de gala , pueden llegar a costar 5, 6, 7 o 10 millones de pesos. Es una cantidad de dinero insospechada\", explicó el especialista. Frente a las versiones, desde el canal se comunicaron directamente con la exMiss Chile, quien descartó que Parived haya comercializado sus prendas y cuestionó el origen de la información. \"No sé de dónde inventan tanto. Mi ropa jamás ha sido vendida por nadie que no sea yo. Lo único que vendí hace un par de años fueron dos vestidos para el Museo de la Moda\", respondió la actual figura de Mega."
+    ]
+  },
+  {
+    "id": "rss-395c0af3fe47",
+    "title": "\"Lo más sano fue renunciar\": Rodrigo Gallina hizo mea culpa tras conflicto con Pamela Díaz",
+    "summary": "Rodrigo \"Gallina\" Avilés volvió a referirse a la polémica discusión que protagonizó con Pamela Díaz en Once Stream, episodio que terminó con su salida del canal digital. En conversación con Julio César Rodríguez y Felipe Cárdenas en el p...",
+    "category": "Cultura",
+    "date": "2026-12-31T02:51:22.000Z",
+    "readTime": "3 min de lectura",
+    "views": 702,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230235122.jpg",
+    "imageCaption": "\"Lo más sano fue renunciar\": Rodrigo Gallina hizo mea culpa tras conflicto con Pamela Díaz",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/lo-mas-sano-fue-renunciar-rodrigo-gallina-hizo-mea-culpa-tras/2026-12-30/235122.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "Rodrigo \"Gallina\" Avilés volvió a referirse a la polémica discusión que protagonizó con Pamela Díaz en Once Stream, episodio que terminó con su salida del canal digital. En conversación con Julio César Rodríguez y Felipe Cárdenas en el programa \"Seré weón\", el ex Yingo recordó que abandonó el estudio muy molesto tras el enfrentamiento: \"Cuando pasó todo esto , fue algo tan real y honesto, que yo salí muy ofuscado del estudio en ese momento\" , recordó. El comunicador también contó que, después de retirarse, se dirigió a una estación de servicio para tomar un café y comenzó a recibir notificaciones sobre la discusión, por lo que decidió llamar a su hermano para conversar sobre lo ocurrido. \"Empecé a recibir notificaciones, llamé a mi hermano. Le digo: recién peleé y no sé si estuvo bien lo que hice, me cuestioné lo que había hecho. No vi de nuevo el video (en ese momento)\", relató. Su decisión de renunciar y la autocrítica Al recordar su salida del proyecto, Gallina aseguró que recibió muestras de apoyo de personas que siguieron el conflicto y explicó por qué consideró que abandonar el espacio era lo más adecuado: \"Yo creo que lo más sano fue renunciar porque tenía que haber justicia de esto que había pasado. Justicia de cómo se vio, justicia para la gente, justicia en todos los sentidos\". Además, reveló que una persona le contó que decidió renunciar a su propio trabajo después de ver cómo él había enfrentado la situación con La Fiera: \"Después de que vio lo que hice, agarró una postura y fue y renunció\", comentó. Otro de los puntos que aclaró fue la polémica por los auspiciadores que mencionó durante su discusión con la modelo, ya que reconoció que, pese a haberlos nombrado como parte de su argumento, no había llevado marcas al canal: \"Yo no llevé ni uno. Ni uno es mío. Todos mis auspiciadores eran por fuera (del canal)\" , explicó. Finalmente, Avilés reconoció que no esperaba que sus palabras provocaran una reacción de ese nivel en la animadora y recordó: \"Yo pensé que la Pame iba a enganchar con eso, pero no, me dijo lo del 'piojento'. No pensé que iba a escalar tanto\"."
+    ]
+  },
+  {
+    "id": "rss-1687800a8935",
+    "title": "Chile no firmó declaración del Escudo de las Américas sobre Cuba por \"limitaciones de tiempo\"",
+    "summary": "El Gobierno de Estados Unidos aseguró este miércoles que Chile no firmó la declaración conjunta del Escudo de las Américas sobre Cuba -tras la reunión de presidentes y representantes realizada el martes en Palm Beach- \"debido a limitacio...",
+    "category": "Cultura",
+    "date": "2026-12-31T01:21:41.000Z",
+    "readTime": "4 min de lectura",
+    "views": 303,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230222141.jpg",
+    "imageCaption": "Chile no firmó declaración del Escudo de las Américas sobre Cuba por \"limitaciones de tiempo\"",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/ee-uu/chile-no-firmo-declaracion-del-escudo-de-las-americas-sobre-cuba-por/2026-12-30/222141.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "El Gobierno de Estados Unidos aseguró este miércoles que Chile no firmó la declaración conjunta del Escudo de las Américas sobre Cuba -tras la reunión de presidentes y representantes realizada el martes en Palm Beach- \"debido a limitaciones de tiempo\" . La Casa Blanca difundió el texto íntegro de dicha declaración , presentándolo como una expresión de apoyo unánime del bloque a su bombardeo ilegal contra La Habana del día lunes . \"Nosotros, los Jefes de Estado y de Gobierno de los países participantes en el Escudo de las Américas, reconocemos las preocupaciones de seguridad expresadas por Estados Unidos respecto al desarrollo de capacidades de drones y misiles en Cuba . Reafirmamos nuestro compromiso compartido de abordar las amenazas a la paz y la seguridad en el hemisferio occidental, teniendo debidamente en cuenta la estabilidad regional\", señala el escrito. \" Solidarizamos con el pueblo cubano en sus aspiraciones de libertad y hacemos un llamado al régimen cubano para que se abstenga de intensificar la violencia contra su propio pueblo o contra cualquier nación miembro o ciudadano del Escudo de las Américas\", añade la nota, suscrita por los presidentes de Estados Unidos, Argentina, Bolivia, Colombia, Costa Rica, República Dominicana, Ecuador, El Salvador, Guyana, Honduras, Panamá, Paraguay, Perú y Trinidad y Tobago. \" Todos los países del Escudo de las Américas firmaron la declaración, excepto Chile, debido a limitaciones de tiempo \", se acota al cierre, vistosamente. https://t.co/VdUDoSGzHE — The White House (@WhiteHouse) December 30, 2026 Contradicción con lo dicho por La Moneda La explicación señalada por esta tarde por Washington contradice la versión que entregó más temprano, en el Palacio de La Moneda, el vocero Gonzalo Arenas , que reivindicó la no-firma como un gesto deliberado y potente , dirigido hacia el resto de los miembros del Escudo. \"Chile fue el único país que no firmó el comunicado o documento que se expuso al final de ese encuentro. ¿Y por qué? La razón de fondo es que, para nosotros, esa declaración no refleja lo que el Gobierno considera (que) es la esencia del Escudo de las Américas, que es la lucha contra el crimen organizado \", explicó el exdiputado y exmilitante UDI. \"Eso es un hecho importante a destacar: Chile fue el único país entre los asistentes que no firmó. Por lo tanto, yo creo que ésa es la noticia, al menos en ese tema\"; enfatizó Arenas al ser consultado por las indecorosas loas que ofrendó el embajador Andrés Ergas a Donald Trump en la cita. \"Nosotros participamos en la declaración sobre (el establecimiento) del Escudo de las Américas en un contexto muy preciso, y en eso Chile no se va a perder un segundo: nosotros estamos por la solución pacífica de los conflictos, creemos en la libre determinación de los Estados, en la soberanía de los Estados, no patrocinamos ni apoyamos acciones armadas de ningún tipo, nunca , (porque) eso iría contra la tradición de la política exterior de Chile \", agregó. En resumen, \"la no firma de esa declaración es un hecho muy potente en el mensaje que quiere dar el país sobre qué entendemos nosotros sobre lo que debería ser el Escudo de las Américas\", resumió Arenas, que aprovechó de aclarar que \"las palabras del embajador Ergas (hacia Trump) fueron palabras a título personal\" ."
+    ]
+  },
+  {
+    "id": "rss-c919a899e520",
+    "title": "Lirquén: Instalan primera piedra de la reconstrucción del conjunto habitacional Ríos de Chile",
+    "summary": "Con la instalación de la primera piedra comenzó este miércoles el proceso de reconstrucción del conjunto habitacional Ríos de Chile , en la localidad de Lirquén, comuna de Penco (Región del Biobío), que resultó completamente destruido a...",
+    "category": "Nacional",
+    "date": "2026-12-31T00:44:55.000Z",
+    "readTime": "2 min de lectura",
+    "views": 869,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230214455.jpg",
+    "imageCaption": "Lirquén: Instalan primera piedra de la reconstrucción del conjunto habitacional Ríos de Chile",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/vivienda/lirquen-instalan-primera-piedra-de-la-reconstruccion-del-conjunto/2026-12-30/214455.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Con la instalación de la primera piedra comenzó este miércoles el proceso de reconstrucción del conjunto habitacional Ríos de Chile , en la localidad de Lirquén, comuna de Penco (Región del Biobío), que resultó completamente destruido a inicios de este año a causa de los incendios forestales que devastaron la zona. El proyecto contempla un total de 1.020 soluciones habitacionales, que serán construidas en dos etapas . El hito adquiere una especial relevancia para la comunidad, puesto que este sector fue el punto donde se registraron más víctimas fatales producto de las llamas. Alexandra Acuña, dirigenta de Ríos de Chile, valoró el inicio de las obras: \"Agradezco mucho porque a principio de año todo era así como incierto. Estábamos en medio de destrucciones, de incendios y de mucha tristeza. No sabíamos qué iba a pasar con nosotros pero hoy, al ver concluido todo esto, de haber pasado un año muy difícil, con muchas gestiones, con muchas reuniones, y concluir este año así, para nosotros es mucha felicidad\". \"Decaímos muchas veces. Uno no cree a veces en los políticos, no cree en sus autoridades, pero creo que hoy día puedo decir que sí cumplieron, y cumplieron todos\" , expresó. Si el desarrollo del proyecto avanza según lo esperado, el año 2027 estará dedicado íntegramente a las faenas de construcción en el terreno . Se proyecta que las nuevas casas serán inauguradas durante el primer trimestre de 2028. Ver esta publicación en Instagram Una publicación compartida por Minvu Biobío (@minvubiobio)"
+    ]
+  },
+  {
     "id": "rss-33c29a6d1025",
     "title": "Musetti aplacó la reacción de Djokovic y conquistó el Six Kings Slam en Arabia Saudita",
     "summary": "Lorenzo Musetti alargó el buen momento con el que terminó la temporada pasada, erigido en el héroe de Italia en la conquista de la Copa Davis, y, tras aplacar la reacción del serbio Novak Djokovic , que llevó el partido al tercer set y e...",
@@ -11,7 +87,7 @@ window.INITIAL_ARTICLES = [
     "date": "2026-12-31T00:32:30.000Z",
     "readTime": "2 min de lectura",
     "views": 671,
-    "featured": true,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230213230.jpg",
     "imageCaption": "Musetti aplacó la reacción de Djokovic y conquistó el Six Kings Slam en Arabia Saudita",
     "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/tenis/musetti-aplaco-la-reaccion-de-djokovic-y-conquisto-el-six-kings-slam-en/2026-12-30/213230.html",
@@ -86,7 +162,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T23:25:14.000Z",
     "readTime": "3 min de lectura",
-    "views": 146,
+    "views": 794,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230202514.png",
     "imageCaption": "Contraloría abrió sumario por banquete de inicio de mandato de Kast",
@@ -327,6 +403,25 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-73a5f1bdd487",
+    "title": "Trabajador falleció tras intoxicarse en sala de bombas de un edificio",
+    "summary": "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubi...",
+    "category": "Nacional",
+    "date": "2026-12-30T21:04:21.000Z",
+    "readTime": "2 min de lectura",
+    "views": 365,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230180421.jpg",
+    "imageCaption": "Trabajador falleció tras intoxicarse en sala de bombas de un edificio",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/trabajador-fallecio-tras-intoxicarse-en-sala-de-bombas-de-un-edificio/2026-12-30/180421.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubicado en la intersección de las avenidas Simón Bolívar y Ortúzar , donde se encontraban tres personas realizando labores de mantención. Dos de ellos se desmayaron producto de la emanación en el nivel -1, mientras que un tercero logró subir para pedir ayuda al conserje , quien a su vez bajó para auxiliar a los afectados. Una vez en el inmueble, personal de Bomberos y del SAMU procedió a su extracción desde el lugar, confirmando que habían inhalado monóxido de carbono, por lo que iniciaron maniobras de reanimación . Los funcionarios de salud verificaron que estos dos trabajadores habían entrado en paro cardiorrespiratorio , lo que motivó el traslado de cada uno hasta el Hospital Militar y al Hospital de Carabineros, respectivamente . Finalmente, en horas de la noche, se confirmó el fallecimiento de uno de los intoxicados , lo que motivó la concurrencia de la Brigada de Homicidios de la PDI al edificio para realizar las primeras diligencias del caso. Ver esta publicación en Instagram Una publicación compartida por FirePhoto.cl | Fotografia Bomberos (@firephoto.cl) El comandante Mauricio Valderrama , de la Cuarta Compañía del Cuerpo de Bomberos de Ñuñoa, añadió que \"tenemos un tercer lesionado que se encuentra en buenas condiciones\" , quien fue atendido con oxígeno en el sitio del suceso. La emergencia química ya fue controlada , pero en su momento obligó a evacuar el edificio en su totalidad para realizar labores de ventilación . Según información preliminar, un motor de combustión instalado de forma irregular originó la emanación del gas."
+    ]
+  },
+  {
     "id": "rss-0c81a87f399e",
     "title": "Trabajadores sufrieron paro cardiorrespiratorio al intoxicarse en sala de bombas de un edificio",
     "summary": "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubi...",
@@ -542,7 +637,7 @@ window.INITIAL_ARTICLES = [
     "category": "Deportes",
     "date": "2026-12-30T18:52:43.000Z",
     "readTime": "1 min de lectura",
-    "views": 555,
+    "views": 769,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000016120261230155243.jpg",
     "imageCaption": "¡Para reír en el final de año! Los mejores memes deportivos del 2026",
@@ -590,101 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Godoy Cruz de Mendoza quiere repatriar al delantero argentino Juan Martín Lucero y presentó una oferta a Universidad de Chile para contar con sus servicios en la temporada 2027. Según información de Cooperativa Deportes, el conjunto trasandino puso sobre la mesa una propuesta de 250 mil dólares por el pase del futbolista, cuya salida del elenco universitario está avanzada. De concretarse la operación, el \"Gato\", oriundo de Mendoza, vivirá una segunda etapa en Godoy Cruz , club en el que militó en 2019. La eventual partida del atacante se da a pocos días del retorno a las actividades del plantel azul, que está citado para este sábado 2 de enero a los exámenes médicos y que iniciará el lunes 4 los trabajos de pretemporada."
-    ]
-  },
-  {
-    "id": "rss-087327c41ea2",
-    "title": "La U gestiona reunión presencial con Alexis Sánchez para destrabar su fichaje",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad de Chile vive momentos determinantes en su ambicioso anhelo de concretar el fichaje de Alexis Sánchez luego de las declaraciones que brindó el atacante en el aeropuerto...",
-    "category": "Deportes",
-    "date": "2026-12-30T18:29:41.000Z",
-    "readTime": "3 min de lectura",
-    "views": 867,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152941.jpg",
-    "imageCaption": "La U gestiona reunión presencial con Alexis Sánchez para destrabar su fichaje",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-gestiona-reunion-presencial-con-alexis-sanchez-para-destrabar-su/2026-12-30/152941.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad de Chile vive momentos determinantes en su ambicioso anhelo de concretar el fichaje de Alexis Sánchez luego de las declaraciones que brindó el atacante en el aeropuerto de Santiago ayer martes, donde remarcó que mantiene contrato con el CF Montreal. Es por eso que desde en el Centro Deportivo Azul realizan intensas gestiones para sostener una reunión presencial con el delantero antes de que emprenda el retorno a Norteamérica. Según informamos en Cooperativa Deportes , las conversaciones entre la cúpula estudiantil y el círculo del goleador histórico de La Roja continúan plenamente activas y bajo estricta reserva. En ese sentido, las mesuradas palabras del tocopillano en su arribo a la capital respondieron a una estrategia de precaución legal para no arriesgar eventuales conflictos o demandas con el cuadro canadiense, que vigila atentamente cada pronunciamiento público del futbolista. La fórmula que puede destrabar la operación El principal nudo que traba la operación reside en la indemnización para rescindir su vínculo con la Major League Soccer (MLS), tasada en una cifra cercana a los dos millones de dólares. Para resolver este obstáculo, ha tomado fuerza una alternativa compartida: dividir el monto en partes iguales. De esta forma, un millón de dólares sería asumido entre el jugador y su agencia de representación (Vibra), mientras que el millón restante sería cubierto por Universidad de Chile , ya sea a través de un esquema de cuotas diferidas o prorrateado dentro de la estructura de su sueldo. Este esfuerzo económico se daría en un contexto financiero que la directiva laica mira con cautela, a la espera de la tramitación de una \"ley corta\" que prorrogue los auspicios de las casas de apuestas —clave para asegurar cerca de 4,5 millones de dólares para el presupuesto 2027— y a la espera de los ingresos oficiales de la Copa Libertadores, los cuales serán solo por derecho de televisión debido al castigo internacional que pesa sobre los azules. En señal de la absoluta prioridad que tiene la operación, en la interna universitaria ya tienen reservado el dorsal para el atacante: la histórica camiseta número \"10\", vacante tras la partida de Lucas Assadi, aguarda en el camarín azul por la decisión final del goleador histórico de la Roja."
-    ]
-  },
-  {
-    "id": "rss-bc8882d44e95",
-    "title": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afectó a viviendas",
-    "summary": "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) ordenó esta tarde una evacuación del Fundo Viña del Bosque , exsector Las Cabras, de la comuna de Villa Alemana , Región de Valparaíso, debido a un incendio foresta...",
-    "category": "Nacional",
-    "date": "2026-12-30T18:21:33.000Z",
-    "readTime": "2 min de lectura",
-    "views": 669,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230152133.jpg",
-    "imageCaption": "Senapred ordenó evacuar sector de Villa Alemana por incendio forestal que afectó a viviendas",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/senapred-ordeno-evacuar-sector-de-villa-alemana-por-incendio-forestal/2026-12-30/152133.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) ordenó esta tarde una evacuación del Fundo Viña del Bosque , exsector Las Cabras, de la comuna de Villa Alemana , Región de Valparaíso, debido a un incendio forestal que afectó a tres inmuebles. El órgano activó la mensajería SAE para reforzar la salida de la comunidad. #SENAPREDInforma ¡ATENCIÓN! Por incendio forestal SENAPRED solicita evacuar Fundo Viña del Bosque ex sector Las Cabras, comuna de #VillaAlemana, Región de Valparaíso. Para reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades. Más información en: https://t.co/Z5SN6iD3v3 — SENAPRED (@Senapred) December 30, 2026 El fuego alcanzó a tres inmuebles: dos viviendas fueron destruidas por las llamas y una bodega resultó afectada . La Corporación Nacional Forestal (Conaf) reportó el despliegue de seis brigadas, dos helicópteros, cinco aviones cisterna, un avión de observación , otro de coordinación y una compañía de Bomberos. La emergencia fue controlada tras afectar 1,13 hectáreas de terreno, y luego de ello Senapred canceló la alerta roja que había declarado previamente. CONTROLADO Incendio forestal Las Cabras, comuna de Villa Alemana, Región de Valparaíso. Superficie: 1,13 hectáreas. https://t.co/ajpMV91eQA — CONAF - Corporación Nacional Forestal (@conaf_minagri) December 30, 2026 #SenapredValpo Se cancela Alerta Roja para la comuna de Villa Alemana por incendio forestal. https://t.co/FMzGV9zllc https://t.co/kDrIu3Dy6O — SENAPRED (@Senapred) December 30, 2026"
-    ]
-  },
-  {
-    "id": "rss-a4582b04edf3",
-    "title": "Diego Valdés y fichaje en Colo Colo: Un lindo desafío para mí",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El mediocampista nacional Diego Valdés fue presentado este miércoles como tercer refuerzo de Colo Colo para la temporada 2027 y manifestó su entusiasmo por regresar al fútbol chile...",
-    "category": "Deportes",
-    "date": "2026-12-30T18:18:37.000Z",
-    "readTime": "2 min de lectura",
-    "views": 206,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230151837.jpg",
-    "imageCaption": "Diego Valdés y fichaje en Colo Colo: Un lindo desafío para mí",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/diego-valdes-y-fichaje-en-colo-colo-un-lindo-desafio-para-mi/2026-12-30/151837.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El mediocampista nacional Diego Valdés fue presentado este miércoles como tercer refuerzo de Colo Colo para la temporada 2027 y manifestó su entusiasmo por regresar al fútbol chileno tras una extensa trayectoria en el extranjero. El futbolista señaló que \"sabemos la importancia que tiene esta camiseta, estoy preparado, sé lo que es estar acá. Es un lindo desafío para mí en lo personal\", y aseguró estar en buenas condiciones físicas para iniciar la pretemporada junto a sus compañeros. Uno de sus principales objetivos será disputar la Copa Libertadores , torneo que calificó como una competencia que todo futbolista desea jugar, además de recuperar su espacio en La Roja. \" Me ilusiona volver a la selección, la verdad. Todo jugador desea estar ahí\", expresó. Valdés también destacó la influencia de Fernando Ortiz , con quien coincidió en América de México, y reconoció que una conversación telefónica con el entrenador fue determinante para concretar su llegada. Además, recordó que le dedicó un gol cuando falleció la madre del estratega argentino. El volante aseguró que trabajará para recuperar su mejor versión futbolística y manifestó su disposición a ocupar la posición que requiera el cuerpo técnico. Asimismo, reconoció que casi toda su familia es hincha de Colo Colo y que soñaba con vestir la camiseta del \"Cacique\". Finalmente, abordó su amistad con Felipe Mora , nuevo delantero de Universidad de Chile, y la posibilidad de reencontrarse con Claudio Baez a en Macul. Sobre el primero, recalcó que \"cuando estamos dentro de la cancha somos rivales\", mientras que del segundo destacó su calidad futbolística y dejó un eventual fichaje en manos de la dirigencia."
-    ]
-  },
-  {
-    "id": "rss-2a7c8c567ea7",
-    "title": "Jaime Pizarro y futuro de Brayan Cortés: Hay una situación por resolver",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El director de Blanco y Negro y encargado del área deportiva de Colo Colo, Jaime Pizarro, reconoció que todavía deben resolver el futuro del arquero Brayan Cortés , quien durante l...",
-    "category": "Deportes",
-    "date": "2026-12-30T18:14:20.000Z",
-    "readTime": "2 min de lectura",
-    "views": 422,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230151420.jpg",
-    "imageCaption": "Jaime Pizarro y futuro de Brayan Cortés: Hay una situación por resolver",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jaime-pizarro-y-futuro-de-brayan-cortes-hay-una-situacion-por-resolver/2026-12-30/151420.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El director de Blanco y Negro y encargado del área deportiva de Colo Colo, Jaime Pizarro, reconoció que todavía deben resolver el futuro del arquero Brayan Cortés , quien durante la temporada 2026 estuvo a préstamo en Argentinos Juniors. Durante la presentación de Diego Valdés, el dirigente fue consultado sobre la eventual contratación de otro guardameta y recordó que Vozinha renovó su contrato, mientras que Fernando de Paul, Eduardo Villanueva y Gabriel Maureira mantienen vínculos vigentes con la institución. \"Hay una situación por resolver respecto de Brayan Cortés. Uno podría decir: ¿Le parece a usted que necesitamos otro arquero?\", sostuvo Pizarro, quien además destacó la condición de seleccionado sub 20 de Maureira y dejó en manos del cuerpo técnico la elección del titular. Respecto a la búsqueda de un defensa central, el exfutbolista consideró que la incorporación de Matías Catalán permitió complementar las alternativas disponibles en la zaga y sostuvo que \"es un grupo de defensores que está bastante completo\". Por otra parte, Pizarro reveló que una de las decisiones adoptadas en la planificación deportiva fue reservar al menos un cupo de extranjero para atender eventuales necesidades durante la temporada, sin que exista la obligación de utilizar todos los espacios disponibles en el actual mercado de fichajes. El dirigente evitó pronunciarse sobre las negociaciones por Bruno Barticciotto , valoró los avances alcanzados en la conformación del equipo y expresó su deseo de completar el proceso antes del inicio de la pretemporada, programada para el martes 5 de enero."
-    ]
-  },
-  {
-    "id": "rss-7f89dbb94a22",
-    "title": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
-    "summary": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
-    "category": "Nacional",
-    "date": "2026-12-30T17:57:08.000Z",
-    "readTime": "1 min de lectura",
-    "views": 701,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230145708.jpg",
-    "imageCaption": "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ano-nuevo-2027-en-la-torre-entel-horarios-artistas-cortes-de-transito/2026-12-30/145708.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro"
     ]
   }
 ];
