@@ -4,14 +4,71 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-33c29a6d1025",
+    "title": "Musetti aplacó la reacción de Djokovic y conquistó el Six Kings Slam en Arabia Saudita",
+    "summary": "Lorenzo Musetti alargó el buen momento con el que terminó la temporada pasada, erigido en el héroe de Italia en la conquista de la Copa Davis, y, tras aplacar la reacción del serbio Novak Djokovic , que llevó el partido al tercer set y e...",
+    "category": "Deportes",
+    "date": "2026-12-31T00:32:30.000Z",
+    "readTime": "2 min de lectura",
+    "views": 671,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230213230.jpg",
+    "imageCaption": "Musetti aplacó la reacción de Djokovic y conquistó el Six Kings Slam en Arabia Saudita",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/tenis/musetti-aplaco-la-reaccion-de-djokovic-y-conquisto-el-six-kings-slam-en/2026-12-30/213230.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Lorenzo Musetti alargó el buen momento con el que terminó la temporada pasada, erigido en el héroe de Italia en la conquista de la Copa Davis, y, tras aplacar la reacción del serbio Novak Djokovic , que llevó el partido al tercer set y estuvo a un paso de la remontada, se impuso por 6-2, 5-7 y 7-6(4) en la final de la exhibición Six Kings Slam disputada en Riad. El choque, que parecía un paseo al principio dada la superioridad del transalpino, se convirtió en un choque épico que resolvió Musetti, que evitó la remontada del ganador de veinticuatro Grand Slam. Después de ganar con solvencia a Daniil Medvedev en cuartos de final y a Carlos Alcaraz en semifinales tumbó al ganador de veinticuatro grand slams en un choque que solventó en casi tres horas y que necesitó del desempate para establecer al campeón. El transalpino, reclutado para el torneo a última hora, igual que el noruego Casper Ruud, como sustitutos del estadounidense Taylor Fritz y el australiano Alex de Miñaur, que renunciaron poco antes de su inicio, se mostró más fresco que nadie, con más motivación y más velocidad de piernas y en su juego. El comienzo fue una declaración de intenciones para Musetti, que se irá a Italia con un premio con el que hace un mes no contaba. Seis millones de dólares y una raqueta tamaño natural, de oro macizo, valorado en 250.000 dólares . Se trata de la segunda victoria de Musetti sobre Djokovic en 12 duelos, la primera desde que se impuso en Montecarlo 2023, en tierra, el único encuentro oficial que el italiano ha ganado al serbio, consolidó el buen momento del transalpino que finalizó el 2026 con una evidente declaración de intenciones y con grandes objetivos a la vista."
+    ]
+  },
+  {
+    "id": "rss-b3870696733f",
+    "title": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
+    "summary": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
+    "category": "Deportes",
+    "date": "2026-12-31T00:11:23.000Z",
+    "readTime": "1 min de lectura",
+    "views": 700,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230211123.jpg",
+    "imageCaption": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-tiene-en-carpeta-a-un-defensor-formado-en-la-uc/2026-12-30/211123.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "Universidad de Chile tiene en carpeta a un defensor formado en la UC"
+    ]
+  },
+  {
+    "id": "rss-9a97843d32d1",
+    "title": "Mario Carrera, exfiscal regional de Arica, asumió en Valparaíso",
+    "summary": "Mario Carrera asumió como nuevo fiscal regional de Valparaíso , luego de recibir el mando de la ahora expersecutora regional Claudia Perivancich , quien dejó el cargo después de ocho años. Con este traspaso, el abogado liderará el Minist...",
+    "category": "Nacional",
+    "date": "2026-12-31T00:01:26.000Z",
+    "readTime": "2 min de lectura",
+    "views": 480,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230210126.jpeg",
+    "imageCaption": "Mario Carrera, exfiscal regional de Arica, asumió en Valparaíso",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/judicial/ministerio-publico/mario-carrera-exfiscal-regional-de-arica-asumio-en-valparaiso/2026-12-30/210126.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Mario Carrera asumió como nuevo fiscal regional de Valparaíso , luego de recibir el mando de la ahora expersecutora regional Claudia Perivancich , quien dejó el cargo después de ocho años. Con este traspaso, el abogado liderará el Ministerio Público en la región de Valparaíso por los próximos ocho años. En su nueva gestión, Carrera deberá hacerse cargo de distintas causas en tramitación, entre las que destacan el caso SQM , el caso Firmas y temáticas relacionadas con crimen organizado. 📢Asume nuevo Fiscal Regional de Valparaíso Mario Carrera Guerrero tras Ceremonia de Investidura. 📌Se enfocará en la persecución penal estratégica, inteligencia territorial, presencia en terreno y fortalecimiento de los equipos de trabajo. https://t.co/GSIq1I9QT1 https://t.co/HSXaIX6EYg — Fiscalía Regional de Valparaíso (@FRValparaiso) December 30, 2026 Respecto a las causas que deberá asumir, el nuevo fiscal regional de Valparaíso sostuvo que recién podrá conocer en detalle las investigaciones una vez ocupado el cargo. \"Nosotros, incluso con anterioridad, no podemos conocer las investigaciones que lleven otros fiscales, ni adjuntos ni regionales. Así que hoy día tengo las primeras reuniones con el equipo para ir abordando las distintas temáticas que están hoy en tramitación en esta Fiscalía\", explicó el persecutor. En la ceremonia también se hizo presente el fiscal nacional, Ángel Valencia , quien confirmó que las causas nacionales que Mario Carrera lideraba como fiscal regional de Arica y Parinacota (2021-2026) se mantendrán bajo su cargo, entre ellas, el bullado caso Audios ."
+    ]
+  },
+  {
     "id": "rss-f3af624fa540",
     "title": "Metro anticipa que la futura Línea 7 descongestionará en un 25% la Línea 1",
     "summary": "El gerente general de Metro de Santiago, Felipe Bravo , anticipó en Cooperativa que la futura Línea 7 del tren subterráneo , que será inaugurada en 2028, descongestionará en cerca de un 25% la Línea 1 . \" La Línea 7 es una tremenda notic...",
     "category": "Nacional",
     "date": "2026-12-30T23:46:17.000Z",
     "readTime": "4 min de lectura",
-    "views": 842,
-    "featured": true,
+    "views": 396,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230204617.jpg",
     "imageCaption": "Metro anticipa que la futura Línea 7 descongestionará en un 25% la Línea 1",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/transportes/metro/metro-anticipa-que-la-futura-linea-7-descongestionara-en-un-25-la-linea/2026-12-30/204617.html",
@@ -20,6 +77,25 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "El gerente general de Metro de Santiago, Felipe Bravo , anticipó en Cooperativa que la futura Línea 7 del tren subterráneo , que será inaugurada en 2028, descongestionará en cerca de un 25% la Línea 1 . \" La Línea 7 es una tremenda noticia para la ciudad , y no solo para el millón y medio de personas que vive a lo largo de ella -en las comunas de Cerro Navia, Quinta Normal, Recoleta, Santiago, Providencia, Las Condes y Vitacura- c on una reducción de viaje muy importante , pero además es muy importante para el resto de la red, porque nos va a permitir descongestionar la Línea 1 en aproximadamente un 25% \", destacó en Lo que Queda del Día . Lo anterior se explica porque las estaciones Puente Cal y Canto (Línea 2 y Línea 3) y Baquedano (Línea 1 y Línea 5) \"van a ser estaciones de combinación múltiple\" con la apertura de este nuevo tramo, mientras que \" Pedro de Valdivia va a permitir combinar entre Línea 1 y Línea 7 , e Isidora Goyenechea también va a descargar la estación Manquehue de la Línea 1\". Con todo, \" la Línea 7 va a correr en paralelo como una especie de 'línea exprés': con pocas estaciones, con mucha mayor velocidad de desplazamiento que la Línea 1, y eso va a generar una mucha mejor condición de servicio para todos los pasajeros de la red, porque sabemos que el 40% de los viajes que se realizan pasan en algún minuto por la Línea 1\", observó. En cuanto a los avances de este proyecto , Bravo relevó que \"precisamente hoy (miércoles) hubo un hito muy importante en la Línea 7, con el decimoséptimo encuentro de túneles; ya tenemos 22 kilómetros construidos de los 26 que abarca . Vamos avanzando de manera bien acelerada (porque) ya tenemos un 50% de avance de esa línea\". Hoy estuvimos en el pique de Puente Cal y Canto, para ser parte del último encuentro de túneles del año de #L7. Un nuevo hito que nos permite alcanzar 22 kilómetros de túneles construidos y completar una conexión de aproximadamente 5,2 kilómetros. La actividad contó con la participación del biministro Louis de Grange, junto a Patricio Rey, presidente de Metro, y Felipe Bravo, gerente general. ¡Línea 7 sigue avanzando! — Metro de Santiago (@metrodesantiago) December 30, 2026 Estación Central ya no es \"una feria persa\" Por otro lado, el gerente de Metro hizo un balance positivo de las mejoras en materia de comercio ilegal , específicamente en los que considera puntos críticos de la red : \"Es un problema que hay que combatir con mucha perseverancia y muchos recursos, y hay que ser muy consistente en los planes que se realizan \". \" Hay estaciones, como Estación Central, que hace dos años era prácticamente una feria persa, y hoy la tenemos completamente despejada y recuperada para las personas. Lo mismo hemos hecho en Vespucio Norte, y tenemos 16 estaciones identificadas que son las más críticas\", detalló. Bravo sostuvo que \" en general, (las más problemáticas) son las estaciones de combinación , como Estación Central y Plaza de Puente Alto, que tenían una mayor presencia de comercio ilegal, y hoy están en un 93% del tiempo libres de ello . Eso hace que las personas se sientan más seguras, más tranquilas\"."
+    ]
+  },
+  {
+    "id": "rss-33a383941bc1",
+    "title": "Contraloría abrió sumario por banquete de inicio de mandato de Kast",
+    "summary": "Nueve meses después de ocurrido el cambio de mando, la Contraloría abrió un sumario a propósito del banquete desarrollado el 11 de marzo en el Palacio de la Moneda para celebrar la asunción de José Antonio Kast como Presidente. La medida...",
+    "category": "Nacional",
+    "date": "2026-12-30T23:25:14.000Z",
+    "readTime": "3 min de lectura",
+    "views": 146,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230202514.png",
+    "imageCaption": "Contraloría abrió sumario por banquete de inicio de mandato de Kast",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/presidente-kast/contraloria-abrio-sumario-por-banquete-de-inicio-de-mandato-de-kast/2026-12-30/202514.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Nueve meses después de ocurrido el cambio de mando, la Contraloría abrió un sumario a propósito del banquete desarrollado el 11 de marzo en el Palacio de la Moneda para celebrar la asunción de José Antonio Kast como Presidente. La medida llega tras constatarse que el banquete fue pagado con dineros del Mandatario -se habla de unos 80 millones de pesos salidos de su bolsillo- y que la administración de la Presidencia, a cargo de Julio Feres , no dispuso del total de las contrataciones del evento. El sumario a la Presidencia busca conocer el total de las contrataciones, su sujeción legal y las disposiciones reglamentarias involucradas. Además, Contraloría dispuso una auditoría y emitió un dictamen sobre banquetería, para fijar criterios. Estas decisiones fueron celebrada por el diputado socialista Daniel Manouchehri , quien había solicitado el pronunciamiento del órgano contralor para establecer \"si la contratación de los servicios de banquetería asociados a la actividad de inicio de mandato presidencial (...) se ajustó o no a la normativa aplicable a las compras públicas\". Ojala que la misma agilidad que tuvo para organizar una fiesta con sus amigos la hubiese demostrado en el manejo de la emergencia del Mapocho. Kast prometió una auditoría total al Estado y termina el año con un sumario en La Moneda por su propia fiesta. Nos criticaron por fiscalizar ese cóctel. Hoy la Contraloría nos da la razón: era un acto oficial y se saltaron la Ley de Compras Públicas. Presidente Kast, ¿cuándo decidió pagar esos 80 millones de su bolsillo? ¿Era la idea desde el principio o fue la salida que encontraron después de nuestra denuncia? Chile no es su fundo. — Daniel Manouchehri (@danimanouchehri) December 30, 2026 Explicaciones a nombre de la contralora Un detalle curioso de todo este asunto es que la contralora Dorothy Pérez estuvo presente la noche del 11 de marzo en La Moneda , en los momentos en que estaba ocurriendo el banquete palaciego. En aquel momento, de hecho, recibió algunas críticas por haberlo hecho. Según explicaron este miércoles desde el organismo, al igual que otras autoridades principales del Estado, Pérez fue invitada para asistir a un saludo protocolar con el nuevo Presidente de la República. Dicho saludo estaba programado para las 18:45 horas . Sin embargo, el Presidente Kast tuvo un enorme retraso en su llegada a Palacio, e ingresó recién cerca de las 21:00 horas. Lo que remarcan en Contraloría es que la abogada estaba invitada al saludo protocolar, no al banquete, y cumplió estrictamente con lo que correspondía. El detalle incómodo es que, debido al atraso del propio Mandatario, el banquete comenzó cuando las autoridades del Estado -incluida Dorothy Pérez- estaban aún dentro de la sede de Gobierno."
     ]
   },
   {
@@ -48,7 +124,7 @@ window.INITIAL_ARTICLES = [
     "category": "Nacional",
     "date": "2026-12-30T23:24:08.000Z",
     "readTime": "1 min de lectura",
-    "views": 904,
+    "views": 405,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230202408.jpg",
     "imageCaption": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
@@ -460,6 +536,25 @@ window.INITIAL_ARTICLES = [
     ]
   },
   {
+    "id": "rss-3376d33782a6",
+    "title": "¡Para reír en el final de año! Los mejores memes deportivos del 2026",
+    "summary": "¡Para reír en el final de año! Los mejores memes deportivos del 2026",
+    "category": "Deportes",
+    "date": "2026-12-30T18:52:43.000Z",
+    "readTime": "1 min de lectura",
+    "views": 555,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000016120261230155243.jpg",
+    "imageCaption": "¡Para reír en el final de año! Los mejores memes deportivos del 2026",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/para-reir-en-el-final-de-ano-los-mejores-memes-deportivos-del-2026/2026-12-30/155243.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "¡Para reír en el final de año! Los mejores memes deportivos del 2026"
+    ]
+  },
+  {
     "id": "rss-2620a03e72b7",
     "title": "Suben a 80 los muertos por el alud en carretera del sureste de Perú",
     "summary": "El alud que cayó hace nueve días en la carretera Interoceánica , en el sureste de Perú, ha dejado 80 fallecidos y al menos 13 desaparecidos en el distrito de San Gabán, informó el ministro de Transportes y Comunicaciones, Angello Tangher...",
@@ -590,101 +685,6 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Año Nuevo 2027 en la Torre Entel: horarios, artistas, cortes de tránsito y extensión del Metro"
-    ]
-  },
-  {
-    "id": "rss-cc66c05b2b7b",
-    "title": "Día de anuncios en El Salvador: Cobresal oficializó las llegadas de dos nuevos refuerzos",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal no se detiene en el mercado de pases y continúa armando su plantel con miras a la temporada 2027 luego de que este miércoles confirmara la llegada de dos nuevos refuerzos:...",
-    "category": "Deportes",
-    "date": "2026-12-30T17:57:02.000Z",
-    "readTime": "2 min de lectura",
-    "views": 727,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230145702.jpg",
-    "imageCaption": "Día de anuncios en El Salvador: Cobresal oficializó las llegadas de dos nuevos refuerzos",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/cobresal/dia-de-anuncios-en-el-salvador-cobresal-oficializo-las-llegadas-de-dos/2026-12-30/145702.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Cobresal no se detiene en el mercado de pases y continúa armando su plantel con miras a la temporada 2027 luego de que este miércoles confirmara la llegada de dos nuevos refuerzos: el delantero Alex Valdés y el mediocampista Diego Plaza. Para la ofensiva, el conjunto albinaranja aseguró el fichaje del extremo izquierdo Valdés (24 años), quien arriba a El Salvador procedente de Ñublense, club en el que militó entre 2023 y 2026, sumando además un préstamo en Cobreloa durante 2025. El atacante inició su trayectoria profesional defendiendo los colores de Santiago Morning en 2022. En la zona media, la dirigencia norteña cerró el arribo del volante central Diego Plaza (23 años). El mediocampista viene de cumplir dos campañas regulares en Deportes Santa Cruz (2025-2026) tras formarse y debutar profesionalmente en Colo Colo, donde perteneció al primer equipo entre 2021 y 2025. Con estos dos anuncios, el cuadro minero completó una jornada redonda con cuatro incorporaciones confirmadas, sumándose a los fichajes presentados horas antes, Javier Rivera: defensor central proveniente de San Marcos de Arica, con pasos anteriores por Rangers, Deportes Valdivia y Constitución Unido; y Pedro Navarro , lateral izquierdo formado en el Monumental y de última campaña en Santiago Wanderers, registrando pasos previos por Barnechea, O'Higgins y Unión San Felipe."
-    ]
-  },
-  {
-    "id": "rss-e8fe66124595",
-    "title": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
-    "summary": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
-    "category": "Deportes",
-    "date": "2026-12-30T17:54:59.000Z",
-    "readTime": "1 min de lectura",
-    "views": 473,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230145459.jpg",
-    "imageCaption": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/diego-valdes-y-su-llegada-a-colo-colo-puede-ser-la-camiseta-mas/2026-12-30/145459.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante"
-    ]
-  },
-  {
-    "id": "rss-c85514c68427",
-    "title": "Mosa puso exigencias para el 2027: Revalidar el título y cuartos de final en Libertadores",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El presidente de Blanco y Negro, Aníbal Mosa, estableció como objetivos para Colo Colo en la temporada 2027 la conquista de un nuevo título nacional y alcanzar los cuartos de final...",
-    "category": "Deportes",
-    "date": "2026-12-30T17:54:14.000Z",
-    "readTime": "2 min de lectura",
-    "views": 204,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230145414.jpg",
-    "imageCaption": "Mosa puso exigencias para el 2027: Revalidar el título y cuartos de final en Libertadores",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-puso-exigencias-para-el-2027-revalidar-el-titulo-y-cuartos-de/2026-12-30/145414.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El presidente de Blanco y Negro, Aníbal Mosa, estableció como objetivos para Colo Colo en la temporada 2027 la conquista de un nuevo título nacional y alcanzar los cuartos de final de la Copa Libertadores , durante la presentación del mediocampista Diego Valdés . \"Colo Colo tiene que pelear por todo. Ahora, ¿con qué me quedaría conforme o tranquilo? Revalidando el título, obteniendo la otra estrella que quede acá en casa\", señaló el timonel del conjunto de Macul. En cuanto a la competencia internacional, recordó las campañas de 2018, bajo la conducción de Héctor Tapia, y de 2024, con Jorge Almirón, en las que el \"Cacique\" alcanzó los cuartos de final. \"Creo que esta institución es una institución para estar metida dentro de las ocho más importantes de Latinoamérica sin lugar a dudas\" , sostuvo. Mosa también expresó su satisfacción por las tres incorporaciones realizadas hasta el momento y manifestó su deseo de comenzar la temporada con un triunfo ante Universidad Católica en la Supercopa, sin esconder su entusiasmo ante la posibilidad de disputar una eventual final frente a Universidad de Chile. Respecto al futuro de los juveniles, especialmente de Gedeón Díaz , señaló que espera consolidarlos en el primer equipo antes de una eventual transferencia al extranjero. \"No hemos recibido ninguna propuesta, no estamos esperando ofertas por nuestros juveniles\", enfatizó. El dirigente también fue consultado por los rumores sobre un eventual regreso de Carlos Palacios desde Boca Juniors. Si bien reconoció su cariño y respeto por el futbolista, evitó pronunciarse sobre una posible negociación debido a que mantiene contrato con el conjunto argentino. Asimismo, descartó que hayan recibido propuestas por Jonathan Villagra. Finalmente, Mosa aseguró que Blanco y Negro continúa trabajando en el proyecto de remodelación del Estadio Monumental , tanto en materia arquitectónica como en la búsqueda de financiamiento, aunque evitó entregar plazos para anunciar novedades."
-    ]
-  },
-  {
-    "id": "rss-7ef52f77ed00",
-    "title": "Coudet espera retener a Matías Dituro en Elche",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El argentino Eduardo Coudet, flamante entrenador de Elche, manifestó su intención de retener al arquero Matías Dituro en medio de las negociaciones que sostiene Universidad de Chil...",
-    "category": "Deportes",
-    "date": "2026-12-30T17:46:09.000Z",
-    "readTime": "2 min de lectura",
-    "views": 360,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230144609.jpg",
-    "imageCaption": "Coudet espera retener a Matías Dituro en Elche",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-espanola/coudet-espera-retener-a-matias-dituro-en-elche/2026-12-30/144609.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El argentino Eduardo Coudet, flamante entrenador de Elche, manifestó su intención de retener al arquero Matías Dituro en medio de las negociaciones que sostiene Universidad de Chile para incorporar al guardameta de cara a la temporada 2027. Durante su presentación de este miércoles, el \"Chacho\" fue consultado por la eventual partida del portero nacionalizado chileno y otros integrantes del plantel, asegurando que \"no me han dicho que se vayan, y no es mi intención\". \"No tengo redes sociales, no consumo nada, lo pueden saber, así que muchas veces no estoy al tanto del minuto a minuto de lo que se habla. Son jugadores que son participativos y que no me han dicho ni que se van a ir ni mucho menos y no es mi intención. Es lo único que puedo decir, se puede decir un montón de cosas\", detalló. \"Los rumores o lo que se maneja a nivel de redes sociales, no va de la mano de la realidad, por eso no quería hablar de casos particulares, son movimientos que al día de hoy no están en lo que hablábamos del mercado, después, el mercado no lo sé, pero son jugadores que ojalá no salga ninguno de los que han mencionado\", explicó. Coudet ya dirigió a Dituro durante su etapa en Celta de Vigo en la temporada 2021-2022. El guardameta de 39 años, que tiene contrato con Elche hasta junio de 2027, es la principal opción de Fernando Gago para reforzar la portería de Universidad de Chile y sumar competencia a Gabriel Castellón tras la partida de Cristopher Toselli. Eduardo Coudet. Día 1. ⚔️ pic.twitter.com/lQBLEQgXDz — Elche Club de Fútbol (@elchecf) December 28, 2026"
-    ]
-  },
-  {
-    "id": "rss-d74e5e786b28",
-    "title": "EE.UU., Reino Unido y Sudáfrica condenan matanza de 34 cristianos en Mozambique",
-    "summary": "Los gobiernos de Estados Unidos, Reino Unido y Sudáfrica condenaron la matanza de cristianos el pasado 20 de diciembre en el norte de Mozambique , donde opera un grupo yihadista y se vive un espiral casi incontrolable de violencia. Según...",
-    "category": "Internacional",
-    "date": "2026-12-30T17:37:40.000Z",
-    "readTime": "2 min de lectura",
-    "views": 869,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230143740.jpg",
-    "imageCaption": "EE.UU., Reino Unido y Sudáfrica condenan matanza de 34 cristianos en Mozambique",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/africa/ee-uu-reino-unido-y-sudafrica-condenan-matanza-de-34-cristianos-en/2026-12-30/143740.html",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "Los gobiernos de Estados Unidos, Reino Unido y Sudáfrica condenaron la matanza de cristianos el pasado 20 de diciembre en el norte de Mozambique , donde opera un grupo yihadista y se vive un espiral casi incontrolable de violencia. Según la policía local, al menos 34 personas fueron decapitadas y otras 16 se encuentran desaparecidas tras el ataque contra una iglesia de Manlia, en la provincia de Niassa, donde cerca del 38% de la población es cristiana. \"EE.UU. condena los devastadores asesinatos de cristianos que asistían a una misa católica en Mozambique el 20 de diciembre. Ofrecemos nuestras condolencias a las familias y amigos afligidos de los fallecidos y heridos\", afirmó la Oficina de Asuntos Africanos del Departamento de Estado. Por su parte, el Ministerio de Exteriores sudafricano transmitió sus \"más sinceras condolencias\" tras esa \"horrible masacre\" ocurrida. De forma parecida se pronunció la embajada británica en Mozambique, que expresó su consternación por esos \"brutales asesinatos\" y por la violencia continua en la zona septentrional del país, otrora colonia portuguesa. Otro ataque se registró el 25 de diciembre en el mercado de Namacande , en la provincia de Cabo Delgado, en el que murieron ocho personas, incluidos cuatro miembros de las Fuerzas de Defensa y Seguridad (FDS). Cerca de 68.000 personas -más de la mitad de ellas, niños- se vieron desplazadas entre los pasados 26 de noviembre y 11 de diciembre tras ataques perpetrados en el norte de Mozambique, alertó el 18 de diciembre el Consejo Noruego de Refugiados (NRC, en inglés). La provincia de Cabo Delgado es escenario desde 2017 de un conflicto protagonizado por un grupo afiliado a la organización terrorista Estado Islámico (EI) y conocido localmente como Al Shabab -que no guarda vínculos con la organización homónima somalí-, si bien también usa apelativos como Ansar al-Sunna o Al Sunnah wa Jamaah (ASWJ). Esa violencia ha causado más de 1,3 millones de desplazados, según el Alto Comisionado de las Naciones Unidas para los Refugiados (ACNUR), y más de 6.000 muertos, de acuerdo con el Proyecto de Datos de Ubicación y Eventos de Conflictos Armados (ACLED)."
     ]
   }
 ];
