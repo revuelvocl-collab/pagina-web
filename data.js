@@ -4,6 +4,214 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-1fbfd24252d9",
+    "title": "Santiago despide 2026 soportando el día más caluroso del año",
+    "summary": "Santiago cerró 2026 con 36°C, récord en Quinta Normal, y se prevé que la ola de calor continúe hasta inicios de 2027.",
+    "category": "Nacional",
+    "date": "2026-12-31T21:10:10.000Z",
+    "readTime": "1 min de lectura",
+    "views": 614,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231181010.jpg",
+    "imageCaption": "Santiago despide 2026 soportando el día más caluroso del año",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/tiempo/santiago-despide-2026-soportando-el-dia-mas-caluroso-del-ano/2026-12-31/181010.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "A las 16:41 h del jueves, la estación de Quinta Normal registró 36 °C, la temperatura más alta del año en Santiago. Superó el récord anterior de 35,2 °C de enero.",
+      "La Dirección Meteorológica de Chile confirmó que este dato es el máximo de los últimos doce meses. El meteorólogo Elio Brufort lo corroboró en entrevista con Lo Que Queda Del Día.",
+      "Brufort señaló que, si el pronóstico de mañana se cumple con alrededor de 33 °C, se marcará la última ola de calor de 2026 y la primera de 2027.",
+      "Aunque se espera una leve caída de los máximos, el clima veraniego seguirá predominando al menos hasta la próxima semana, sin descensos bruscos de temperatura."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-52d4c11f7e3b",
+    "title": "Distrito de Innovación V21 cumple una década fomentando startups de Valparaíso",
+    "summary": "Distrito de Innovación V21 celebra 10 años y anuncia un fondo de Corfo de 18 MM USD para laboratorios científicos que impulsará el polo tecnológico de El Salto en 2027.",
+    "category": "Tecnología",
+    "date": "2026-12-31T21:04:07.000Z",
+    "readTime": "1 min de lectura",
+    "views": 644,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231180407.jpeg",
+    "imageCaption": "Distrito de Innovación V21 cumple una década fomentando startups de Valparaíso",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/distrito-de-innovacion-v21-cumple-una-decada-fomentando-startups-de/2026-12-31/180407.html",
+    "tags": [
+      "Tecnología"
+    ],
+    "content": [
+      "Rodrigo Allimant, gerente comercial del Centro de Innovación y Negocios de Distrito de Innovación V21, habló en Cooperativa sobre los próximos retos del polo tecnológico instalado hace una década en el barrio El Salto, Viña del Mar.",
+      "El proyecto, inspirado en el modelo urbano de Poblenou en Barcelona, busca retener el capital humano y talento que la región genera, una paradoja que persiste en Valparaíso.",
+      "En 2026 el ecosistema alcanzó un punto de inflexión con el apoyo de Corfo a Startup Labs 02, que destina 18 millones de dólares a construir mil metros cuadrados de laboratorios para empresas científico‑tecnológicas.",
+      "Allimant indicó que la fase administrativa comenzó en el segundo semestre de 2026 y que el primer semestre de 2027 se verán los primeros resultados, marcando el fin de una etapa de consolidación y el inicio de una fase más dinámica.",
+      "El dirigente advirtió que la cultura de innovación aún no está arraigada en Chile y que el Distrito tiene un rol clave para cerrar esa brecha, esperando que en 2027 se genere la confianza necesaria para que el sector privado invierta en soluciones locales."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-91fbfc58af1b",
+    "title": "Ecuador despidió el 2026 entre risas y atletismo con la carrera de \"viudas con tacos\"",
+    "summary": "La segunda edición de la carrera de \"viudas con tacos\" se realizó en Quito, donde participantes recorrieron un kilómetro en tacones y vestidos típicos, combinando equilibrio, resistencia y humor para despedir el 2026.",
+    "category": "Internacional",
+    "date": "2026-12-31T20:28:39.000Z",
+    "readTime": "1 min de lectura",
+    "views": 801,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000120261231172839.png",
+    "imageCaption": "Ecuador despidió el 2026 entre risas y atletismo con la carrera de \"viudas con tacos\"",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/ecuador/ecuador-despidio-el-2026-entre-risas-y-atletismo-con-la-carrera-de/2026-12-31/172839.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "La segunda edición de la Carrera de \"viudas con tacos\" se celebró este jueves en la ciudad de Quito.",
+      "Los corredores tuvieron que mantener el equilibrio, la resistencia y la habilidad al transitar un kilómetro usando tacones y los atuendos tradicionales de las viudas de fin de año.",
+      "El evento incluyó disfraces, bailes y momentos cómicos, retomando la costumbre ecuatoriana de despedir el año con este personaje."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-a57b2429661c",
+    "title": "Renunció delegado presidencial tras ser acusado de participar en cobro de coimas",
+    "summary": "El delegado presidencial de Chacabuco, Cristóbal Saavedra, renunció tras ser acusado en un programa de radio de participar en una red de extorsión a comerciantes de Ñuñoa.",
+    "category": "Nacional",
+    "date": "2026-12-31T20:21:37.000Z",
+    "readTime": "1 min de lectura",
+    "views": 703,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231172137.jpg",
+    "imageCaption": "Renunció delegado presidencial tras ser acusado de participar en cobro de coimas",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/gobierno/renuncio-delegado-presidencial-tras-ser-acusado-de-participar-en-cobro/2026-12-31/172137.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "El Ministerio del Interior informó que el presidente José Antonio Kast aceptó la renuncia de Cristóbal Saavedra Alarcón, delegado presidencial de la Provincia de Chacabuco, el 31 de diciembre. El gobierno agradeció su “contribución y compromiso” y le deseó éxito en futuros desafíos.",
+      "Gastón Lebuy, delegado provincial de Melipilla, asumirá el cargo de forma subrogante. Según el sitio RenunciasKast.cl, esta es la cuarta renuncia de delegados desde el 11 de marzo, dentro de 66 autoridades que han dejado sus puestos en el periodo.",
+      "Saavedra, de 40 años, es descrito en la página de la Delegación como administrador público con MBA y más de 18 años de experiencia en el sector público, destacándose en seguridad, gestión territorial y desarrollo urbano.",
+      "Su salida se produce un día después de que la emprendedora Paz Suárez Briones, en el programa “Conectados” de Radio Agricultura, lo vinculara a una supuesta red de extorsión que cobraba coimas millonarias a locatarios de Ñuñoa para obtener patentes de alcohol.",
+      "El concejal opositor Andrés Argandoña anunció la creación de una Comisión de Fiscalización para recabar todos los antecedentes sobre la acusación, que también involucra a funcionarios de la Administración Sichel."
+    ],
+    "embeds": [
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/conectadosagri/status/2138338082785317372"
+      },
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/aargandonanunoa/status/2138632740270686280"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-59bffefc44d3",
+    "title": "Volante que dejó el fútbol de Irak se ilusionó con llegar a la U: Uno siempre quiere jugar en un grande",
+    "summary": "Nicolás Fernández, volante uruguayo de 23 años, rescindió su contrato con Al Zawraa de Irak y mostró su ilusión por fichar a Universidad de Chile para 2027.",
+    "category": "Deportes",
+    "date": "2026-12-31T20:20:24.000Z",
+    "readTime": "1 min de lectura",
+    "views": 489,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231172024.jpg",
+    "imageCaption": "Volante que dejó el fútbol de Irak se ilusionó con llegar a la U: Uno siempre quiere jugar en un grande",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/volante-que-dejo-el-futbol-de-irak-se-ilusiono-con-llegar-a-la-u-uno/2026-12-31/172024.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El mediocampista uruguayo Nicolás Fernández, de 23 años, puso fin a su vínculo con Al Zawraa, club de la Premier League iraquí, y ahora evalúa su futuro profesional.",
+      "En una entrevista con Radio Sport 890 de Uruguay, Fernández declaró que le gustaría vestir la camiseta de Universidad de Chile, equipo que lo tiene como posible refuerzo para la temporada 2027.",
+      "El jugador recordó que siempre ha soñado con jugar en un club grande, tanto en su país como en el extranjero, y que estuvo cerca de concretar el paso a la U, aunque no se dio por distintas circunstancias.",
+      "\"Uno siempre quiere jugar en un grande. Uno siempre pelea en los más chicos para estar ahí\", afirmó el volante.",
+      "Formado en Rentistas, Fernández mantiene opciones tanto en Uruguay como en el exterior, entre ellas la posibilidad de reincorporarse a los azules.",
+      "El próximo paso será definir su próximo destino, mientras la dirigencia de Universidad de Chile lo sigue observando como candidato para reforzar su plantel."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-9f82db2d6518",
+    "title": "Festival Quilicura Teatro Juan Radrigán vuelve con 41 obras y funciones gratuitas durante enero",
+    "summary": "El Festival Quilicura Teatro Juan Radrigán 2027 ofrece 41 obras y 49 funciones gratuitas del 6 al 31 de enero en varios sectores de la comuna, con más de 300 artistas.",
+    "category": "Cultura",
+    "date": "2026-12-31T20:17:42.000Z",
+    "readTime": "1 min de lectura",
+    "views": 617,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231171742.jpg",
+    "imageCaption": "Festival Quilicura Teatro Juan Radrigán vuelve con 41 obras y funciones gratuitas durante enero",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/cultura/teatro/festival-quilicura-teatro-juan-radrigan-vuelve-con-41-obras-y-funciones/2026-12-31/171742.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "La Municipalidad de Quilicura organiza la nueva edición del Festival Quilicura Teatro Juan Radrigán 2027, que se desarrollará del 6 al 31 de enero. La programación incluye 41 obras y 49 funciones gratuitas en distintos sectores de la comuna.",
+      "El festival reunirá a más de 300 artistas y figuras nacionales como Paulina Urrutia, Francisco Melo, Natalia Valdebenito, Javiera Contador, Gabriel Cañas, Maricarmen Arrigorriaga, Consuelo Holzapfel, Catalina Saavedra y Chiqui Aguayo.",
+      "Entre los montajes destacados están \"Piaf Sinfónico\", \"La mala clase\", \"Pampa\", \"La tierra de la contradicción\", \"El rucio de los cuchillos\" y \"Que le corten la cabeza\", además de un show de stand‑up a cargo de Chiqui Aguayo.",
+      "El programa también contempla danza, experiencias de Teatro Exprés, flashmobs, itinerancias familiares, dos presentaciones de ópera y dos pasacalles, distribuidos en más de 18 sectores de Quilicura.",
+      "Las funciones se presentarán en espacios como Cancha Colonia, el Centro Cultural Municipal, Valle Lo Campino, Cancha Santa Luisa, el Polideportivo Municipal y Villa Santa María, así como en ocho plazas y canchas de la comuna.",
+      "La programación completa y los detalles de cada espectáculo están disponibles en el sitio web quilicurateatro.cl."
+    ],
+    "embeds": [
+      {
+        "type": "instagram",
+        "url": "https://www.instagram.com/p/DhibmWjG5TO/"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-f5074b0e3f84",
+    "title": "Kast expulsó este 2026 a 2.306 extranjeros, el 0,77% de los 300 mil que prometió \"metafóricamente\"",
+    "summary": "Un total de 2.602 ciudadanos extranjeros fueron expulsados de Chile durante 2026 -cifra que equivale al 0,87% de los 300 mil migrantes irregulares que José Antonio Kast prometió expulsar antes de asumir y que luego definió como \"una...",
+    "category": "Nacional",
+    "date": "2026-12-31T19:34:43.000Z",
+    "readTime": "5 min de lectura",
+    "views": 250,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000001620261231163443.png",
+    "imageCaption": "Kast expulsó este 2026 a 2.306 extranjeros, el 0,77% de los 300 mil que prometió \"metafóricamente\"",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/poblacion/inmigrantes/kast-expulso-este-2026-a-2-306-extranjeros-el-0-77-de-los-300-mil-que/2026-12-31/163443.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "Un total de 2.602 ciudadanos extranjeros fueron expulsados de Chile durante 2026 -cifra que equivale al 0,87% de los 300 mil migrantes irregulares que José Antonio Kast prometió expulsar antes de asumir y que luego definió como \"una metáfora\" -, de los cuales 2.306 corresponden al período posterior al cambio de mando del 11 de marzo (un 0,77% de ese cálculo).",
+      "Así se desprende del balance anual entregado este jueves por la Subsecretaría del Interior y el Servicio Nacional de Migraciones (Sermig), que además contabilizó 57.821 fiscalizaciones, 12.547 denuncias y 15.147 salidas voluntarias desde el inicio del actual Gobierno.",
+      "En materia de controles en terreno, las revisiones experimentaron un alza del 56% en comparación con 2025, año en que se registraron 36.205 fiscalizaciones. Asimismo, el volumen de operativos desplegados en todo el país creció por sobre el 30%, pasando de 1.826 procedimientos en 2025 a más de 2.364 durante 2026.",
+      "El Gobierno entregó su balance migratorio del año, reportando 2.602 expulsiones en todo el año. (FOTO: Subsecretaría del Interior) \" Durante este año se ha notado el cambio de mano, en el que la prioridad que nos ha encargado el Presidente Kast es fortalecer de manera significativa los controles migratorios en nuestro país \", destacó en un comunicado de prensa el subsecretario del Interior, Máximo Pavez.",
+      "En esta línea, detalló que \"las cifras son claras: hemos fiscalizado a más de 55 mil personas, lo que representa un aumento del 56% respecto de 2025, y hemos incrementado en más de un 30% los operativos a nivel nacional \".",
+      "\" Esto demuestra que estamos avanzando con acciones concretas para reforzar el cumplimiento de la ley migratoria, fortalecer la capacidad de fiscalización del Estado y asegurar que quienes se encuentran en Chile respeten nuestra legislación \", puntualizó la autoridad.",
+      "Expulsiones en el año y desde el cambio de mando Al detallar las medidas de salida forzada ejecutadas durante el año, el informe oficial consignó que al 30 de diciembre de 2026 se concretaron 2.602 expulsiones de ciudadanos extranjeros en todo el territorio nacional.",
+      "Ese total anual representa un incremento del 104,2% frente a las 1.276 expulsiones contabilizadas en todo 2025, desglosándose en 2.364 órdenes por vía administrativa y 238 por vía judicial. De ese universo de 2.602 casos registrados en 2026, 2.306 expulsiones se materializaron desde el cambio de mando efectuado el 11 de marzo, según las estadísticas del Sermig.",
+      "Dicho volumen –detallaron- supera en más de un 80% el total de procedimientos administrativos y judiciales concretados durante el año anterior.",
+      "Las fiscalizaciones crecieron un 56% con 57.821 controles y 12.547 denuncias, mientras que las salidas voluntarias llegaron a 15.147 desde el inicio de la actual administración. (FOTO: ATON) Pese al alza porcentual respecto de 2025, tanto el balance anual de 2.602 expulsiones (0,87%) como el registro de 2.306 medidas ejecutadas desde el 11 de marzo (0,77%) se ubican por debajo del 1% de los 300 mil migrantes irregulares aludidos por Kast durante la campaña presidencial.",
+      "Cabe recordar que el 13 de mayo de 2026, en un encuentro con la Cámara Chilena de la Construcción, el Mandatario matizó aquella meta asegurando que se trataba de \"una metáfora\" y sosteniendo que \"si alguien creyó que en un día vamos a expulsar a 300 mil, creo que entendió mal el mensaje\".",
+      "Despliegue de fin de año y resultados en regiones El reporte de la Subsecretaría del Interior también entregó el balance consolidado de las jornadas efectuadas entre el 28 y el 31 de diciembre por equipos de la PDI, en el que se realizaron 75 procedimientos en distintas zonas del país y se controlaron a 1.936 ciudadanos extranjeros.",
+      "En la Región Metropolitana, las diligencias se iniciaron en sectores de alta concurrencia como Estación Mapocho y La Vega Central. En el consolidado nacional de esos cuatro días, los operativos dejaron 384 personas denunciadas y 47 notificaciones de expulsión. Dentro de los resultados regionales informados por la cartera, la Región del Biobío concentró 340 extranjeros fiscalizados y 31 denunciados.",
+      "Por su parte, Antofagasta sumó 197 controles y 37 denuncias, mientras que la Región Metropolitana contabilizó en ese desglose específico 192 personas fiscalizadas, 98 denunciadas y seis expulsiones concretadas.",
+      "En el plano legislativo, el Plan de Salida Voluntaria fue aprobado en general por la Comisión de Seguridad de la Cámara de Diputadas y Diputados. (FOTO: Subsecretaría del Interior) Salidas voluntarias y avance del proyecto en el Congreso Para complementar las acciones de control, el Sermig informó que desde el 11 de marzo se han registrado 15.147 salidas voluntarias de personas extranjeras, de las cuales un 82,3% corresponde a ciudadanos de nacionalidad venezolana.",
+      "En tanto, al reunir las 2.602 expulsiones acumuladas durante todo 2026 con las 15.147 salidas voluntarias informadas, el consolidado llega a 17.749 extranjeros, es decir, un 5,92% de la cifra comprometida por el Gobierno.",
+      "En paralelo, en el Congreso avanza la tramitación del proyecto de Plan de Salida Voluntaria, iniciativa que ya obtuvo su aprobación en general dentro de la Comisión de Seguridad de la Cámara de Diputadas y Diputados y cuyo debate en particular comenzará el próximo lunes 4 de enero.",
+      "La propuesta busca establecer un mecanismo para que personas extranjeras en situación migratoria irregular y sin antecedentes penales puedan abandonar el territorio nacional dentro de un plazo de 90 días, quedando exentas de multas y de prohibiciones de regreso.",
+      "Además, quienes acrediten arraigo laboral o familiar tendrá n la opción de postular a una residencia temporal desde el extranjero, siempre que cumplan con los requisitos establecidos. Sobre el trámite legislativo de la iniciativa, el director nacional del organismo, Frank Sauerbaum, explicó que las indicaciones presentadas \" no cambian el fondo del proyecto, sino más bien la forma y algunos requisitos \"."
+    ],
+    "embeds": [],
+    "scraped": true
+  },
+  {
     "id": "rss-9d58a0bf23b5",
     "title": "Incendio forestal en Lampa consume 295 hectáreas y se mantiene bajo alerta roja",
     "summary": "Incendio forestal \"Lamparaíso\" en Lampa, Región Metropolitana, consume 295 ha y sigue activo bajo alerta roja, con combate aéreo y terrestre liderado por CONAF y Senapred.",
@@ -11,7 +219,7 @@ window.INITIAL_ARTICLES = [
     "date": "2026-12-31T15:35:53.000Z",
     "readTime": "1 min de lectura",
     "views": 551,
-    "featured": true,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231123553.jpg",
     "imageCaption": "Incendio forestal en Lampa consume 295 hectáreas y se mantiene bajo alerta roja",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/incendio-forestal-en-lampa-consume-295-hectareas-y-se-mantiene-bajo/2026-12-31/123553.html",
@@ -19,7 +227,7 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "El incendio forestal \"Lamparaíso\" se originó el miércoles en la comuna de Lampa y, al día siguiente, ya había quemado 295 hectáreas, manteniéndose bajo alerta roja y bajo vigilancia permanente del Senapred.",
+      "El incendio forestal \"Lamparaíso\" se originó el miércoles en la comuna de Lampa y, al día siguiente, ya había quemado 295 hectáreas, manteniéndose bajo alerta roja y bajo vigilancia permanente del Senapred.",
       "Mario Pinto, director regional de CONAF Metropolitana, informó que el fuego sigue activo y que se están empleando tres aeronaves, cinco brigadas forestales, dos camiones aljibe y un camión pluma para combatirlo.",
       "Según Pinto, \"todo indica, dadas las condiciones, que esperamos poder generar una contención del incendio el día de hoy\".",
       "El balance preliminar, compartido por el propio director en una publicación de X, confirma la superficie afectada y el nivel de recursos desplegados.",
@@ -788,174 +996,6 @@ window.INITIAL_ARTICLES = [
       "¡Línea 7 sigue avanzando! — Metro de Santiago (@metrodesantiago) December 30, 2026 Estación Central ya no es \"una feria persa\" Por otro lado, el gerente de Metro hizo un balance positivo de las mejoras en materia de comercio ilegal, específicamente en los que considera puntos críticos de la red: \"Es un problema que hay que combatir con mucha perseverancia y muchos recursos, y hay que ser muy consistente en los planes que se realizan \".",
       "\" Hay estaciones, como Estación Central, que hace dos años era prácticamente una feria persa, y hoy la tenemos completamente despejada y recuperada para las personas. Lo mismo hemos hecho en Vespucio Norte, y tenemos 16 estaciones identificadas que son las más críticas\", detalló.",
       "Bravo sostuvo que \" en general, (las más problemáticas) son las estaciones de combinación, como Estación Central y Plaza de Puente Alto, que tenían una mayor presencia de comercio ilegal, y hoy están en un 93% del tiempo libres de ello. Eso hace que las personas se sientan más seguras, más tranquilas\"."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-33a383941bc1",
-    "title": "Contraloría abrió sumario por banquete de inicio de mandato de Kast",
-    "summary": "Nueve meses después de ocurrido el cambio de mando, la Contraloría abrió un sumario a propósito del banquete desarrollado el 11 de marzo en el Palacio de la Moneda para celebrar la asunción de José Antonio Kast como Presidente. La medida...",
-    "category": "Nacional",
-    "date": "2026-12-30T23:25:14.000Z",
-    "readTime": "3 min de lectura",
-    "views": 794,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230202514.png",
-    "imageCaption": "Contraloría abrió sumario por banquete de inicio de mandato de Kast",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/presidente-kast/contraloria-abrio-sumario-por-banquete-de-inicio-de-mandato-de-kast/2026-12-30/202514.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Nueve meses después de ocurrido el cambio de mando, la Contraloría abrió un sumario a propósito del banquete desarrollado el 11 de marzo en el Palacio de la Moneda para celebrar la asunción de José Antonio Kast como Presidente.",
-      "La medida llega tras constatarse que el banquete fue pagado con dineros del Mandatario -se habla de unos 80 millones de pesos salidos de su bolsillo- y que la administración de la Presidencia, a cargo de Julio Feres, no dispuso del total de las contrataciones del evento. El sumario a la Presidencia busca conocer el total de las contrataciones, su sujeción legal y las disposiciones reglamentarias involucradas.",
-      "Además, Contraloría dispuso una auditoría y emitió un dictamen sobre banquetería, para fijar criterios.",
-      "Estas decisiones fueron celebrada por el diputado socialista Daniel Manouchehri, quien había solicitado el pronunciamiento del órgano contralor para establecer \"si la contratación de los servicios de banquetería asociados a la actividad de inicio de mandato presidencial (...) se ajustó o no a la normativa aplicable a las compras públicas\".",
-      "Ojala que la misma agilidad que tuvo para organizar una fiesta con sus amigos la hubiese demostrado en el manejo de la emergencia del Mapocho. Kast prometió una auditoría total al Estado y termina el año con un sumario en La Moneda por su propia fiesta. Nos criticaron por fiscalizar ese cóctel. Hoy la Contraloría nos da la razón: era un acto oficial y se saltaron la Ley de Compras Públicas.",
-      "Presidente Kast, ¿cuándo decidió pagar esos 80 millones de su bolsillo? ¿Era la idea desde el principio o fue la salida que encontraron después de nuestra denuncia?",
-      "Chile no es su fundo. — Daniel Manouchehri (@danimanouchehri) December 30, 2026 Explicaciones a nombre de la contralora Un detalle curioso de todo este asunto es que la contralora Dorothy Pérez estuvo presente la noche del 11 de marzo en La Moneda, en los momentos en que estaba ocurriendo el banquete palaciego. En aquel momento, de hecho, recibió algunas críticas por haberlo hecho.",
-      "Según explicaron este miércoles desde el organismo, al igual que otras autoridades principales del Estado, Pérez fue invitada para asistir a un saludo protocolar con el nuevo Presidente de la República. Dicho saludo estaba programado para las 18:45 horas. Sin embargo, el Presidente Kast tuvo un enorme retraso en su llegada a Palacio, e ingresó recién cerca de las 21:00 horas.",
-      "Lo que remarcan en Contraloría es que la abogada estaba invitada al saludo protocolar, no al banquete, y cumplió estrictamente con lo que correspondía. El detalle incómodo es que, debido al atraso del propio Mandatario, el banquete comenzó cuando las autoridades del Estado -incluida Dorothy Pérez- estaban aún dentro de la sede de Gobierno."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-801e86ed4f08",
-    "title": "Viuda de Diógenes Vinicius acusó irregularidades y falta de auxilio en fatal accidente",
-    "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes María Clara Coutinho , viuda del arquero brasileño Diógenes Vinicius, entregó su desgarrador testimonio sobre el fatal accidente náutico ocurrido en Búzios y acusó una serie de irr...",
-    "category": "Deportes",
-    "date": "2026-12-30T23:24:37.000Z",
-    "readTime": "2 min de lectura",
-    "views": 309,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230202437.jpg",
-    "imageCaption": "Viuda de Diógenes Vinicius acusó irregularidades y falta de auxilio en fatal accidente",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/viuda-de-diogenes-vinicius-acuso-irregularidades-y-falta-de-auxilio-en/2026-12-30/202437.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Cooperativa Deportes María Clara Coutinho, viuda del arquero brasileño Diógenes Vinicius, entregó su desgarrador testimonio sobre el fatal accidente náutico ocurrido en Búzios y acusó una serie de irregularidades en la embarcación, además de una falta de auxilio por parte del conductor.",
-      "A través de un comunicado difundido por sus asesores, Coutinho aseguró que la lancha circulaba a una velocidad muy elevada y que contaba con apenas un chaleco salvavidas. Además, explicó que 10 de las 13 personas que viajaban en la embarcación fueron arrojadas al mar cuando esta volcó en medio del oleaje.",
-      "La mujer también desmintió la versión que entregó el representante del futbolista respecto a que el guardameta se lanzó al agua para rescatar a su hijo de 11 meses. \"No saltamos. Fuimos arrojados al mar. Nuestra primera preocupación, la mía y la de Diógenes, fue nadar hacia Katia (la niñera) para rescatar a Miguel y ayudarlos\", explicó. \"La corriente era muy fuerte y nos fuimos alejando unos de otros.",
-      "La mayoría de nosotros no sabía nadar, incluidos Diógenes y yo. Lo intenté, pero no conseguí llegar hasta Katia y Miguel. No conseguí alcanzar a mi hijo, fallé. Ya no podía ver a Diógenes\", añadió. Coutinho también apuntó contra el conductor de la lancha, a quien acusó de permanecer en su puesto de mando mientras los pasajeros intentaban regresar a la embarcación. \"El conductor puso en marcha la lancha y no regresó.",
-      "Se lo pedí, se lo supliqué\", relató, y aseguró que otras embarcaciones que transitaban por el sector prestaron ayuda a las víctimas. Finalmente, la viuda del arquero informó que ya se están tomando las medidas judiciales correspondientes. En el accidente fallecieron el futbolista de Santos, su madre, su hijo de 11 meses y la niñera del pequeño."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-6b58d4660136",
-    "title": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
-    "summary": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
-    "category": "Nacional",
-    "date": "2026-12-30T23:24:08.000Z",
-    "readTime": "1 min de lectura",
-    "views": 405,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000120261230202408.jpg",
-    "imageCaption": "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/infancia/politicas-publicas/unicef-advierte-que-endurecer-penas-a-adolescentes-eleva-la-reincidencia/2026-12-30/202408.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Unicef advierte que endurecer penas a adolescentes eleva la reincidencia y vulnera convenios internacionales"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-e79edc30d3b0",
-    "title": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
-    "summary": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
-    "category": "Deportes",
-    "date": "2026-12-30T22:57:25.000Z",
-    "readTime": "1 min de lectura",
-    "views": 924,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230195725.jpg",
-    "imageCaption": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/liverpool-protagonizo-espectacular-remontada-con-cinco-goles-a-aston/2026-12-30/195725.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-e5e4b4b0b1fb",
-    "title": "Cuba descarta que haya negociación o diálogo con EE.UU.",
-    "summary": "El gobierno de Cuba aseguró que en estos momentos \"no hay negociación, ni proceso de diálogo\" con Estados Unidos , país con el que rompió las relaciones diplomáticas el pasado lunes, tras el ataque aéreo estadounidense contra instalacion...",
-    "category": "Internacional",
-    "date": "2026-12-30T22:44:07.000Z",
-    "readTime": "2 min de lectura",
-    "views": 337,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230194407.jpg",
-    "imageCaption": "Cuba descarta que haya negociación o diálogo con EE.UU.",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/cuba/cuba-descarta-que-haya-negociacion-o-dialogo-con-ee-uu/2026-12-30/194407.html",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "El gobierno de Cuba aseguró que en estos momentos \"no hay negociación, ni proceso de diálogo\" con Estados Unidos, país con el que rompió las relaciones diplomáticas el pasado lunes, tras el ataque aéreo estadounidense contra instalaciones militares ubicadas en el puerto de La Habana.",
-      "\"No hay en estos momentos negociación, ni proceso de diálogo estructurado entre Cuba y EE.UU.\", afirmó el viceministro cubano de Relaciones Exteriores, Carlos Fernández de Cossío, en la red social X.",
-      "Asimismo, el funcionario reconoció en su mensaje que \"ha existido comunicación entre ambas partes, como ha habido siempre y es natural que la haya, pues Cuba tiene disposición a resolver las diferencias por vía del diálogo \".",
-      "\" Lo importante hoy es que Cuba rechaza la agresión militar y cobarde del pasado 28 de diciembre, que se suma al cerco energético, el bloqueo económico y el castigo colectivo al que se somete al pueblo cubano\", agregó.",
-      "Lo importante hoy es que Cuba rechaza la agresión militar y cobarde del pasado 28 de diciembre, que se suma al cerco energético, el bloqueo económico y el castigo colectivo al que se somete al pueblo cubano. — Carlos F. de Cossio (@CarlosFdeCossio) December 30, 2026"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-7dc1930ac236",
-    "title": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
-    "summary": "Un juez de la Corte Suprema de Brasil rechazó este miércoles rebajar la condena del expresidente Jair Bolsonaro por golpismo y la mantuvo en 27 años y 3 meses al considerar que no cumple los requisitos para aplicarle la ley que reduce la...",
-    "category": "Internacional",
-    "date": "2026-12-30T22:35:50.000Z",
-    "readTime": "4 min de lectura",
-    "views": 337,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230193550.jpg",
-    "imageCaption": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/brasil/jair-bolsonaro/supremo-de-brasil-rechazo-rebajar-condena-de-bolsonaro-por-golpismo-y-la/2026-12-30/193550.html",
-    "tags": [
-      "Internacional"
-    ],
-    "content": [
-      "Un juez de la Corte Suprema de Brasil rechazó este miércoles rebajar la condena del expresidente Jair Bolsonaro por golpismo y la mantuvo en 27 años y 3 meses al considerar que no cumple los requisitos para aplicarle la ley que reduce las penas a los involucrados en la trama.",
-      "La decisión fue tomada por el magistrado Alexandre de Moraes, encargado del caso, quien alegó que el líder ultraderechista no cumple \"los requisitos legales exigidos\" para reducir su pena al amparo de una ley aprobada por el Parlamento que beneficiaba a los condenados por el complot golpista.",
-      "\"Mantengo íntegramente la pena impuesta al condenado Jair Messias Bolsonaro en la sentencia condenatoria, es decir, 27 años y 3 meses\", indicó De Moraes en su decisión. La defensa del exmandatario dijo que recibió con \"indignada sorpresa\" el fallo y adelantó que lo recurrirá.",
-      "\"La decisión, que parece hecha a medida, invita a reflexionar sobre la máxima 'orwelliana' de que 'todos son iguales, pero algunos son más iguales que otros' (en este caso, menos iguales)\", declaró el abogado Paulo Cunha Bueno en una nota.",
-      "Bolsonaro, de 71 años, fue condenado por la Primera Sala del Supremo en septiembre de 2025 por \"liderar\" una trama golpista que intentó anular las elecciones de 2022, en las que resultó vencedor el actual gobernante, Luiz Inácio Lula da Silva, para mantenerse en el poder. El exjefe de Estado (2019-2022) cumple su sentencia en arresto domiciliario por motivos de salud.",
-      "Sus abogados habían solicitado que se le aplicase la llamada ' Ley de la Dosimetría', ideada para los condenados por la trama golpista, aprobada por el Congreso, de mayoría conservadora, y convalidada por el propio Supremo. Esa ley agrupa los tipos penales cometidos a partir de un mismo acto, prevaleciendo solo la pena correspondiente al delito más grave.",
-      "Asimismo, excluye los delitos contra la democracia de la lista de crímenes cometidos con violencia y grave amenaza, establece una serie de atenuantes, como cuando el delito se comete en un contexto de multitud, y cambia los criterios para progresar de régimen penitenciario de manera más rápida.",
-      "Sin embargo, De Moraes consideró que Bolsonaro solo puede ser beneficiado por la progresión célere de régimen cerrado a semiabierto y remarcó que el dirigente ultra fue \"el líder máximo de la organización criminal\" que intentó revertir la victoria electoral de Lula. También justificó la suma de las penas impuestas por todos los delitos cometidos por Bolsonaro, alegando que ocurrieron en momentos distintos.",
-      "Se mantienen las penas de los aliados de Bolsonaro El juez mantuvo, además, las penas de otros autores intelectuales de la conspiración, entre ellos los exministros Walter Braga Netto, Anderson Torres, Paulo Sérgio Nogueira y Augusto Heleno; el excomandante de la Marina Almir Garnier, y el exdirector de los servicios de Inteligencia Alexandre Ramagem.",
-      "De acuerdo con los datos oficiales, cerca de 1.500 personas han sido condenadas por los actos golpistas que ocurrieron entre finales de 2022 y el 8 de enero de 2023, cuando miles de bolsonaristas invadieron y destrozaron las sedes de los tres poderes en Brasilia. De ese total, unas 450 personas fueron sentenciadas a penas de cárcel, incluido Bolsonaro.",
-      "En función de la 'Ley de la Dosimetría', que Lula intentó tumbar sin éxito, el Supremo ha revisado las penas de todos ellos y en 378 casos ha optado por disminuir los años de cárcel, según informó este miércoles la corte."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-608254ae2e67",
-    "title": "Marcelino Núñez entró en la paliza que sufrió Ipswich ante Chelsea",
-    "summary": "El chileno Marcelino Núñez ingresó este miércoles en la dura goleada por 0-4 que sufrió su equipo Ipswich Town ante Chelsea , por la fecha 18 de la Premier, en el penúltimo día del 2026. Núñez fue suplente y entró en el segundo tiempo po...",
-    "category": "Deportes",
-    "date": "2026-12-30T22:27:29.000Z",
-    "readTime": "1 min de lectura",
-    "views": 381,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230192729.jpg",
-    "imageCaption": "Marcelino Núñez entró en la paliza que sufrió Ipswich ante Chelsea",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/marcelino-nunez-entro-en-la-paliza-que-sufrio-ipswich-ante-chelsea/2026-12-30/192729.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "El chileno Marcelino Núñez ingresó este miércoles en la dura goleada por 0-4 que sufrió su equipo Ipswich Town ante Chelsea, por la fecha 18 de la Premier, en el penúltimo día del 2026. Núñez fue suplente y entró en el segundo tiempo por Julio Enciso (71'), cuando Ipswich ya estaba perdiendo gracias al doblete de Moisés Caicedo para los londinenses (37' y 50').",
-      "Después de su entrada, Ipswich no mejoró y sufrió dos goles más, anotados por Morgan Rogers (78') y Joao Pedro (83'). Con la derrota, Ipswich Town quedó en el último lugar de la Premier League, con 13 puntos e igualado con Crystal Palace y Fulham, aunque con peor diferencia de gol. Chelsea, en cambio, hiló su segunda victoria y marcha séptimo, con 29 positivos, 12 del líder Arsenal.",
-      "En la siguiente fecha, que se disputará este fin de semana, Chelsea recibirá a Newcastle e Ipswich visitará al líder Arsenal."
     ],
     "embeds": []
   }
