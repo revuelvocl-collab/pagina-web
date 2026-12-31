@@ -1471,3 +1471,11 @@ a {
     font-size: 1rem;
   }
 }
+
+/* Lectura más ordenada y publicaciones incrustadas */
+.article-prose p { margin: 0 0 1.15em; line-height: 1.75; }
+.article-prose p:first-child { font-size: 1.08em; font-weight: 500; }
+.article-embed { margin: 1.75rem auto; max-width: 540px; display: flex; justify-content: center; }
+.article-embed blockquote { margin: 0 auto !important; width: 100%; }
+.article-embed-video { max-width: 100%; }
+.article-embed-video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }

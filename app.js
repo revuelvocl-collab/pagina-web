@@ -396,6 +396,62 @@
   }
 
   /* --------------------------------------------------------------------------
+     Publicaciones incrustadas (Instagram, X/Twitter, YouTube, TikTok)
+     -------------------------------------------------------------------------- */
+  function renderEmbeds(embeds) {
+    if (!embeds.length) return '';
+    return embeds.map((e) => {
+      const url = escapeHTML(e.url);
+      if (e.type === 'instagram') {
+        return `<div class="article-embed"><blockquote class="instagram-media" data-instgrm-permalink="${url}" data-instgrm-version="14"><a href="${url}" target="_blank" rel="noopener">Ver publicación en Instagram</a></blockquote></div>`;
+      }
+      if (e.type === 'twitter') {
+        return `<div class="article-embed"><blockquote class="twitter-tweet" data-lang="es"><a href="${url}" target="_blank" rel="noopener">Ver publicación en X</a></blockquote></div>`;
+      }
+      if (e.type === 'youtube') {
+        return `<div class="article-embed article-embed-video"><iframe src="${url}" title="Video de YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+      }
+      if (e.type === 'tiktok') {
+        const id = e.url.split('/video/')[1] || '';
+        return `<div class="article-embed"><blockquote class="tiktok-embed" cite="${url}" data-video-id="${escapeHTML(id)}"><a href="${url}" target="_blank" rel="noopener">Ver en TikTok</a></blockquote></div>`;
+      }
+      return '';
+    }).join('');
+  }
+
+  function loadScript(src, id, onload) {
+    const prev = document.getElementById(id);
+    if (prev && id !== 'tiktok-embed-js') {
+      if (onload) onload();
+      return;
+    }
+    if (prev) prev.remove();
+    const s = document.createElement('script');
+    s.src = src;
+    s.async = true;
+    s.id = id;
+    if (onload) s.onload = onload;
+    document.body.appendChild(s);
+  }
+
+  function processEmbeds(embeds) {
+    const types = new Set(embeds.map((e) => e.type));
+    if (types.has('instagram')) {
+      loadScript('https://www.instagram.com/embed.js', 'instagram-embed-js', () => {
+        if (window.instgrm) window.instgrm.Embeds.process();
+      });
+    }
+    if (types.has('twitter')) {
+      loadScript('https://platform.twitter.com/widgets.js', 'twitter-embed-js', () => {
+        if (window.twttr && window.twttr.widgets) window.twttr.widgets.load(el.modalContent);
+      });
+    }
+    if (types.has('tiktok')) {
+      loadScript('https://www.tiktok.com/embed.js', 'tiktok-embed-js');
+    }
+  }
+
+  /* --------------------------------------------------------------------------
      Modal de Lectura de Artículo y Comentarios
      -------------------------------------------------------------------------- */
   function openArticleFromUrl() {
@@ -455,7 +511,8 @@
 
     el.modalContent.innerHTML = (art.content || [])
       .map((p) => `<p>${escapeHTML(p)}</p>`)
-      .join('');
+      .join('') + renderEmbeds(art.embeds || []);
+    processEmbeds(art.embeds || []);
 
     el.modalTags.innerHTML = (art.tags || [])
       .map((t) => `<span class="tag-pill">#${escapeHTML(t)}</span>`)
