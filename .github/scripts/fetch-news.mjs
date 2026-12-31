@@ -288,10 +288,7 @@ async function parseRssItems(xml, feed) {
     }
     if (contentParagraphs.length === 0) contentParagraphs = [summary];
 
-    const ai = await rewriteWithAI(title, contentParagraphs, article.embeds);
-    if (ai) contentParagraphs = ai.parrafos;
-
-    const cleanSummary = cleanText((ai && ai.resumen) || contentParagraphs[0] || summary);
+    const cleanSummary = cleanText(contentParagraphs[0] || summary);
     const finalSummary = cleanSummary.length > 240 ? `${cleanSummary.slice(0, 237).replace(/\s+\S*$/, '')}...` : cleanSummary;
     const words = contentParagraphs.join(' ').split(/\s+/).length;
 
@@ -387,6 +384,29 @@ async function main() {
     finalArticles[heroIdx].featured = true;
   } else if (finalArticles.length > 0) {
     finalArticles[0].featured = true;
+  }
+
+  // Reescritura con IA de a una (evita el límite de Groq); las pendientes se retoman en la siguiente corrida
+  const maxAI = Number(process.env.AI_PER_RUN || 6);
+  let doneAI = 0;
+  for (const art of finalArticles) {
+    if (doneAI >= maxAI || !process.env.NOTICIAS) break;
+    if (art.ai || !art.scraped) continue;
+    if (art.content.join(' ').length < 200) { art.ai = true; continue; }
+    let result = null;
+    for (let intento = 0; intento < 3 && !result; intento++) {
+      result = await rewriteWithAI(art.title, art.content, art.embeds || []);
+      if (!result) await new Promise((r) => setTimeout(r, 8000 * (intento + 1)));
+    }
+    doneAI++;
+    if (!result) continue;
+    art.content = result.parrafos;
+    const s = cleanText(result.resumen || result.parrafos[0]);
+    art.summary = s.length > 240 ? `${s.slice(0, 237).replace(/\s+\S*$/, '')}...` : s;
+    art.readTime = `${Math.max(1, Math.ceil(art.content.join(' ').split(/\s+/).length / 200))} min de lectura`;
+    art.ai = true;
+    console.log(`IA ✓ ${art.title.slice(0, 60)}`);
+    await new Promise((r) => setTimeout(r, 3000));
   }
 
   const output = `/* ==========================================================================
