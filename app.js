@@ -477,7 +477,7 @@
     el.articleModal.hidden = true;
     state.activeArticleId = null;
     document.body.style.overflow = '';
-    document.title = 'REVUELVO — Portal de Noticias, Actualidad y Análisis';
+    document.title = 'REVUELVO — Noticias de Chile, Actualidad y Última Hora';
 
     if (options.updateUrl !== false && window.location.hash) {
       history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
