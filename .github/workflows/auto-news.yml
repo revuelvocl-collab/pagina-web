@@ -29,6 +29,7 @@ jobs:
       - name: Recopilar noticias de portales
         env:
           EXTRA_URLS: ${{ github.event.inputs.extra_urls }}
+          NOTICIAS: ${{ secrets.NOTICIAS }}
         run: node .github/scripts/fetch-news.mjs
 
       - name: Publicar cambios en main

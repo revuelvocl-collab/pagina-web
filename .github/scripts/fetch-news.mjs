@@ -150,6 +150,52 @@ async function fetchArticle(url) {
   }
 }
 
+// Reescribe la noticia con estilo propio usando Groq (secret NOTICIAS). Si falla, devuelve null.
+async function rewriteWithAI(title, paragraphs, embeds) {
+  const key = (process.env.NOTICIAS || '').trim();
+  const source = paragraphs.join('\n\n');
+  if (!key || source.length < 200) return null;
+  const embedHint = embeds.length
+    ? `La nota incluye ${embeds.map((e) => (e.type === 'twitter' ? 'un post de X' : e.type === 'instagram' ? 'un post de Instagram' : e.type === 'youtube' ? 'un video de YouTube' : 'un video de TikTok')).join(', ')} que se mostrará debajo del texto; puedes referirte a él (ej: "como se ve en la publicación").`
+    : '';
+  try {
+    const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      signal: AbortSignal.timeout(30000),
+      body: JSON.stringify({
+        model: 'openai/gpt-oss-120b',
+        temperature: 0.5,
+        max_completion_tokens: 1800,
+        reasoning_effort: 'low',
+        response_format: { type: 'json_object' },
+        messages: [
+          {
+            role: 'system',
+            content: 'Eres editor de REVUELVO, medio digital chileno. Reescribe la noticia con palabras propias, en español de Chile, tono claro, ordenado e informativo. ' +
+              'Reglas: no inventes datos; conserva cifras, nombres, cargos, lugares y citas textuales importantes (entre comillas). ' +
+              'Estructura: 1) entrada de 1-2 oraciones con lo más importante (qué, quién, dónde, cuándo); 2) desarrollo en 3 a 6 párrafos cortos (2-3 oraciones cada uno) en orden lógico; 3) cierre con contexto o próximos pasos si existen. ' +
+              'Prohibido mencionar el medio original, poner enlaces, emojis o frases promocionales. ' +
+              'Responde SOLO JSON: {"resumen": string (máx 220 caracteres), "parrafos": [string, ...]}.'
+          },
+          { role: 'user', content: `Título: ${title}\n${embedHint}\n\nTexto original:\n${source.slice(0, 6000)}` }
+        ]
+      })
+    });
+    if (!res.ok) {
+      console.warn(`IA HTTP ${res.status} para "${title.slice(0, 50)}"`);
+      return null;
+    }
+    const data = JSON.parse((await res.json()).choices[0].message.content);
+    const parrafos = (data.parrafos || []).map((p) => String(p).trim()).filter((p) => p.length > 20);
+    if (parrafos.length < 2) return null;
+    return { resumen: String(data.resumen || '').trim(), parrafos };
+  } catch (err) {
+    console.warn(`IA error: ${err.message}`);
+    return null;
+  }
+}
+
 // Normaliza artículos antiguos: separa bloques gigantes en párrafos y quita basura
 function tidyArticle(art) {
   const content = Array.isArray(art.content) ? art.content : [String(art.content || '')];
@@ -242,7 +288,10 @@ async function parseRssItems(xml, feed) {
     }
     if (contentParagraphs.length === 0) contentParagraphs = [summary];
 
-    const cleanSummary = cleanText(contentParagraphs[0] || summary);
+    const ai = await rewriteWithAI(title, contentParagraphs, article.embeds);
+    if (ai) contentParagraphs = ai.parrafos;
+
+    const cleanSummary = cleanText((ai && ai.resumen) || contentParagraphs[0] || summary);
     const finalSummary = cleanSummary.length > 240 ? `${cleanSummary.slice(0, 237).replace(/\s+\S*$/, '')}...` : cleanSummary;
     const words = contentParagraphs.join(' ').split(/\s+/).length;
 

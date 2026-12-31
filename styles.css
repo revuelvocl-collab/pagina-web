@@ -1477,5 +1477,8 @@ a {
 .article-prose p:first-child { font-size: 1.08em; font-weight: 500; }
 .article-embed { margin: 1.75rem auto; max-width: 540px; display: flex; justify-content: center; }
 .article-embed blockquote { margin: 0 auto !important; width: 100%; }
-.article-embed-video { max-width: 100%; }
+.article-embed-video { max-width: 100%; flex-direction: column; align-items: center; gap: .5rem; }
 .article-embed-video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
+.article-embeds-title { margin: 2rem 0 .5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; opacity: .8; }
+.embed-link { font-weight: 600; color: #b91c1c; text-decoration: none; }
+.embed-link:hover { text-decoration: underline; }

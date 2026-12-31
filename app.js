@@ -400,7 +400,7 @@
      -------------------------------------------------------------------------- */
   function renderEmbeds(embeds) {
     if (!embeds.length) return '';
-    return embeds.map((e) => {
+    return '<h3 class="article-embeds-title">Publicaciones y videos de la noticia</h3>' + embeds.map((e) => {
       const url = escapeHTML(e.url);
       if (e.type === 'instagram') {
         return `<div class="article-embed"><blockquote class="instagram-media" data-instgrm-permalink="${url}" data-instgrm-version="14"><a href="${url}" target="_blank" rel="noopener">Ver publicación en Instagram</a></blockquote></div>`;
@@ -409,7 +409,8 @@
         return `<div class="article-embed"><blockquote class="twitter-tweet" data-lang="es"><a href="${url}" target="_blank" rel="noopener">Ver publicación en X</a></blockquote></div>`;
       }
       if (e.type === 'youtube') {
-        return `<div class="article-embed article-embed-video"><iframe src="${url}" title="Video de YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+        const watch = escapeHTML(e.url.replace('/embed/', '/watch?v='));
+        return `<div class="article-embed article-embed-video"><iframe src="${url}" title="Video de YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><a class="embed-link" href="${watch}" target="_blank" rel="noopener">▶ Ver video en YouTube</a></div>`;
       }
       if (e.type === 'tiktok') {
         const id = e.url.split('/video/')[1] || '';
