@@ -4,6 +4,231 @@
 
 window.INITIAL_ARTICLES = [
   {
+    "id": "rss-451b1f850280",
+    "title": "Kast: \"2026 fue el año de la seguridad, 2027 lo será del crecimiento y el empleo\"",
+    "summary": "Kast, desde La Moneda, anunció que 2026 fue el año de la seguridad y que 2027 se enfocará en crecimiento y empleo, priorizando la generación de puestos laborales.",
+    "category": "Nacional",
+    "date": "2027-01-01T00:09:56.000Z",
+    "readTime": "1 min de lectura",
+    "views": 751,
+    "featured": true,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000120261231210956.png",
+    "imageCaption": "Kast: \"2026 fue el año de la seguridad, 2027 lo será del crecimiento y el empleo\"",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-2026-fue-el-ano-de-la-seguridad-2027-lo-sera-del-crecimiento-y/2026-12-31/210956.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "En un mensaje de Año Nuevo desde el Palacio de La Moneda, el presidente José Antonio Kast recordó las dificultades que ha enfrentado Chile desde que asumió en marzo y afirmó que sabía que el camino sería exigente.",
+      "Kast reconoció que muchos chilenos esperaban cambios más rápidos y resultados tangibles, y señaló que, aunque se ha avanzado, es necesario acelerar el ritmo para cumplir el compromiso del nuevo año.",
+      "Destacó los avances en la reducción de homicidios y en la disminución de ingresos irregulares, y declaró: \"Así como 2026 ha sido el año de los avances en seguridad, 2027 será el año del crecimiento y del empleo\".",
+      "Admitió que el desempleo aumentó este año y dirigió un mensaje al millón de chilenos que buscan trabajo, asegurando que la generación de empleo es la primera prioridad del Gobierno y llamando a emprendedores a redoblar esfuerzos de inversión y contratación.",
+      "Cerró citando a Gabriela Mistral, como hacía su antecesor Gabriel Boric, y exhortó a confiar en Chile, en lo que es y en lo que puede llegar a ser."
+    ],
+    "embeds": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/embed/In9wXTTB8-E"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-83966e9f6cd3",
+    "title": "Qué esperar de EE.UU. en 2027: Carrera presidencial, más poder demócrata y ofensiva en Cuba",
+    "summary": "EE.UU. inicia 2027 con Congreso demócrata, arranca la carrera presidencial y aumenta la presión militar sobre Cuba, mientras se discuten relaciones con Venezuela.",
+    "category": "Internacional",
+    "date": "2026-12-31T23:50:29.000Z",
+    "readTime": "1 min de lectura",
+    "views": 668,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231205029.jpg",
+    "imageCaption": "Qué esperar de EE.UU. en 2027: Carrera presidencial, más poder demócrata y ofensiva en Cuba",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/que-esperar-de-ee-uu-en-2027-carrera-presidencial-mas-poder-democrata/2026-12-31/205029.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "El 3 de enero de 2027 la Cámara de Representantes y 35 senadores tomarán posesión, consolidando la mayoría demócrata tras las elecciones de medio término que derrotaron al republicano Donald Trump.",
+      "Se anticipa que los demócratas impulsarán investigaciones contra la administración Trump y buscarán bloquear normas contrarias al presidente, quien ya advirtió usar su veto.",
+      "Los principales choques se centrarán en la guerra con Irán, donde los demócratas podrían condicionar el financiamiento del Pentágono y los nombramientos que Trump necesite aprobar.",
+      "Hakeem Jeffries, futuro presidente de la Cámara y primer afroamericano en el cargo, anunció que en las primeras 100 horas del nuevo Congreso se intentará revertir recortes en salud y derogar aranceles, pese a la posible oposición de Trump.",
+      "Los demócratas ya tienen programados sus dos primeros debates de primarias entre junio y julio, mientras la progresista Alexandria Ocasio‑Cortez se descarta y busca un Senado; entre los republicanos se barajan nombres como JD Vance y Marco Rubio.",
+      "EE.UU. también marca el 28 de diciembre con el primer ataque militar contra Cuba desde 1961, buscando una transición negociada bajo una “renovada doctrina Monroe”, y se mantiene la incertidumbre sobre elecciones presidenciales en Venezuela tras la captura de Nicolás Maduro."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-d89cb965a027",
+    "title": "Edmundo González espera que en 2027 Venezuela pueda decidir quién gobierna",
+    "summary": "Edmundo González Urrutia, tras volver a Venezuela, afirma que 2026 fue revelador y espera que en 2027 los venezolanos recuperen la posibilidad de decidir su futuro mediante elecciones democráticas.",
+    "category": "Internacional",
+    "date": "2026-12-31T23:29:16.000Z",
+    "readTime": "1 min de lectura",
+    "views": 900,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231202916.jpg",
+    "imageCaption": "Edmundo González espera que en 2027 Venezuela pueda decidir quién gobierna",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/venezuela/edmundo-gonzalez-espera-que-en-2027-venezuela-pueda-decidir-quien/2026-12-31/202916.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "El líder opositor Edmundo González Urrutia regresó a Caracas a inicios de diciembre tras casi dos años de exilio en España y, en un video, expresó que \"el 2026 ha sido un año revelador para Venezuela\" y que espera que en 2027 los venezolanos \"recuperen la posibilidad\" de decidir quién los gobierna.",
+      "González destacó que el 3 de enero, cuando Estados Unidos capturó a Nicolás Maduro en Caracas, marcó un \"hito histórico\" al abrir una brecha en una estructura de poder de 27 años basada en la confrontación con EE. UU.",
+      "También recordó el terremoto de hace seis meses que afectó a miles de personas y subrayó la solidaridad popular, aunque señaló que la ayuda ciudadana no reemplaza la responsabilidad del Estado.",
+      "El opositor señaló avances en la justicia internacional sobre crímenes de lesa humanidad y la liberación de presos mediante amnistías e indultos de la presidenta interina Delcy Rodríguez, a quienes dijo que \"nunca debieron estar allí\".",
+      "Recalcó la necesidad de recuperar la independencia de las instituciones y celebrar una elección presidencial con todas las garantías democráticas lo antes posible, mientras el gobierno negocia reformas bajo la tutela de EE. UU., sin un calendario electoral definido."
+    ],
+    "embeds": [
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/EdmundoGU/status/2138704589436436892"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-7ededaa0f5dd",
+    "title": "Martín de los Santos volvió a dejar la cárcel tras pagar 20 millones de fianza",
+    "summary": "Martín de los Santos pagó 20 millones de fianza y salió de la cárcel bajo arresto domiciliario, tras segunda revocación de prisión preventiva por agredir al conserje Guillermo Oyarzún.",
+    "category": "Deportes",
+    "date": "2026-12-31T23:27:55.000Z",
+    "readTime": "1 min de lectura",
+    "views": 476,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231202755.jpeg",
+    "imageCaption": "Martín de los Santos volvió a dejar la cárcel tras pagar 20 millones de fianza",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/policial/casos-emblematicos/martin-de-los-santos-volvio-a-dejar-la-carcel-tras-pagar-20-millones-de/2026-12-31/202755.html",
+    "tags": [
+      "Deportes"
+    ],
+    "content": [
+      "El Cuarto Juzgado de Garantía de Santiago revocó, por segunda vez, la prisión preventiva de Martín de los Santos Lehmann y le impuso arresto domiciliario, arraigo nacional y prohibición de acercarse a la víctima.",
+      "El imputado, que había huido a Brasil tras la agresión en mayo de 2025, pagó una caución de 20 millones de pesos y salió del centro penitenciario Santiago 1 este jueves, sin declarar a los medios.",
+      "El tribunal consideró que no representa peligro para la sociedad ni riesgo de fuga, por lo que mantuvo las medidas cautelares de arresto domiciliario total.",
+      "De los Santos está acusado de golpear al conserje Guillermo Oyarzún, de 70 años, quien perdió el olfato y la visión de un ojo tras el ataque.",
+      "Tras ser detenido en Brasil en julio de 2025, fue extraditado a Chile en septiembre de 2026; el juicio oral está programado para marzo de 2027."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-73544a3facb6",
+    "title": "\"Nos censuraron\": La broma del Grinch contra el ministro Quiroz que terminó con un corte en TV",
+    "summary": "El personaje “Chilean Grinch” cantó una canción satírica contra el ministro de Hacienda Jorge Quiroz en el matinal “Contigo en la mañana”, provocando risas y luego un corte de señal desde Valparaíso que el equipo calificó como censura.",
+    "category": "Cultura",
+    "date": "2026-12-31T23:13:40.000Z",
+    "readTime": "1 min de lectura",
+    "views": 998,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231201340.jpg",
+    "imageCaption": "\"Nos censuraron\": La broma del Grinch contra el ministro Quiroz que terminó con un corte en TV",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/television/nos-censuraron-la-broma-del-grinch-contra-el-ministro-quiroz-que/2026-12-31/201340.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "En el programa matutino “Contigo en la mañana” el personaje conocido como “Chilean Grimo” aprovechó su paso en pantalla para interpretar una canción dirigida al ministro de Hacienda, Jorge Quiroz, con la letra “Todos los días, la vida es algo cara, todos los días (Jorge) Quiroz viene y nos caga”.",
+      "La improvisación generó carcajadas entre los presentes y la conductora Andrea Arístegui comentó: “Se puso político el Grinch”.",
+      "Poco después, la señal del enlace desde Valparaíso se interrumpió, dejando fuera de pantalla al equipo que estaba en terreno, lo que desató bromas sobre una posible censura.",
+      "En el estudio, Arístegui bromeó diciendo “La censura llegó, la mano negra ahí y se fue la señal”, mientras Carlos Gajardo añadió: “Se metió con Quiroz y nos censuraron, se cortó, casualidad”.",
+      "El episodio fue compartido en la cuenta de Twitter @TodoPasaCL, donde se incluye la canción del Grinch sobre el ministro Quiroz."
+    ],
+    "embeds": [
+      {
+        "type": "twitter",
+        "url": "https://twitter.com/TodoPasaCL/status/2138689407796596866"
+      }
+    ],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-c9c5911d4e73",
+    "title": "Los titulares que movieron al mundo durante 2026",
+    "summary": "Rafael Pardo recapituló en el cierre de Lo que Queda del Día los hechos más impactantes de 2026, entre ellos la captura de Nicolás Maduro, el ataque de EE.UU. e Israel a Irán, la muerte de Alí Jamenei, el giro a la derecha en...",
+    "category": "Internacional",
+    "date": "2026-12-31T22:45:11.000Z",
+    "readTime": "1 min de lectura",
+    "views": 525,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000120261231194511.png",
+    "imageCaption": "Los titulares que movieron al mundo durante 2026",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/mundo/los-titulares-que-movieron-al-mundo-durante-2026/2026-12-31/194511.html",
+    "tags": [
+      "Internacional"
+    ],
+    "content": [
+      "En el último episodio de Lo que Queda del Día, Rafael Pardo revisó los acontecimientos que definieron la agenda internacional en 2026.",
+      "Mencionó la captura de Nicolás Maduro y su esposa, así como el ataque conjunto de Estados Unidos e Israel contra Irán que culminó con la muerte de su líder, Alí Jamenei.",
+      "Destacó el giro político de Latinoamérica hacia la derecha, salvo Brasil, y los fuertes terremotos que sacudieron Venezuela.",
+      "También señaló la despedida de Lionel Messi y Cristiano Ronaldo de los mundiales de fútbol.",
+      "Por último, recordó el bombardeo a Cuba ordenado por el expresidente Donald Trump."
+    ],
+    "embeds": [],
+    "scraped": true,
+    "ai": true
+  },
+  {
+    "id": "rss-1525f2a3a7d1",
+    "title": "Académica llama a mujeres a postular a carreras STEM: \"Ahí está la mayor empleabilidad, Chile las necesita\"",
+    "summary": "De cara a la entrega de los resultados de la Prueba de Acceso a la Educación Superior (PAES), programada para las 8:00 horas de este lunes 4 de enero, el inicio del proceso de admisión universitaria vuelve a poner el foco en la baja...",
+    "category": "Nacional",
+    "date": "2026-12-31T22:42:41.000Z",
+    "readTime": "2 min de lectura",
+    "views": 382,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000120261231194241.png",
+    "imageCaption": "Académica llama a mujeres a postular a carreras STEM: \"Ahí está la mayor empleabilidad, Chile las necesita\"",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/educacion/universidades/academica-llama-a-mujeres-a-postular-a-carreras-stem-ahi-esta-la-mayor/2026-12-31/194241.html",
+    "tags": [
+      "Nacional"
+    ],
+    "content": [
+      "De cara a la entrega de los resultados de la Prueba de Acceso a la Educación Superior (PAES), programada para las 8:00 horas de este lunes 4 de enero, el inicio del proceso de admisión universitaria vuelve a poner el foco en la baja participación femenina en áreas de ciencia, tecnología, ingeniería y matemática (STEM).",
+      "En conversación con Lo Que Queda Del Día de Cooperativa, la vicerrectora académica de la Universidad Tecnológica Metropolitana (UTEM), Sandra Gaete, abordó esta brecha e hizo una invitación especial a las estudiantes mujeres \"a que postulen a carreras STEM, porque son disciplinas son disciplinas que ofrecen importantes oportunidades laborales y para el desarrollo profesional\".",
+      "\"Chile necesita mujeres en carreras STEM, que elijan en función de sus capacidades y no por estereotipos\", sostuvo la también presidenta de los vicerrectores y vicerrectoras académicas del Consejo de Rectores (Cruch), quien además llamó a las postulantes a que \"se informen, revisen las mallas y las distintas alternativas de formación\".",
+      "Según detalló Gaete, \"las mujeres ocupan el 53% de las vacantes de las universidades, pero cuando abrimos con una lupita las carreras STEM, tenemos solo un 22% de participación femenina. O sea, de cada 10 postulantes, dos son mujeres\".",
+      "Al profundizar en las causas de este fenómeno, la académica apuntó a factores culturales y a la escasa visibilidad de modelos a seguir en estos espacios.",
+      "Asimismo, destacó el vínculo entre la formación tecnológica y el escenario laboral de 2026, marcado por un desempleo femenino sobre el 10%, frente a cifras de la OCDE que sitúan en 90% la tasa de empleabilidad promedio para titulados en tecnologías de la información y comunicación (TIC).",
+      "\"Esto tiene una explicación bien fácil: la mayor oferta laboral está en carreras STEM. Hay una transformación digital muy grande y la empleabilidad está ahí. Entonces, mientras menos mujeres estudien estas disciplinas, menos profesionales tenemos y mayor es la desocupación laboral femenina\", concluyó."
+    ],
+    "embeds": [],
+    "scraped": true
+  },
+  {
+    "id": "rss-54bc36f6188d",
+    "title": "\"Hasta ese momento era lejana a mí\": Renata Bravo recordó cómo salvó a Fran García-Huidobro",
+    "summary": "La actriz relató el episodio que cambió su percepción de la animadora.",
+    "category": "Cultura",
+    "date": "2026-12-31T21:25:28.000Z",
+    "readTime": "1 min de lectura",
+    "views": 635,
+    "featured": false,
+    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231182528.jpg",
+    "imageCaption": "\"Hasta ese momento era lejana a mí\": Renata Bravo recordó cómo salvó a Fran García-Huidobro",
+    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/hasta-ese-momento-era-lejana-a-mi-renata-bravo-recordo-como-salvo-a/2026-12-31/182528.html",
+    "tags": [
+      "Cultura"
+    ],
+    "content": [
+      "La actriz relató el episodio que cambió su percepción de la animadora.",
+      "Renata Bravo recordó el complejo episodio en que le realizó la maniobra de Heimlich a Fran García-Huidobro, luego de que la conductora se atorara con comida durante un almuerzo del equipo de \"Plan Perfecto\".",
+      "La comediante abordó el tema durante su participación en \"Vértigo\", donde contó que la propia animadora le manifestó que le había salvado la vida, un recuerdo que todavía la emociona.",
+      "\"Me da pena pensarlo. La Fran era una persona hasta ese momento muy lejana a mí, nunca había trabajado con ella. Hasta odiaba un poco la farándula\", confesó.",
+      "Sin embargo, Bravo aseguró que la emergencia le permitió conocer una faceta distinta de García-Huidobro y cambiar la opinión que tenía sobre ella.",
+      "\"Encuentro que es un tremendo ser humano, cumple muy bien su rol de mujer de hierro, pero tiene un corazón gigante\", expresó la actriz."
+    ],
+    "embeds": [],
+    "scraped": true
+  },
+  {
     "id": "rss-1fbfd24252d9",
     "title": "Santiago despide 2026 soportando el día más caluroso del año",
     "summary": "Santiago cerró 2026 con 36°C, récord en Quinta Normal, y se prevé que la ola de calor continúe hasta inicios de 2027.",
@@ -11,7 +236,7 @@ window.INITIAL_ARTICLES = [
     "date": "2026-12-31T21:10:10.000Z",
     "readTime": "1 min de lectura",
     "views": 614,
-    "featured": true,
+    "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231181010.jpg",
     "imageCaption": "Santiago despide 2026 soportando el día más caluroso del año",
     "sourceUrl": "https://www.cooperativa.cl/noticias/pais/tiempo/santiago-despide-2026-soportando-el-dia-mas-caluroso-del-ano/2026-12-31/181010.html",
@@ -19,9 +244,9 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "A las 16:41 h del jueves, la estación de Quinta Normal registró 36 °C, la temperatura más alta del año en Santiago. Superó el récord anterior de 35,2 °C de enero.",
-      "La Dirección Meteorológica de Chile confirmó que este dato es el máximo de los últimos doce meses. El meteorólogo Elio Brufort lo corroboró en entrevista con Lo Que Queda Del Día.",
-      "Brufort señaló que, si el pronóstico de mañana se cumple con alrededor de 33 °C, se marcará la última ola de calor de 2026 y la primera de 2027.",
+      "A las 16:41 h del jueves, la estación de Quinta Normal registró 36 °C, la temperatura más alta del año en Santiago. Superó el récord anterior de 35,2 °C de enero.",
+      "La Dirección Meteorológica de Chile confirmó que este dato es el máximo de los últimos doce meses. El meteorólogo Elio Brufort lo corroboró en entrevista con Lo Que Queda Del Día.",
+      "Brufort señaló que, si el pronóstico de mañana se cumple con alrededor de 33 °C, se marcará la última ola de calor de 2026 y la primera de 2027.",
       "Aunque se espera una leve caída de los máximos, el clima veraniego seguirá predominando al menos hasta la próxima semana, sin descensos bruscos de temperatura."
     ],
     "embeds": [],
@@ -46,7 +271,7 @@ window.INITIAL_ARTICLES = [
     "content": [
       "Rodrigo Allimant, gerente comercial del Centro de Innovación y Negocios de Distrito de Innovación V21, habló en Cooperativa sobre los próximos retos del polo tecnológico instalado hace una década en el barrio El Salto, Viña del Mar.",
       "El proyecto, inspirado en el modelo urbano de Poblenou en Barcelona, busca retener el capital humano y talento que la región genera, una paradoja que persiste en Valparaíso.",
-      "En 2026 el ecosistema alcanzó un punto de inflexión con el apoyo de Corfo a Startup Labs 02, que destina 18 millones de dólares a construir mil metros cuadrados de laboratorios para empresas científico‑tecnológicas.",
+      "En 2026 el ecosistema alcanzó un punto de inflexión con el apoyo de Corfo a Startup Labs 02, que destina 18 millones de dólares a construir mil metros cuadrados de laboratorios para empresas científico‑tecnológicas.",
       "Allimant indicó que la fase administrativa comenzó en el segundo semestre de 2026 y que el primer semestre de 2027 se verán los primeros resultados, marcando el fin de una etapa de consolidación y el inicio de una fase más dinámica.",
       "El dirigente advirtió que la cultura de innovación aún no está arraigada en Chile y que el Distrito tiene un rol clave para cerrar esa brecha, esperando que en 2027 se genere la confianza necesaria para que el sector privado invierta en soluciones locales."
     ],
@@ -800,203 +1025,5 @@ window.INITIAL_ARTICLES = [
       }
     ],
     "scraped": true
-  },
-  {
-    "id": "rss-35ce32e8b669",
-    "title": "¿Están a la venta? Tonka Tomicic rompió el silencio por supuesto negocio de Parived con sus vestidos",
-    "summary": "Tonka Tomicic salió al paso de un rumor que involucró a Marco Antonio López, conocido como Parived , luego de que se asegurara que el anticuario estaría vendiendo algunas de las prendas que pertenecieron a la animadora. La información fu...",
-    "category": "Cultura",
-    "date": "2026-12-31T03:09:33.000Z",
-    "readTime": "2 min de lectura",
-    "views": 1012,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231000933.jpg",
-    "imageCaption": "¿Están a la venta? Tonka Tomicic rompió el silencio por supuesto negocio de Parived con sus vestidos",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/estan-a-la-venta-tonka-tomicic-rompio-el-silencio-por-supuesto-negocio/2026-12-31/000933.html",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Tonka Tomicic salió al paso de un rumor que involucró a Marco Antonio López, conocido como Parived, luego de que se asegurara que el anticuario estaría vendiendo algunas de las prendas que pertenecieron a la animadora.",
-      "La información fue abordada en el matinal \"Contigo en la Mañana\", de Chilevisión, donde señalaron que el vestuario permanecería en el departamento que ambos compartieron en Vitacura, inmueble que López habría comenzado a abandonar ante un eventual desalojo.",
-      "Las especulaciones aumentaron luego de que se difundiera una fotografía en la que aparecían varios percheros repletos de vestidos en el patio de la propiedad, lo que generó interrogantes sobre el destino de las prendas.",
-      "El valor de los vestidos y la respuesta de Tonka En medio de la controversia, el diseñador Ricardo Oyarzún entregó una estimación del valor que podría alcanzar el vestuario de la comunicadora durante un despacho de \"Plan Perfecto\", también de Chilevisión. \"Si empezamos a sumar el valor de cada cosa, yo creo que son sus buenos milloncitos.",
-      "Cada tenida, del vestuario de día a día, debe costar en promedio unos 800 mil pesos. Pero si hay vestidos de gala, pueden llegar a costar 5, 6, 7 o 10 millones de pesos. Es una cantidad de dinero insospechada\", explicó el especialista.",
-      "Frente a las versiones, desde el canal se comunicaron directamente con la exMiss Chile, quien descartó que Parived haya comercializado sus prendas y cuestionó el origen de la información. \"No sé de dónde inventan tanto. Mi ropa jamás ha sido vendida por nadie que no sea yo. Lo único que vendí hace un par de años fueron dos vestidos para el Museo de la Moda\", respondió la actual figura de Mega."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-395c0af3fe47",
-    "title": "\"Lo más sano fue renunciar\": Rodrigo Gallina hizo mea culpa tras conflicto con Pamela Díaz",
-    "summary": "Rodrigo \"Gallina\" Avilés volvió a referirse a la polémica discusión que protagonizó con Pamela Díaz en Once Stream, episodio que terminó con su salida del canal digital. En conversación con Julio César Rodríguez y Felipe Cárdenas en el p...",
-    "category": "Cultura",
-    "date": "2026-12-31T02:51:22.000Z",
-    "readTime": "3 min de lectura",
-    "views": 702,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230235122.jpg",
-    "imageCaption": "\"Lo más sano fue renunciar\": Rodrigo Gallina hizo mea culpa tras conflicto con Pamela Díaz",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/magazine/personajes/lo-mas-sano-fue-renunciar-rodrigo-gallina-hizo-mea-culpa-tras/2026-12-30/235122.html",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "Rodrigo \"Gallina\" Avilés volvió a referirse a la polémica discusión que protagonizó con Pamela Díaz en Once Stream, episodio que terminó con su salida del canal digital.",
-      "En conversación con Julio César Rodríguez y Felipe Cárdenas en el programa \"Seré weón\", el ex Yingo recordó que abandonó el estudio muy molesto tras el enfrentamiento: \"Cuando pasó todo esto, fue algo tan real y honesto, que yo salí muy ofuscado del estudio en ese momento\", recordó.",
-      "El comunicador también contó que, después de retirarse, se dirigió a una estación de servicio para tomar un café y comenzó a recibir notificaciones sobre la discusión, por lo que decidió llamar a su hermano para conversar sobre lo ocurrido. \"Empecé a recibir notificaciones, llamé a mi hermano. Le digo: recién peleé y no sé si estuvo bien lo que hice, me cuestioné lo que había hecho.",
-      "No vi de nuevo el video (en ese momento)\", relató. Su decisión de renunciar y la autocrítica Al recordar su salida del proyecto, Gallina aseguró que recibió muestras de apoyo de personas que siguieron el conflicto y explicó por qué consideró que abandonar el espacio era lo más adecuado: \"Yo creo que lo más sano fue renunciar porque tenía que haber justicia de esto que había pasado.",
-      "Justicia de cómo se vio, justicia para la gente, justicia en todos los sentidos\". Además, reveló que una persona le contó que decidió renunciar a su propio trabajo después de ver cómo él había enfrentado la situación con La Fiera: \"Después de que vio lo que hice, agarró una postura y fue y renunció\", comentó.",
-      "Otro de los puntos que aclaró fue la polémica por los auspiciadores que mencionó durante su discusión con la modelo, ya que reconoció que, pese a haberlos nombrado como parte de su argumento, no había llevado marcas al canal: \"Yo no llevé ni uno. Ni uno es mío. Todos mis auspiciadores eran por fuera (del canal)\", explicó.",
-      "Finalmente, Avilés reconoció que no esperaba que sus palabras provocaran una reacción de ese nivel en la animadora y recordó: \"Yo pensé que la Pame iba a enganchar con eso, pero no, me dijo lo del 'piojento'. No pensé que iba a escalar tanto\"."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-1687800a8935",
-    "title": "Chile no firmó declaración del Escudo de las Américas sobre Cuba por \"limitaciones de tiempo\"",
-    "summary": "El Gobierno de Estados Unidos aseguró este miércoles que Chile no firmó la declaración conjunta del Escudo de las Américas sobre Cuba -tras la reunión de presidentes y representantes realizada el martes en Palm Beach- \"debido a limitacio...",
-    "category": "Cultura",
-    "date": "2026-12-31T01:21:41.000Z",
-    "readTime": "4 min de lectura",
-    "views": 303,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230222141.jpg",
-    "imageCaption": "Chile no firmó declaración del Escudo de las Américas sobre Cuba por \"limitaciones de tiempo\"",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/ee-uu/chile-no-firmo-declaracion-del-escudo-de-las-americas-sobre-cuba-por/2026-12-30/222141.html",
-    "tags": [
-      "Cultura"
-    ],
-    "content": [
-      "El Gobierno de Estados Unidos aseguró este miércoles que Chile no firmó la declaración conjunta del Escudo de las Américas sobre Cuba -tras la reunión de presidentes y representantes realizada el martes en Palm Beach- \"debido a limitaciones de tiempo\".",
-      "La Casa Blanca difundió el texto íntegro de dicha declaración, presentándolo como una expresión de apoyo unánime del bloque a su bombardeo ilegal contra La Habana del día lunes. \"Nosotros, los Jefes de Estado y de Gobierno de los países participantes en el Escudo de las Américas, reconocemos las preocupaciones de seguridad expresadas por Estados Unidos respecto al desarrollo de capacidades de drones y misiles en Cuba.",
-      "Reafirmamos nuestro compromiso compartido de abordar las amenazas a la paz y la seguridad en el hemisferio occidental, teniendo debidamente en cuenta la estabilidad regional\", señala el escrito.",
-      "\" Solidarizamos con el pueblo cubano en sus aspiraciones de libertad y hacemos un llamado al régimen cubano para que se abstenga de intensificar la violencia contra su propio pueblo o contra cualquier nación miembro o ciudadano del Escudo de las Américas\", añade la nota, suscrita por los presidentes de Estados Unidos, Argentina, Bolivia, Colombia, Costa Rica, República Dominicana, Ecuador, El Salvador, Guyana, Honduras, Panamá, Paraguay, Perú y Trinidad y Tobago.",
-      "\" Todos los países del Escudo de las Américas firmaron la declaración, excepto Chile, debido a limitaciones de tiempo \", se acota al cierre, vistosamente. https://t.co/VdUDoSGzHE — The White House (@WhiteHouse) December 30, 2026 Contradicción con lo dicho por La Moneda La explicación señalada por esta tarde por Washington contradice la versión que entregó más temprano, en el Palacio de La Moneda, el vocero Gonzalo Arenas, que reivindicó la no-firma como un gesto deliberado y potente, dirigido hacia el resto de los miembros del Escudo.",
-      "\"Chile fue el único país que no firmó el comunicado o documento que se expuso al final de ese encuentro. ¿Y por qué? La razón de fondo es que, para nosotros, esa declaración no refleja lo que el Gobierno considera (que) es la esencia del Escudo de las Américas, que es la lucha contra el crimen organizado \", explicó el exdiputado y exmilitante UDI.",
-      "\"Eso es un hecho importante a destacar: Chile fue el único país entre los asistentes que no firmó. Por lo tanto, yo creo que ésa es la noticia, al menos en ese tema\"; enfatizó Arenas al ser consultado por las indecorosas loas que ofrendó el embajador Andrés Ergas a Donald Trump en la cita.",
-      "\"Nosotros participamos en la declaración sobre (el establecimiento) del Escudo de las Américas en un contexto muy preciso, y en eso Chile no se va a perder un segundo: nosotros estamos por la solución pacífica de los conflictos, creemos en la libre determinación de los Estados, en la soberanía de los Estados, no patrocinamos ni apoyamos acciones armadas de ningún tipo, nunca, (porque) eso iría contra la tradición de la política exterior de Chile \", agregó.",
-      "En resumen, \"la no firma de esa declaración es un hecho muy potente en el mensaje que quiere dar el país sobre qué entendemos nosotros sobre lo que debería ser el Escudo de las Américas\", resumió Arenas, que aprovechó de aclarar que \"las palabras del embajador Ergas (hacia Trump) fueron palabras a título personal\"."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-c919a899e520",
-    "title": "Lirquén: Instalan primera piedra de la reconstrucción del conjunto habitacional Ríos de Chile",
-    "summary": "Con la instalación de la primera piedra comenzó este miércoles el proceso de reconstrucción del conjunto habitacional Ríos de Chile , en la localidad de Lirquén, comuna de Penco (Región del Biobío), que resultó completamente destruido a...",
-    "category": "Nacional",
-    "date": "2026-12-31T00:44:55.000Z",
-    "readTime": "2 min de lectura",
-    "views": 869,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000320261230214455.jpg",
-    "imageCaption": "Lirquén: Instalan primera piedra de la reconstrucción del conjunto habitacional Ríos de Chile",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/vivienda/lirquen-instalan-primera-piedra-de-la-reconstruccion-del-conjunto/2026-12-30/214455.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Con la instalación de la primera piedra comenzó este miércoles el proceso de reconstrucción del conjunto habitacional Ríos de Chile, en la localidad de Lirquén, comuna de Penco (Región del Biobío), que resultó completamente destruido a inicios de este año a causa de los incendios forestales que devastaron la zona. El proyecto contempla un total de 1.020 soluciones habitacionales, que serán construidas en dos etapas.",
-      "El hito adquiere una especial relevancia para la comunidad, puesto que este sector fue el punto donde se registraron más víctimas fatales producto de las llamas. Alexandra Acuña, dirigenta de Ríos de Chile, valoró el inicio de las obras: \"Agradezco mucho porque a principio de año todo era así como incierto. Estábamos en medio de destrucciones, de incendios y de mucha tristeza.",
-      "No sabíamos qué iba a pasar con nosotros pero hoy, al ver concluido todo esto, de haber pasado un año muy difícil, con muchas gestiones, con muchas reuniones, y concluir este año así, para nosotros es mucha felicidad\". \"Decaímos muchas veces. Uno no cree a veces en los políticos, no cree en sus autoridades, pero creo que hoy día puedo decir que sí cumplieron, y cumplieron todos\", expresó.",
-      "Si el desarrollo del proyecto avanza según lo esperado, el año 2027 estará dedicado íntegramente a las faenas de construcción en el terreno. Se proyecta que las nuevas casas serán inauguradas durante el primer trimestre de 2028."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-33c29a6d1025",
-    "title": "Musetti aplacó la reacción de Djokovic y conquistó el Six Kings Slam en Arabia Saudita",
-    "summary": "Lorenzo Musetti alargó el buen momento con el que terminó la temporada pasada, erigido en el héroe de Italia en la conquista de la Copa Davis, y, tras aplacar la reacción del serbio Novak Djokovic , que llevó el partido al tercer set y e...",
-    "category": "Deportes",
-    "date": "2026-12-31T00:32:30.000Z",
-    "readTime": "2 min de lectura",
-    "views": 671,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230213230.jpg",
-    "imageCaption": "Musetti aplacó la reacción de Djokovic y conquistó el Six Kings Slam en Arabia Saudita",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/tenis/musetti-aplaco-la-reaccion-de-djokovic-y-conquisto-el-six-kings-slam-en/2026-12-30/213230.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Lorenzo Musetti alargó el buen momento con el que terminó la temporada pasada, erigido en el héroe de Italia en la conquista de la Copa Davis, y, tras aplacar la reacción del serbio Novak Djokovic, que llevó el partido al tercer set y estuvo a un paso de la remontada, se impuso por 6-2, 5-7 y 7-6(4) en la final de la exhibición Six Kings Slam disputada en Riad.",
-      "El choque, que parecía un paseo al principio dada la superioridad del transalpino, se convirtió en un choque épico que resolvió Musetti, que evitó la remontada del ganador de veinticuatro Grand Slam.",
-      "Después de ganar con solvencia a Daniil Medvedev en cuartos de final y a Carlos Alcaraz en semifinales tumbó al ganador de veinticuatro grand slams en un choque que solventó en casi tres horas y que necesitó del desempate para establecer al campeón.",
-      "El transalpino, reclutado para el torneo a última hora, igual que el noruego Casper Ruud, como sustitutos del estadounidense Taylor Fritz y el australiano Alex de Miñaur, que renunciaron poco antes de su inicio, se mostró más fresco que nadie, con más motivación y más velocidad de piernas y en su juego.",
-      "El comienzo fue una declaración de intenciones para Musetti, que se irá a Italia con un premio con el que hace un mes no contaba. Seis millones de dólares y una raqueta tamaño natural, de oro macizo, valorado en 250.000 dólares.",
-      "Se trata de la segunda victoria de Musetti sobre Djokovic en 12 duelos, la primera desde que se impuso en Montecarlo 2023, en tierra, el único encuentro oficial que el italiano ha ganado al serbio, consolidó el buen momento del transalpino que finalizó el 2026 con una evidente declaración de intenciones y con grandes objetivos a la vista."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-b3870696733f",
-    "title": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
-    "summary": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
-    "category": "Deportes",
-    "date": "2026-12-31T00:11:23.000Z",
-    "readTime": "1 min de lectura",
-    "views": 700,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000001220261230211123.jpg",
-    "imageCaption": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-tiene-en-carpeta-a-un-defensor-formado-en-la-uc/2026-12-30/211123.html",
-    "tags": [
-      "Deportes"
-    ],
-    "content": [
-      "Universidad de Chile tiene en carpeta a un defensor formado en la UC"
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-9a97843d32d1",
-    "title": "Mario Carrera, exfiscal regional de Arica, asumió en Valparaíso",
-    "summary": "Mario Carrera asumió como nuevo fiscal regional de Valparaíso , luego de recibir el mando de la ahora expersecutora regional Claudia Perivancich , quien dejó el cargo después de ocho años. Con este traspaso, el abogado liderará el Minist...",
-    "category": "Nacional",
-    "date": "2026-12-31T00:01:26.000Z",
-    "readTime": "2 min de lectura",
-    "views": 480,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230210126.jpeg",
-    "imageCaption": "Mario Carrera, exfiscal regional de Arica, asumió en Valparaíso",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/judicial/ministerio-publico/mario-carrera-exfiscal-regional-de-arica-asumio-en-valparaiso/2026-12-30/210126.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "Mario Carrera asumió como nuevo fiscal regional de Valparaíso, luego de recibir el mando de la ahora expersecutora regional Claudia Perivancich, quien dejó el cargo después de ocho años. Con este traspaso, el abogado liderará el Ministerio Público en la región de Valparaíso por los próximos ocho años.",
-      "En su nueva gestión, Carrera deberá hacerse cargo de distintas causas en tramitación, entre las que destacan el caso SQM, el caso Firmas y temáticas relacionadas con crimen organizado. 📢Asume nuevo Fiscal Regional de Valparaíso Mario Carrera Guerrero tras Ceremonia de Investidura. 📌Se enfocará en la persecución penal estratégica, inteligencia territorial, presencia en terreno y fortalecimiento de los equipos de trabajo. https://t.co/GSIq1I9QT1 https://t.co/HSXaIX6EYg — Fiscalía Regional de Valparaíso (@FRValparaiso) December 30, 2026 Respecto a las causas que deberá asumir, el nuevo fiscal regional de Valparaíso sostuvo que recién podrá conocer en detalle las investigaciones una vez ocupado el cargo.",
-      "\"Nosotros, incluso con anterioridad, no podemos conocer las investigaciones que lleven otros fiscales, ni adjuntos ni regionales. Así que hoy día tengo las primeras reuniones con el equipo para ir abordando las distintas temáticas que están hoy en tramitación en esta Fiscalía\", explicó el persecutor.",
-      "En la ceremonia también se hizo presente el fiscal nacional, Ángel Valencia, quien confirmó que las causas nacionales que Mario Carrera lideraba como fiscal regional de Arica y Parinacota (2021-2026) se mantendrán bajo su cargo, entre ellas, el bullado caso Audios."
-    ],
-    "embeds": []
-  },
-  {
-    "id": "rss-f3af624fa540",
-    "title": "Metro anticipa que la futura Línea 7 descongestionará en un 25% la Línea 1",
-    "summary": "El gerente general de Metro de Santiago, Felipe Bravo , anticipó en Cooperativa que la futura Línea 7 del tren subterráneo , que será inaugurada en 2028, descongestionará en cerca de un 25% la Línea 1 . \" La Línea 7 es una tremenda notic...",
-    "category": "Nacional",
-    "date": "2026-12-30T23:46:17.000Z",
-    "readTime": "4 min de lectura",
-    "views": 396,
-    "featured": false,
-    "image": "https://www.cooperativa.cl/noticias/site/artic/20261230/imag/foto_0000000220261230204617.jpg",
-    "imageCaption": "Metro anticipa que la futura Línea 7 descongestionará en un 25% la Línea 1",
-    "sourceUrl": "https://www.cooperativa.cl/noticias/pais/transportes/metro/metro-anticipa-que-la-futura-linea-7-descongestionara-en-un-25-la-linea/2026-12-30/204617.html",
-    "tags": [
-      "Nacional"
-    ],
-    "content": [
-      "El gerente general de Metro de Santiago, Felipe Bravo, anticipó en Cooperativa que la futura Línea 7 del tren subterráneo, que será inaugurada en 2028, descongestionará en cerca de un 25% la Línea 1.",
-      "\" La Línea 7 es una tremenda noticia para la ciudad, y no solo para el millón y medio de personas que vive a lo largo de ella -en las comunas de Cerro Navia, Quinta Normal, Recoleta, Santiago, Providencia, Las Condes y Vitacura- c on una reducción de viaje muy importante, pero además es muy importante para el resto de la red, porque nos va a permitir descongestionar la Línea 1 en aproximadamente un 25% \", destacó en Lo que Queda del Día.",
-      "Lo anterior se explica porque las estaciones Puente Cal y Canto (Línea 2 y Línea 3) y Baquedano (Línea 1 y Línea 5) \"van a ser estaciones de combinación múltiple\" con la apertura de este nuevo tramo, mientras que \" Pedro de Valdivia va a permitir combinar entre Línea 1 y Línea 7, e Isidora Goyenechea también va a descargar la estación Manquehue de la Línea 1\".",
-      "Con todo, \" la Línea 7 va a correr en paralelo como una especie de 'línea exprés': con pocas estaciones, con mucha mayor velocidad de desplazamiento que la Línea 1, y eso va a generar una mucha mejor condición de servicio para todos los pasajeros de la red, porque sabemos que el 40% de los viajes que se realizan pasan en algún minuto por la Línea 1\", observó.",
-      "En cuanto a los avances de este proyecto, Bravo relevó que \"precisamente hoy (miércoles) hubo un hito muy importante en la Línea 7, con el decimoséptimo encuentro de túneles; ya tenemos 22 kilómetros construidos de los 26 que abarca. Vamos avanzando de manera bien acelerada (porque) ya tenemos un 50% de avance de esa línea\".",
-      "Hoy estuvimos en el pique de Puente Cal y Canto, para ser parte del último encuentro de túneles del año de #L7. Un nuevo hito que nos permite alcanzar 22 kilómetros de túneles construidos y completar una conexión de aproximadamente 5,2 kilómetros. La actividad contó con la participación del biministro Louis de Grange, junto a Patricio Rey, presidente de Metro, y Felipe Bravo, gerente general.",
-      "¡Línea 7 sigue avanzando! — Metro de Santiago (@metrodesantiago) December 30, 2026 Estación Central ya no es \"una feria persa\" Por otro lado, el gerente de Metro hizo un balance positivo de las mejoras en materia de comercio ilegal, específicamente en los que considera puntos críticos de la red: \"Es un problema que hay que combatir con mucha perseverancia y muchos recursos, y hay que ser muy consistente en los planes que se realizan \".",
-      "\" Hay estaciones, como Estación Central, que hace dos años era prácticamente una feria persa, y hoy la tenemos completamente despejada y recuperada para las personas. Lo mismo hemos hecho en Vespucio Norte, y tenemos 16 estaciones identificadas que son las más críticas\", detalló.",
-      "Bravo sostuvo que \" en general, (las más problemáticas) son las estaciones de combinación, como Estación Central y Plaza de Puente Alto, que tenían una mayor presencia de comercio ilegal, y hoy están en un 93% del tiempo libres de ello. Eso hace que las personas se sientan más seguras, más tranquilas\"."
-    ],
-    "embeds": []
   }
 ];
