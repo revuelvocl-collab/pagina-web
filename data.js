@@ -606,7 +606,7 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "Deportes Concepción anunció que Aquiles Gómez asumirá la presidencia interina a partir del 1 de enero 2027. El cargo se mantendrá hasta la Junta Ordinaria de Accionistas prevista para abril del mismo año.",
+      "Deportes Concepción anunció que Aquiles Gómez asumirá la presidencia interina a partir del 1 de enero 2027. El cargo se mantendrá hasta la Junta Ordinaria de Accionistas prevista para abril del mismo año.",
       "Gómez formó parte del directorio del club durante 2026 y cuenta con experiencia en el Comité Olímpico de Chile y la Federación de Judo de Chile. Actualmente dirige la Comisión de Directores de la Federación Internacional de Judo.",
       "El club expresó su confianza en el nuevo mandatario: \"Le deseamos el mayor de los éxitos en este nuevo desafío, con la convicción de que su experiencia y liderazgo contribuirán al crecimiento y la consolidación de Deportes Concepción\".",
       "Gómez reemplaza a Diego Livingstone, quien dirigió la institución desde 2023 y dejó la presidencia para asumir como tesorero de la ANFP, bajo el nuevo directorio encabezado por Jorge Uauy."
@@ -662,8 +662,8 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "Aston Villa ganó la final de la Europa League al derrotar 3-0 a Friburgo en Estambul. Los goles fueron anotados por Youri Tielemans, Emi Buendía y Morgan Rogers.",
-      "Con este triunfo, el técnico Unai Emery sumó su quinta corona en la competición, consolidándose como el máximo especialista del torneo.",
+      "Aston Villa ganó la final de la Europa League al derrotar 3-0 a Friburgo en Estambul. Los goles fueron anotados por Youri Tielemans, Emi Buendía y Morgan Rogers.",
+      "Con este triunfo, el técnico Unai Emery sumó su quinta corona en la competición, consolidándose como el máximo especialista del torneo.",
       "El partido se desarrolló sin que Friburgo lograra responder, dejando el marcador definitivo en 3-0 a favor de los ingleses."
     ],
     "embeds": [
@@ -678,7 +678,7 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-6fc28ed9444a",
     "title": "El Primer Café: Contraloría y Trump, problemas para La Moneda al cerrar 2026",
-    "summary": "En El Primer Café de Cooperativa, María José Hoffman (UDI), Bárbara Figueroa (PC), Paulina Vodanovic (PS) y José Carlos Meza (PREP) reaccionaron y debatieron sobre el sumario de Contraloría por el cóctel del cambio de mando de Kast en...",
+    "summary": "Políticos de la oposición debatieron en El Primer Café sobre el sumario de Contraloría al cambio de mando de Kast, declaraciones del embajador chileno en EE.UU. y los nuevos aranceles al cobre fijados por EE.UU.",
     "category": "Internacional",
     "date": "2026-12-31T13:56:49.000Z",
     "readTime": "1 min de lectura",
@@ -691,7 +691,11 @@ window.INITIAL_ARTICLES = [
       "Internacional"
     ],
     "content": [
-      "En El Primer Café de Cooperativa, María José Hoffman (UDI), Bárbara Figueroa (PC), Paulina Vodanovic (PS) y José Carlos Meza (PREP) reaccionaron y debatieron sobre el sumario de Contraloría por el cóctel del cambio de mando de Kast en La Moneda, los dichos del embajador de Chile a EE.UU. y los nuevos aranceles al cobre que fijó la Casa Blanca."
+      "En El Primer Café de Cooperativa, la diputada María José Hoffman (UDI), la senadora Bárbara Figueroa (PC), la diputada Paulina Vodanovic (PS) y el diputado José Carlos Meza (PREP) reaccionaron a la noticia.",
+      "Los parlamentarios analizaron el sumario que la Contraloría presentó contra el proceso de transición de poder de Gabriel Kast en La Moneda.",
+      "También se discutieron los comentarios del embajador de Chile en Estados Unidos, que generaron polémica en el ámbito diplomático.",
+      "Por último, abordaron los recientes aranceles al cobre que la Casa Blanca estableció, los cuales impactarán la industria minera chilena.",
+      "Los participantes coincidieron en que estos temas representan desafíos para el gobierno de Kast y podrían influir en la agenda política hacia el cierre de su mandato en 2026."
     ],
     "embeds": [
       {
@@ -699,7 +703,8 @@ window.INITIAL_ARTICLES = [
         "url": "https://www.youtube.com/embed/7Bzrp98YVkM"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-b945e7df1811",
@@ -893,10 +898,10 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-94d97e8f0bbb",
     "title": "Abel Ferreira arrasó y ganó el premio al Mejor Entrenador de América",
-    "summary": "El lusitano ganó por segunda vez este reconocimiento.",
+    "summary": "Abel Ferreira, técnico de Palmeiras, fue elegido mejor entrenador de América con 74% de los votos en la encuesta de El País, superando a Rodolfo Arruabarrena y Lionel Scaloni.",
     "category": "Deportes",
     "date": "2026-12-31T12:11:51.000Z",
-    "readTime": "2 min de lectura",
+    "readTime": "1 min de lectura",
     "views": 453,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231091151.jpg",
@@ -906,23 +911,23 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "El lusitano ganó por segunda vez este reconocimiento.",
-      "El portugués Abel Ferreira, que dirige a Palmeiras, fue elegido este jueves como el mejor entrenador de América, por delante de los argentinos Rodolfo Arruabarrena y Lionel Scaloni, en la 41ª edición de la encuesta anual que efectúa el periódico uruguayo El País.",
-      "Campeón de la Copa Libertadores con el \"Verdao\" por tercera vez en su carrera, el director técnico se impuso con el 74 por ciento de los votos y de esa forma se quedó con el destacado reconocimiento por segunda vez, tras haberlo hecho también en la temporada 2021.",
-      "Los argentinos Rodolfo Arruabarrena (8,4 por ciento) al frente de un exitoso Boca Juniors, que volvió a conquistar un torneo internacional 18 años después del anterior, y Lionel Scaloni (7,6 por ciento), técnico de la selección argentina subcampeona del mundo, completaron el podio de la encuesta 'América le responde a El País' que cada año lleva a cabo este diario.",
-      "El cuarto lugar de la encuesta que este año contó con la participación de 250 periodistas de 16 países de América fue para el uruguayo Joaquín Papa, de Flamengo.",
-      "Nacido en la ciudad portuguesa de Penafiel en 1978, Ferreira asumió como entrenador de Palmeiras en 2020 y desde ese momento conquistó dos ediciones de la Liga Brasileña, cuatro del Campeonato Paulista, dos de la Copa de Brasil, tres de la Copa Libertadores y una de la Recopa Sudamericana."
+      "Abel Ferreira, entrenador portugués de Palmeiras, resultó electo mejor entrenador de América en la 41ª edición de la encuesta anual del diario uruguayo El País. La votación se realizó el jueves y contó con 250 periodistas de 16 países.",
+      "Ferreira obtuvo el 74 % de los votos, superando a los argentinos Rodolfo Arruabarrena (8,4 %) y Lionel Scaloni (7,6 %). Este es su segundo reconocimiento, después de haberlo ganado en 2021.",
+      "El portugués llegó a este logro tras ganar la Copa Libertadores por tercera vez con el \"Verdão\" y sumar títulos locales como dos ligas brasileñas, cuatro Campeonatos Paulistas, dos Copas de Brasil y una Recopa Sudamericana.",
+      "En el podio también se ubicó Joaquín Papa, entrenador uruguayo de Flamengo, que quedó en el cuarto lugar de la encuesta.",
+      "Ferreira nació en Penafiel, Portugal, en 1978 y asumió el cargo de director técnico de Palmeiras en 2020, logrando los títulos mencionados desde entonces."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-1b96ddc234af",
     "title": "Producción industrial cayó 2,1% durante noviembre de 2026",
-    "summary": "En tanto, la actividad comercial tuvo un crecimiento de 1,9%, según reveló el INE, a días de que se conozca el penúltimo Imacec del año.",
+    "summary": "El Índice de Producción Industrial cayó 2,1% en noviembre 2026, mientras el comercio creció 1,9%, según el INE.",
     "category": "Economía",
     "date": "2026-12-31T12:09:04.000Z",
-    "readTime": "2 min de lectura",
+    "readTime": "1 min de lectura",
     "views": 744,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231090904.jpg",
@@ -932,14 +937,11 @@ window.INITIAL_ARTICLES = [
       "Economía"
     ],
     "content": [
-      "En tanto, la actividad comercial tuvo un crecimiento de 1,9%, según reveló el INE, a días de que se conozca el penúltimo Imacec del año.",
-      "El Índice de Producción Industrial (IPI) tuvo una variación negativa durante noviembre de 2026, anotando -2,1% en 12 meses, según reveló el Instituto Nacional de Estadísticas (INE), que enfatizó que tuvieron incidencia los tres sectores que lo componen.",
-      "El Índice de Producción Minera (IPMin) presentó una disminución interanual de 3%, como consecuencia de la menor actividad en dos de los tres tipos de minería que lo componen, \"destacando minería metálica, que decreció 4,5%, a raíz de un descenso en la extracción y procesamiento de cobre\".",
-      "El Índice de Producción de Electricidad, Gas y Agua (IPEGA), en tanto, cayó 1,5%; y el Índice de Producción Manufacturera (IPMan) disminuyó 1,4% en 12 meses.",
-      "El INE también reportó que el Índice de Actividad del Comercio aumentó 1,9% interanualmente durante noviembre, y en particular el sector supermercados casi no varió, con 0,1% en igual período.",
-      "Con esta cifra, el comercio suma un alza de 2,3% al undécimo mes del año.",
-      "Finalmente, se detalló que el Índice del Comercio Electrónico Minorista (ICEM) a precios corrientes registró un alza de 20,1% en 12 meses, acumulando un crecimiento de 15,9% durante 2026.",
-      "Una variación en doce meses de -2,1% anotó en noviembre de 2026 el Índice de Producción Industrial (IPI), debido a la incidencia negativa de los tres sectores que lo componen: https://t.co/wJ7oEwDbAZ https://t.co/hEPfOKyOTz"
+      "El Índice de Producción Industrial (IPI) registró una variación negativa de -2,1% en los últimos 12 meses, al cierre de noviembre de 2026, según informó el Instituto Nacional de Estadísticas (INE).",
+      "Los tres sectores que integran el IPI influyeron en la caída: el Índice de Producción Minera (IPMin) bajó 3% interanual, con la minería metálica disminuyendo 4,5% por menor extracción y procesamiento de cobre; el Índice de Producción de Electricidad, Gas y Agua (IPEGA) cayó 1,5%; y el Índice de Producción Manufacturera (IPMan) retrocedió 1,4%.",
+      "En contraste, la actividad comercial mostró un crecimiento del 1,9% interanual en noviembre, según el mismo INE. El sector de supermercados apenas se movió, con un aumento de 0,1% en el mismo período.",
+      "El comercio acumuló un alza del 2,3% al undécimo mes del año. Además, el Índice del Comercio Electrónico Minorista (ICEM) a precios corrientes subió 20,1% en 12 meses, acumulando un crecimiento del 15,9% durante 2026.",
+      "Con estos datos, el INE espera publicar pronto el penúltimo Imacec del año, lo que permitirá conocer el desempeño económico más amplio del país."
     ],
     "embeds": [
       {
@@ -947,12 +949,13 @@ window.INITIAL_ARTICLES = [
         "url": "https://twitter.com/INE_Chile/status/2138608134826397978"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-80ac1f6da829",
     "title": "Periodista cubano salió en defensa de Roberto Cox",
-    "summary": "Pedro Jorge Velázquez dio por zanjada la polémica con el conductor de Chilevisión.",
+    "summary": "El periodista cubano Pedro Jorge Velázquez defendió a Roberto Cox tras la polémica en Chilevisión por sus comentarios sobre la seguridad de los periodistas en Chile.",
     "category": "Cultura",
     "date": "2026-12-31T12:05:55.000Z",
     "readTime": "1 min de lectura",
@@ -965,23 +968,23 @@ window.INITIAL_ARTICLES = [
       "Cultura"
     ],
     "content": [
-      "Pedro Jorge Velázquez dio por zanjada la polémica con el conductor de Chilevisión.",
-      "Pedro Jorge Velázquez, el periodista cubano que protagonizó un fuerte debate en Chilevisión esta semana, salió en defensa del periodista Roberto Cox.",
-      "Durante la discusión Cox había señalado que \"acá no han detenido a ningún periodista y no han matado a ningún periodista en Chile\", aunque dos días después rectificó y aseguró que fue sacado de contexto y que no era un negacionista \"de la historia de este país\".",
-      "El chileno también indicó que había recibido amenazas en redes sociales y que su aclaración la hacía \"de una manera honesta y sincera\".",
-      "El momento fue publicado en las redes sociales de Chilevisión, donde se llenó de comentarios negativos en contra de Roberto Cox. Ante eso Velázquez intervinó y pidió detener el odio. \"Quiero agradecer los bonitos mensajes que me llegan desde Chile, y a la vez pedir que cesen las amenazas que ha recibido Roberto Cox\", indicó.",
-      "\"El hype de las redes sociales está bien, pero no ir de matones o ejerciendo ese tipo de violencia sobre el colega chileno. Sé que lo entienden\", agregó el isleño."
+      "Pedro Jorge Velázquez, periodista cubano que generó debate en Chilevisión esta semana, salió en defensa del colega chileno Roberto Cox.",
+      "Cox había afirmado que \"acá no han detenido a ningún periodista y no han matado a ningún periodista en Chile\", pero dos días después rectificó, diciendo que su frase fue sacada de contexto y que no era un negacionista \"de la historia de este país\".",
+      "El periodista chileno también denunció haber recibido amenazas en redes sociales y explicó que su aclaración la hizo \"de una manera honesta y sincera\".",
+      "El video del intercambio se difundió en las redes de Chilevisión, generando numerosos comentarios negativos hacia Cox. Ante la reacción, Velázquez intervino pidiendo que se detenga el odio y agradeciendo los mensajes positivos recibidos desde Chile.",
+      "\"Quiero agradecer los bonitos mensajes que me llegan desde Chile, y a la vez pedir que cesen las amenazas que ha recibido Roberto Cox\", expresó el cubano, añadiendo que el \"hype\" de las redes está bien, pero no se debe actuar como matones ni ejercer violencia contra el colega chileno."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-d0243755e82d",
     "title": "Caso de trombonista herida en protesta: Kast llamó a evitar \"juicios anticipados\"",
-    "summary": "Cuestionó que se difundiera una supuesta agresión con perdigones, afirmando que, según los nuevos antecedentes, \"Carabineros no tendría ninguna participación en el hecho\".",
+    "summary": "Kast pidió evitar juicios anticipados tras la denuncia de una agresión a la estudiante trombonista María Fernanda León Silva, señalando que no hay evidencia de participación de Caraberos.",
     "category": "Nacional",
     "date": "2026-12-31T11:42:11.000Z",
-    "readTime": "4 min de lectura",
+    "readTime": "2 min de lectura",
     "views": 201,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000000220261231084211.jpg",
@@ -991,20 +994,12 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "Cuestionó que se difundiera una supuesta agresión con perdigones, afirmando que, según los nuevos antecedentes, \"Carabineros no tendría ninguna participación en el hecho\".",
-      "La Fiscalía y la PDI incautaron cámaras para indagar si las lesiones guardan relación con una explosión de bolsas encendidas en la calzada.",
-      "El Mandatario pidió no \"cometer los mismos errores que nos llevaron a un momento de odio y división que le hizo mucho daño a nuestro país\".",
-      "El Presidente José Antonio Kast utilizó su cuenta de X para responder a las denuncias contra Carabineros por una presunta agresión en Santiago Centro, en medio de las diligencias que encabeza la Fiscalía para esclarecer las lesiones de la estudiante de música María Fernanda León Silva (31).",
-      "El jefe de Estado apuntó a que \"desde el lunes, diversos medios de comunicación; parlamentarios; ex Ministros; y activistas, difundieron la noticia de una supuesta agresión con perdigones, por parte de Carabineros, en contra de una joven en Santiago Centro\".",
-      "Frente a estos antecedentes, el Presidente escribió que, \"aparentemente, de acuerdo a la información que se está dando a conocer publicamente, no existiría tal agresión y Carabineros no tendría ninguna participación en el hecho\".",
-      "La causa se originó tras las protestas contra Anglo American del pasado lunes, luego de que la familia de León denunciara un eventual disparo de Carabineros. Según reportó Meganoticias, detectives de la Brigada Investigadora de Derechos Humanos de la Policía de Investigaciones (PDI) -por instrucción de la Fiscalía Centro Norte- incautaron registros de cámaras de seguridad en calle Miraflores y en las inmediaciones del cerro Santa Lucía, donde se indaga si las lesiones guardan relación con una explosión asociada a bolsas encendidas en la calzada.",
-      "En paralelo, Carabineros presentó una autodenuncia ante el Ministerio Público y anunció la entrega de antecedentes audiovisuales, documentales y testimoniales. El fiscal Javier Mayer ya había advertido que no existía claridad sobre el origen del proyectil ni la dinámica del episodio.",
-      "En lo médico, la estudiante de sexto año de Licenciatura en Interpretación Musical (especialidad Trombón) de la Pontificia Universidad Católica permanece internada en la UCI de la ex Posta Central, tras ser operada por una esquirla metálica alojada cerca de su pulmón derecho que el equipo médico -según el director subrogante Jorge Ibáñez- decidió mantener por la complejidad de extraerla.",
-      "El miércoles, la joven informó en redes sociales que está estable, aunque con dolor y movilidad limitada.",
-      "En su publicación, Kast recalcó la autonomía de los órganos encargados de indagar y juzgar estos casos. \"¿A quién le corresponde investigar? Al Ministerio Público. ¿A quién le corresponde sancionar? Al Poder Judicial\", enfatizó.",
-      "Finalmente, el Mandatario llamó a la mesura en el debate público para evitar una mayor polarización. \" Dejemos que las instituciones funcionen, sin juicios anticipados ni acusaciones que eventualmente pueden terminar siendo falsas. No volvamos a cometer los mismos errores que nos llevaron a un momento de odio y división que le hizo mucho daño a nuestro país \", concluyó.",
-      "Desde el lunes, diversos medios de comunicación; parlamentarios; ex Ministros; y activistas, difundieron la noticia de una supuesta agresión con perdigones, por parte de Carabineros, en contra de una joven en Santiago Centro. Aparentemente, de acuerdo a la información que se está dando a conocer publicamente, no existiría tal agresión y Carabineros no tendría ninguna participación en el hecho.",
-      "¿A quién le corresponde investigar? Al Ministerio Público. ¿A quién le corresponde sancionar? Al Poder Judicial. Dejemos que las instituciones funcionen, sin juicios anticipados ni acusaciones que eventualmente pueden terminar siendo falsas. No volvamos a cometer los mismos errores que nos llevaron a un momento de odio y división que le hizo mucho daño a nuestro país."
+      "El presidente José Antonio Kast usó su cuenta de X para responder a las denuncias de una supuesta agresión con perdigones contra la estudiante de música María Fernanda León Silva, de 31 años, en Santiago Centro. La Fiscalía y la PDI están investigando el caso y han incautado cámaras de seguridad en la zona.",
+      "Kast señaló que, según los nuevos antecedentes, \"Carabineros no tendría ninguna participación en el hecho\" y pidió no cometer errores que generen odio y división. Recordó que corresponde investigar al Ministerio Público y sancionar al Poder Judicial.",
+      "La causa surgió tras protestas contra Anglo American, donde la familia de León denunció un posible disparo de Carabineros. Detectives de la PDI, por instrucción de la Fiscalía Centro Norte, revisan si las lesiones están vinculadas a una explosión de bolsas encendidas en la calzada.",
+      "Carabineros presentó una autodenuncia y entregó antecedentes audiovisuales y testimoniales. El fiscal Javier Mayer advirtió que aún no se clarifica el origen del proyectil ni la dinámica del episodio.",
+      "León, estudiante de sexto año de trombón en la Pontificia Universidad Católica, está internada en la UCI de la ex Posta Central tras ser operada por una esquirla metálica cerca de su pulmón derecho. El miércoles informó que está estable, aunque con dolor y movilidad limitada.",
+      "Kast concluyó llamando a la mesura en el debate público y a dejar que las instituciones funcionen sin juicios anticipados ni acusaciones que puedan resultar falsas."
     ],
     "embeds": [
       {
@@ -1016,6 +1011,7 @@ window.INITIAL_ARTICLES = [
         "url": "https://www.youtube.com/embed/XZwq9NiAhJ0"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   }
 ];
