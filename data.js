@@ -178,7 +178,7 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-1525f2a3a7d1",
     "title": "Académica llama a mujeres a postular a carreras STEM: \"Ahí está la mayor empleabilidad, Chile las necesita\"",
-    "summary": "De cara a la entrega de los resultados de la Prueba de Acceso a la Educación Superior (PAES), programada para las 8:00 horas de este lunes 4 de enero, el inicio del proceso de admisión universitaria vuelve a poner el foco en la baja...",
+    "summary": "La vicerrectora académica de la UTEM, Sandra Gaete, invita a mujeres a postular a carreras STEM ante la baja participación femenina, que apenas alcanza 22% en estas áreas.",
     "category": "Nacional",
     "date": "2026-12-31T22:42:41.000Z",
     "readTime": "2 min de lectura",
@@ -191,21 +191,21 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "De cara a la entrega de los resultados de la Prueba de Acceso a la Educación Superior (PAES), programada para las 8:00 horas de este lunes 4 de enero, el inicio del proceso de admisión universitaria vuelve a poner el foco en la baja participación femenina en áreas de ciencia, tecnología, ingeniería y matemática (STEM).",
-      "En conversación con Lo Que Queda Del Día de Cooperativa, la vicerrectora académica de la Universidad Tecnológica Metropolitana (UTEM), Sandra Gaete, abordó esta brecha e hizo una invitación especial a las estudiantes mujeres \"a que postulen a carreras STEM, porque son disciplinas son disciplinas que ofrecen importantes oportunidades laborales y para el desarrollo profesional\".",
-      "\"Chile necesita mujeres en carreras STEM, que elijan en función de sus capacidades y no por estereotipos\", sostuvo la también presidenta de los vicerrectores y vicerrectoras académicas del Consejo de Rectores (Cruch), quien además llamó a las postulantes a que \"se informen, revisen las mallas y las distintas alternativas de formación\".",
-      "Según detalló Gaete, \"las mujeres ocupan el 53% de las vacantes de las universidades, pero cuando abrimos con una lupita las carreras STEM, tenemos solo un 22% de participación femenina. O sea, de cada 10 postulantes, dos son mujeres\".",
-      "Al profundizar en las causas de este fenómeno, la académica apuntó a factores culturales y a la escasa visibilidad de modelos a seguir en estos espacios.",
-      "Asimismo, destacó el vínculo entre la formación tecnológica y el escenario laboral de 2026, marcado por un desempleo femenino sobre el 10%, frente a cifras de la OCDE que sitúan en 90% la tasa de empleabilidad promedio para titulados en tecnologías de la información y comunicación (TIC).",
-      "\"Esto tiene una explicación bien fácil: la mayor oferta laboral está en carreras STEM. Hay una transformación digital muy grande y la empleabilidad está ahí. Entonces, mientras menos mujeres estudien estas disciplinas, menos profesionales tenemos y mayor es la desocupación laboral femenina\", concluyó."
+      "La entrega de resultados de la PAES, programada para este lunes 4 de enero a las 8:00, vuelve a poner el foco en la escasa participación de mujeres en carreras STEM. Sandra Gaete, vicerrectora académica de la UTEM, habló al respecto en entrevista con Lo Que Queda Del Día de Cooperativa.",
+      "Gaete destacó que, aunque las mujeres ocupan el 53% de las vacantes universitarias, solo el 22% de los postulantes a carreras STEM son mujeres, es decir, dos de cada diez. Invitó a las estudiantes a postular a estas carreras por sus oportunidades laborales y desarrollo profesional.",
+      "La académica señaló que la brecha tiene raíces culturales y falta de modelos a seguir en los campos de ciencia y tecnología. También recordó que el Consejo de Rectores (Cruch) la tiene como presidenta de los vicerrectores académicos.",
+      "Enfatizó que Chile necesita mujeres en STEM que elijan según sus capacidades y no por estereotipos, y pidió a las postulantes que se informen y revisen las mallas y alternativas de formación.",
+      "Gaete advirtió que, para 2026, el desempleo femenino superará el 10%, mientras que la empleabilidad de titulados en TIC ronda el 90% según la OCDE. Subrayó que la mayor oferta laboral está en STEM y que la falta de mujeres en estas áreas aumenta la desocupación femenina.",
+      "El llamado de la vicerrectora busca revertir la tendencia y fomentar la presencia femenina en carreras con alta empleabilidad, en un contexto de transformación digital que demanda más profesionales en STEM."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-54bc36f6188d",
     "title": "\"Hasta ese momento era lejana a mí\": Renata Bravo recordó cómo salvó a Fran García-Huidobro",
-    "summary": "La actriz relató el episodio que cambió su percepción de la animadora.",
+    "summary": "Renata Bravo contó que salvó a Fran García‑Huidobro con la maniobra de Heimlich durante un almuerzo del equipo de “Plan Perfecto”, cambiando su percepción sobre la animadora.",
     "category": "Cultura",
     "date": "2026-12-31T21:25:28.000Z",
     "readTime": "1 min de lectura",
@@ -218,15 +218,15 @@ window.INITIAL_ARTICLES = [
       "Cultura"
     ],
     "content": [
-      "La actriz relató el episodio que cambió su percepción de la animadora.",
-      "Renata Bravo recordó el complejo episodio en que le realizó la maniobra de Heimlich a Fran García-Huidobro, luego de que la conductora se atorara con comida durante un almuerzo del equipo de \"Plan Perfecto\".",
-      "La comediante abordó el tema durante su participación en \"Vértigo\", donde contó que la propia animadora le manifestó que le había salvado la vida, un recuerdo que todavía la emociona.",
-      "\"Me da pena pensarlo. La Fran era una persona hasta ese momento muy lejana a mí, nunca había trabajado con ella. Hasta odiaba un poco la farándula\", confesó.",
-      "Sin embargo, Bravo aseguró que la emergencia le permitió conocer una faceta distinta de García-Huidobro y cambiar la opinión que tenía sobre ella.",
-      "\"Encuentro que es un tremendo ser humano, cumple muy bien su rol de mujer de hierro, pero tiene un corazón gigante\", expresó la actriz."
+      "Renata Bravo recordó el incidente en que aplicó la maniobra de Heimlich a la conductora Fran García‑Huidobro, quien se atragantó con comida durante un almuerzo del programa “Plan Perfecto”.",
+      "La actriz relató el hecho en su participación en el programa “Vértigo”, donde García‑Huidobro le dijo que le había salvado la vida, un recuerdo que aún la emociona.",
+      "Bravo confesó que, hasta ese momento, consideraba a Fran una persona lejana y tenía cierta aversión a la farándula, pues nunca habían trabajado juntas.",
+      "Sin embargo, la emergencia le permitió conocer una faceta distinta de la animadora y modificar su opinión sobre ella.",
+      "\"Encuentro que es un tremendo ser humano, cumple muy bien su rol de mujer de hierro, pero tiene un corazón gigante\", afirmó la actriz."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-1fbfd24252d9",
@@ -400,10 +400,10 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-f5074b0e3f84",
     "title": "Kast expulsó este 2026 a 2.306 extranjeros, el 0,77% de los 300 mil que prometió \"metafóricamente\"",
-    "summary": "Un total de 2.602 ciudadanos extranjeros fueron expulsados de Chile durante 2026 -cifra que equivale al 0,87% de los 300 mil migrantes irregulares que José Antonio Kast prometió expulsar antes de asumir y que luego definió como \"una...",
+    "summary": "En 2026 se expulsaron 2.306 extranjeros tras el cambio de mando, 0,77% de los 300 mil que Kast prometió, y se registraron 57.821 fiscalizaciones y 15.147 salidas voluntarias.",
     "category": "Nacional",
     "date": "2026-12-31T19:34:43.000Z",
-    "readTime": "5 min de lectura",
+    "readTime": "1 min de lectura",
     "views": 250,
     "featured": false,
     "image": "https://www.cooperativa.cl/noticias/site/artic/20261231/imag/foto_0000001620261231163443.png",
@@ -413,28 +413,16 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "Un total de 2.602 ciudadanos extranjeros fueron expulsados de Chile durante 2026 -cifra que equivale al 0,87% de los 300 mil migrantes irregulares que José Antonio Kast prometió expulsar antes de asumir y que luego definió como \"una metáfora\" -, de los cuales 2.306 corresponden al período posterior al cambio de mando del 11 de marzo (un 0,77% de ese cálculo).",
-      "Así se desprende del balance anual entregado este jueves por la Subsecretaría del Interior y el Servicio Nacional de Migraciones (Sermig), que además contabilizó 57.821 fiscalizaciones, 12.547 denuncias y 15.147 salidas voluntarias desde el inicio del actual Gobierno.",
-      "En materia de controles en terreno, las revisiones experimentaron un alza del 56% en comparación con 2025, año en que se registraron 36.205 fiscalizaciones. Asimismo, el volumen de operativos desplegados en todo el país creció por sobre el 30%, pasando de 1.826 procedimientos en 2025 a más de 2.364 durante 2026.",
-      "El Gobierno entregó su balance migratorio del año, reportando 2.602 expulsiones en todo el año. (FOTO: Subsecretaría del Interior) \" Durante este año se ha notado el cambio de mano, en el que la prioridad que nos ha encargado el Presidente Kast es fortalecer de manera significativa los controles migratorios en nuestro país \", destacó en un comunicado de prensa el subsecretario del Interior, Máximo Pavez.",
-      "En esta línea, detalló que \"las cifras son claras: hemos fiscalizado a más de 55 mil personas, lo que representa un aumento del 56% respecto de 2025, y hemos incrementado en más de un 30% los operativos a nivel nacional \".",
-      "\" Esto demuestra que estamos avanzando con acciones concretas para reforzar el cumplimiento de la ley migratoria, fortalecer la capacidad de fiscalización del Estado y asegurar que quienes se encuentran en Chile respeten nuestra legislación \", puntualizó la autoridad.",
-      "Expulsiones en el año y desde el cambio de mando Al detallar las medidas de salida forzada ejecutadas durante el año, el informe oficial consignó que al 30 de diciembre de 2026 se concretaron 2.602 expulsiones de ciudadanos extranjeros en todo el territorio nacional.",
-      "Ese total anual representa un incremento del 104,2% frente a las 1.276 expulsiones contabilizadas en todo 2025, desglosándose en 2.364 órdenes por vía administrativa y 238 por vía judicial. De ese universo de 2.602 casos registrados en 2026, 2.306 expulsiones se materializaron desde el cambio de mando efectuado el 11 de marzo, según las estadísticas del Sermig.",
-      "Dicho volumen –detallaron- supera en más de un 80% el total de procedimientos administrativos y judiciales concretados durante el año anterior.",
-      "Las fiscalizaciones crecieron un 56% con 57.821 controles y 12.547 denuncias, mientras que las salidas voluntarias llegaron a 15.147 desde el inicio de la actual administración. (FOTO: ATON) Pese al alza porcentual respecto de 2025, tanto el balance anual de 2.602 expulsiones (0,87%) como el registro de 2.306 medidas ejecutadas desde el 11 de marzo (0,77%) se ubican por debajo del 1% de los 300 mil migrantes irregulares aludidos por Kast durante la campaña presidencial.",
-      "Cabe recordar que el 13 de mayo de 2026, en un encuentro con la Cámara Chilena de la Construcción, el Mandatario matizó aquella meta asegurando que se trataba de \"una metáfora\" y sosteniendo que \"si alguien creyó que en un día vamos a expulsar a 300 mil, creo que entendió mal el mensaje\".",
-      "Despliegue de fin de año y resultados en regiones El reporte de la Subsecretaría del Interior también entregó el balance consolidado de las jornadas efectuadas entre el 28 y el 31 de diciembre por equipos de la PDI, en el que se realizaron 75 procedimientos en distintas zonas del país y se controlaron a 1.936 ciudadanos extranjeros.",
-      "En la Región Metropolitana, las diligencias se iniciaron en sectores de alta concurrencia como Estación Mapocho y La Vega Central. En el consolidado nacional de esos cuatro días, los operativos dejaron 384 personas denunciadas y 47 notificaciones de expulsión. Dentro de los resultados regionales informados por la cartera, la Región del Biobío concentró 340 extranjeros fiscalizados y 31 denunciados.",
-      "Por su parte, Antofagasta sumó 197 controles y 37 denuncias, mientras que la Región Metropolitana contabilizó en ese desglose específico 192 personas fiscalizadas, 98 denunciadas y seis expulsiones concretadas.",
-      "En el plano legislativo, el Plan de Salida Voluntaria fue aprobado en general por la Comisión de Seguridad de la Cámara de Diputadas y Diputados. (FOTO: Subsecretaría del Interior) Salidas voluntarias y avance del proyecto en el Congreso Para complementar las acciones de control, el Sermig informó que desde el 11 de marzo se han registrado 15.147 salidas voluntarias de personas extranjeras, de las cuales un 82,3% corresponde a ciudadanos de nacionalidad venezolana.",
-      "En tanto, al reunir las 2.602 expulsiones acumuladas durante todo 2026 con las 15.147 salidas voluntarias informadas, el consolidado llega a 17.749 extranjeros, es decir, un 5,92% de la cifra comprometida por el Gobierno.",
-      "En paralelo, en el Congreso avanza la tramitación del proyecto de Plan de Salida Voluntaria, iniciativa que ya obtuvo su aprobación en general dentro de la Comisión de Seguridad de la Cámara de Diputadas y Diputados y cuyo debate en particular comenzará el próximo lunes 4 de enero.",
-      "La propuesta busca establecer un mecanismo para que personas extranjeras en situación migratoria irregular y sin antecedentes penales puedan abandonar el territorio nacional dentro de un plazo de 90 días, quedando exentas de multas y de prohibiciones de regreso.",
-      "Además, quienes acrediten arraigo laboral o familiar tendrá n la opción de postular a una residencia temporal desde el extranjero, siempre que cumplan con los requisitos establecidos. Sobre el trámite legislativo de la iniciativa, el director nacional del organismo, Frank Sauerbaum, explicó que las indicaciones presentadas \" no cambian el fondo del proyecto, sino más bien la forma y algunos requisitos \"."
+      "El balance anual entregado por la Subsecretaría del Interior y el Sermig muestra que, desde el 11 de marzo, se expulsaron 2.306 extranjeros, lo que representa un 0,77% de los 300 mil migrantes irregulares que José Antonio Kast había mencionado en campaña.",
+      "En total, el año registró 2.602 expulsiones, un aumento del 104,2% respecto a 2025, con 2.364 órdenes administrativas y 238 judiciales, y 57.821 fiscalizaciones, 56% más que el año anterior.",
+      "Las fiscalizaciones crecieron a 57.821 controles y se presentaron 12.547 denuncias; además, desde el inicio del gobierno se contabilizaron 15.147 salidas voluntarias, 82,3% de ciudadanos venezolanos.",
+      "Durante los últimos días de diciembre, equipos de la PDI realizaron 75 procedimientos en distintas regiones, controlando a 1.936 extranjeros y generando 384 denuncias y 47 notificaciones de expulsión.",
+      "En el Congreso avanza el proyecto de Plan de Salida Voluntaria, aprobado en general por la Comisión de Seguridad y que será debatido el 4 de enero, buscando permitir la salida sin multas a migrantes irregulares sin antecedentes penales.",
+      "El conjunto de expulsiones y salidas voluntarias suma 17.749 personas, un 5,92% de la cifra que el gobierno había comprometido, mientras el subsecretario Máximo Pavez destacó el fortalecimiento de los controles migratorios."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-9d58a0bf23b5",
@@ -605,7 +593,7 @@ window.INITIAL_ARTICLES = [
   {
     "id": "rss-b1fa7c359cbd",
     "title": "Deportes Concepción tendrá a Aquiles Gómez como presidente interino",
-    "summary": "El dirigente ejercerá el cargo hasta la Junta Ordinaria de Accionistas de abril de 2027.",
+    "summary": "Aquiles Gómez será presidente interino de Deportes Concepción desde el 1 de enero 2027 hasta la Junta Ordinaria de accionistas de abril de 2027, sustituyendo a Diego Livingstone.",
     "category": "Deportes",
     "date": "2026-12-31T14:51:11.000Z",
     "readTime": "1 min de lectura",
@@ -618,14 +606,10 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "El dirigente ejercerá el cargo hasta la Junta Ordinaria de Accionistas de abril de 2027.",
-      "Deportes Concepción comunicó este jueves que Aquiles Gómez asumirá como presidente interino de la institución a partir del 1 de enero de 2027.",
-      "El dirigente, quien integró el directorio del conjunto \"lila\" durante 2026, ejercerá el cargo hasta la próxima Junta Ordinaria de Accionistas, programada para abril.",
-      "Gómez cuenta con una trayectoria en la dirigencia deportiva ligada al Comité Olímpico de Chile y la Federación de Judo de Chile.",
-      "Actualmente, se desempeña como director de la Comisión de Directores de la Federación Internacional de Judo.",
-      "\" Le deseamos el mayor de los éxitos en este nuevo desafío, con la convicción de que su experiencia y liderazgo contribuirán al crecimiento y la consolidación de Deportes Concepción\", señaló el club.",
-      "Gómez sustituirá a Diego Livingstone, quien encabezó la institución desde 2023 y dejó la presidencia para asumir como tesorero de la ANFP, en el nuevo directorio liderado por Jorge Uauy.",
-      "Aquiles Gómez asume como presidente interino de Deportes Concepción"
+      "Deportes Concepción anunció que Aquiles Gómez asumirá la presidencia interina a partir del 1 de enero 2027. El cargo se mantendrá hasta la Junta Ordinaria de Accionistas prevista para abril del mismo año.",
+      "Gómez formó parte del directorio del club durante 2026 y cuenta con experiencia en el Comité Olímpico de Chile y la Federación de Judo de Chile. Actualmente dirige la Comisión de Directores de la Federación Internacional de Judo.",
+      "El club expresó su confianza en el nuevo mandatario: \"Le deseamos el mayor de los éxitos en este nuevo desafío, con la convicción de que su experiencia y liderazgo contribuirán al crecimiento y la consolidación de Deportes Concepción\".",
+      "Gómez reemplaza a Diego Livingstone, quien dirigió la institución desde 2023 y dejó la presidencia para asumir como tesorero de la ANFP, bajo el nuevo directorio encabezado por Jorge Uauy."
     ],
     "embeds": [
       {
@@ -633,12 +617,13 @@ window.INITIAL_ARTICLES = [
         "url": "https://twitter.com/elconce_cl/status/2138615553736511744"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-b791b48db604",
     "title": "Arrau exige disculpas hacia carabineros ante dudas por trombonista herida en protesta",
-    "summary": "El ministro de Seguridad, Martín Arrau, exigió disculpas a quienes apuntaron hacia carabineros como responsables de las heridas que sufrió la trombonista María Fernanda León durante las manifestaciones del lunes contra Anglo American.",
+    "summary": "El ministro de Seguridad, Martín Arrau, pidió disculpas a carabineros tras dudas sobre la causa de las heridas de la trombonista María Fernanda León en la protesta contra Anglo American.",
     "category": "Nacional",
     "date": "2026-12-31T14:42:58.000Z",
     "readTime": "1 min de lectura",
@@ -651,16 +636,20 @@ window.INITIAL_ARTICLES = [
       "Nacional"
     ],
     "content": [
-      "El ministro de Seguridad, Martín Arrau, exigió disculpas a quienes apuntaron hacia carabineros como responsables de las heridas que sufrió la trombonista María Fernanda León durante las manifestaciones del lunes contra Anglo American.",
-      "Ese día varios cientos de personas protestaron por la contaminación del río Mapocho y la artista sufrió heridas en su cuello y tórax que en un principio se atribuyeron a perdigones y que obligaron a operarla dos veces para estabilizar su salud. Pero en las últimas horas se conocieron registros que hacen dudar de esa versión y más bien señalan hacia la explosión de una barricada como origen de las lesiones, lo que hoy es también parte de la investigación."
+      "El ministro de Seguridad, Martín Arrau, exigió que se le pidan disculpas a los carabineros tras las acusaciones de que serían responsables de las lesiones de la trombonista María Fernanda León.",
+      "El lunes, cientos de manifestantes protestaron contra la contaminación del río Mapocho y contra la empresa Anglo American, durante la cual León resultó herida en cuello y tórax.",
+      "Inicialmente se informó que las heridas fueron causadas por perdigones, lo que obligó a la artista a someterse a dos operaciones para estabilizar su salud.",
+      "Recientes registros indican que la causa podría ser la explosión de una barricada, lo que ha generado dudas sobre la versión inicial.",
+      "Esta nueva hipótesis forma parte de la investigación en curso sobre el origen de las lesiones de la trombonista."
     ],
     "embeds": [],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-240cc01bbfb0",
     "title": "Recuerdos 2026: Aston Villa ganó la final de Europa League a punta de golazos ante Friburgo",
-    "summary": "Aston Villa conquistó la Europa League tras vencer 3-0 a Friburgo en la final disputada en Estambul, con goles de Youri Tielemans, Emi Buendía y Morgan Rogers, en una jornada que agrandó la leyenda de Unai Emery como máximo especialista...",
+    "summary": "Aston Villa se impuso 3-0 a Friburgo en la final de la Europa League en Estambul, con goles de Tielemans, Buendía y Rogers, y Unai Emery ganó su quinta corona en el torneo.",
     "category": "Deportes",
     "date": "2026-12-31T14:36:16.000Z",
     "readTime": "1 min de lectura",
@@ -673,7 +662,9 @@ window.INITIAL_ARTICLES = [
       "Deportes"
     ],
     "content": [
-      "Aston Villa conquistó la Europa League tras vencer 3-0 a Friburgo en la final disputada en Estambul, con goles de Youri Tielemans, Emi Buendía y Morgan Rogers, en una jornada que agrandó la leyenda de Unai Emery como máximo especialista del torneo con su quinta corona en la competición."
+      "Aston Villa ganó la final de la Europa League al derrotar 3-0 a Friburgo en Estambul. Los goles fueron anotados por Youri Tielemans, Emi Buendía y Morgan Rogers.",
+      "Con este triunfo, el técnico Unai Emery sumó su quinta corona en la competición, consolidándose como el máximo especialista del torneo.",
+      "El partido se desarrolló sin que Friburgo lograra responder, dejando el marcador definitivo en 3-0 a favor de los ingleses."
     ],
     "embeds": [
       {
@@ -681,7 +672,8 @@ window.INITIAL_ARTICLES = [
         "url": "https://www.youtube.com/embed/EkCVQrvbJWA"
       }
     ],
-    "scraped": true
+    "scraped": true,
+    "ai": true
   },
   {
     "id": "rss-6fc28ed9444a",
