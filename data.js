@@ -692,7 +692,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "En El Primer Café de Cooperativa, la diputada María José Hoffman (UDI), la senadora Bárbara Figueroa (PC), la diputada Paulina Vodanovic (PS) y el diputado José Carlos Meza (PREP) reaccionaron a la noticia.",
-      "Los parlamentarios analizaron el sumario que la Contraloría presentó contra el proceso de transición de poder de Gabriel Kast en La Moneda.",
+      "Los parlamentarios analizaron el sumario que la Contraloría presentó contra el proceso de transición de poder de Gabriel Kast en La Moneda.",
       "También se discutieron los comentarios del embajador de Chile en Estados Unidos, que generaron polémica en el ámbito diplomático.",
       "Por último, abordaron los recientes aranceles al cobre que la Casa Blanca estableció, los cuales impactarán la industria minera chilena.",
       "Los participantes coincidieron en que estos temas representan desafíos para el gobierno de Kast y podrían influir en la agenda política hacia el cierre de su mandato en 2026."
@@ -912,7 +912,7 @@ window.INITIAL_ARTICLES = [
     ],
     "content": [
       "Abel Ferreira, entrenador portugués de Palmeiras, resultó electo mejor entrenador de América en la 41ª edición de la encuesta anual del diario uruguayo El País. La votación se realizó el jueves y contó con 250 periodistas de 16 países.",
-      "Ferreira obtuvo el 74 % de los votos, superando a los argentinos Rodolfo Arruabarrena (8,4 %) y Lionel Scaloni (7,6 %). Este es su segundo reconocimiento, después de haberlo ganado en 2021.",
+      "Ferreira obtuvo el 74 % de los votos, superando a los argentinos Rodolfo Arruabarrena (8,4 %) y Lionel Scaloni (7,6 %). Este es su segundo reconocimiento, después de haberlo ganado en 2021.",
       "El portugués llegó a este logro tras ganar la Copa Libertadores por tercera vez con el \"Verdão\" y sumar títulos locales como dos ligas brasileñas, cuatro Campeonatos Paulistas, dos Copas de Brasil y una Recopa Sudamericana.",
       "En el podio también se ubicó Joaquín Papa, entrenador uruguayo de Flamengo, que quedó en el cuarto lugar de la encuesta.",
       "Ferreira nació en Penafiel, Portugal, en 1978 y asumió el cargo de director técnico de Palmeiras en 2020, logrando los títulos mencionados desde entonces."
